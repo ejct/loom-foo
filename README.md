@@ -1,10 +1,12 @@
-# loom-foo · v0.57.0
+# loom-foo · v0.58.0
 
 **A little more know-how for your AI agents.**
 
 **Language:** English · [Українська](README.uk.md)
 
-45 specialized Agent Skills in one bundle, for design, research, writing, translation, planning, engineering and knowledge work.
+44 specialized Agent Skills in one bundle, for design, research, writing, translation, planning, engineering and knowledge work.
+
+Skill Engineering is an internal development tool and is not included in the public bundle.
 
 Give your assistant a task as you normally would. Loom-foo gives it methods to choose from, combine when useful, and apply to the work at hand.
 

@@ -3,7 +3,7 @@ name: loom-foo-onboarding
 description: "Guide explicit Loom-foo setup, first-use task selection, or a tryout with an already installed plugin. Not ordinary specialist work, a global router, or account configuration."
 metadata:
   family: "engineering"
-  version: "0.3.0"
+  version: "0.3.1"
   project: "loom-foo"
 compatibility: "Agent Skills-compatible clients; installed inventory, skill reads and runtime routing may not all be observable."
 ---
@@ -16,7 +16,7 @@ Help a user **start or test one useful task** with currently available Loom-foo 
 
 **Positive triggers:** a plugin-provided Setup/first-run entry when genuinely invoked; explicit "get started with Loom-foo", "introduce Loom-foo", "show me how to use Loom-foo", "test onboarding", or "try the already installed Loom-foo plugin". A direct request for a first-use walkthrough is in scope even if installation happened long ago.
 
-**Non-triggers:** an ordinary design, research, writing, engineering or agent task; a request already selecting a specialist; skill portfolio assessment/revision (`loom-foo-skill-engineering`); a standalone Task Brief (`loom-foo-agent-task-design`); project/Core integration (`loom-foo-project-integration`); or a request to install/update the plugin. Never compete for routine tasks just because Loom-foo is installed. A Setup affordance is not evidence that Setup automatically ran.
+**Non-triggers:** an ordinary design, research, writing, engineering or agent task; a request already selecting a specialist; skill portfolio assessment/revision (a separate authoring task); a standalone Task Brief (`loom-foo-agent-task-design`); project/Core integration (`loom-foo-project-integration`); or a request to install/update the plugin. Never compete for routine tasks just because Loom-foo is installed. A Setup affordance is not evidence that Setup automatically ran.
 
 ## Choose the shortest entry path
 

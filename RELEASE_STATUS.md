@@ -6,7 +6,7 @@ As of 27 November 2026, `ejct/loom-foo` is publicly accessible. This is a **sour
 
 ## Current state
 
-- Source candidate **0.57.0**, 45 independently versioned Agent Skills and five native host manifests.
+- Source candidate **0.58.0**, 44 independently versioned Agent Skills and five native host manifests. Skill Engineering is excluded from the public distribution; the previous source preview remains historical.
 - Added Translation, Translation Analysis and Terminology; expanded 27 existing skill versions across evidence, planning, language, design, engineering and knowledge work.
 - The separately installed owner-private ChatGPT plugin was observed at 0.57.0 before generic source reconciliation. The public source excludes owner-only Knowledge profiles and binary assets. Matching bundle labels do not establish identical archives, host routing or installation.
 - GitHub Issues is available for non-sensitive support; no confidential reporting channel has been verified.

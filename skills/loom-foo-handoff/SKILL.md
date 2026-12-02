@@ -5,7 +5,7 @@ compatibility: Agent Skills-compatible clients. Connected project sources and wr
 metadata:
   family: "planning"
   project: "loom-foo"
-  version: "0.11.0"
+  version: "0.11.1"
 ---
 
 <!-- loom-foo Answer Receipt v0.3: compact standalone projection -->
