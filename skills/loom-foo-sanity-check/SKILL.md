@@ -3,7 +3,7 @@ name: loom-foo-sanity-check
 description: "Resolve a concrete agent judgment or evidence-boundary warning with the smallest decisive check. Not mandatory general review."
 metadata:
   family: "engineering"
-  version: "0.9.0"
+  version: "0.9.1"
   project: "loom-foo"
 compatibility: Agent Skills-compatible clients. External sources and deterministic tools are optional; a skill cannot ensure its own activation or intercept arbitrary host actions.
 ---

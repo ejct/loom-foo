@@ -10,4 +10,4 @@
 - "Prepare a complete multi-format brand launch with campaign, UI, typographic samples and icon family" -> general Design owns integrated creative intent; specialists are optional methods, not obligatory subagents.
 - "Prepare a brochure for this printer" -> general or Graphic Design + print constraints; a PDF draft is not verified PDF/X production.
 - "Generate a simple cat picture" -> ordinary image generation, no compulsory design skill process.
-- "Architect the loom-foo design skill family" -> `loom-foo-architecture-design` and `loom-foo-skill-engineering`, not this consumer design skill.
+- "Architect the loom-foo design skill family" -> `loom-foo-architecture-design` and an independently available skill-authoring tool, if needed, not this consumer design skill.

@@ -14,7 +14,7 @@ Prefer a stronger specialist when the *primary output* is already clear:
 - A method for acquiring decision-relevant evidence -> `loom-foo-research-design`.
 - An already accepted multi-unit scope to split into coherent Work Units -> `loom-foo-work-decomposition` directly.
 - An already bounded, evidence-backed choice between alternatives -> `loom-foo-decision-reconciliation` if no stronger artifact owner applies.
-- A reusable skill, skill portfolio boundary, or knowledge-delivery strategy -> `loom-foo-skill-engineering` (when available); not a general project route.
+- A reusable skill, skill portfolio boundary, or knowledge-delivery strategy -> a separately available skill-authoring workflow (when appropriate); not a general project route.
 - The transfer of methods/lessons between projects -> `loom-foo-cross-context-transfer`; requested knowledge retrieval/intake -> `loom-foo-knowledge-retrieval`/`loom-foo-knowledge-intake` owners.
 - One bounded task or prompt for an agent -> `loom-foo-agent-task-design`.
 - An already authorized task that should now be *performed*, including normal fix/retry/verification -> the executor/owning workflow; do not replace action with planning.
