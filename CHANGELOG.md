@@ -1,5 +1,10 @@
 # Changelog
 
+## Generic source 0.58.0 — 2026-12-02 (SOURCE PREVIEW)
+
+- **BREAKING (public scope):** remove Skill Engineering and its bundled development files from the public source and inventory. Retain the internal development capability separately; historical commits and consumer pins remain unchanged.
+- Keep adjacent public skills usable without the excluded owner and reject accidental reintroduction in public source/package validation. Compatibility-only patches: `design` 0.8.0 → 0.8.1; `failure-learning` 0.10.0 → 0.10.1; `independent-solution-reconstruction` 0.4.0 → 0.4.1; `onboarding` 0.3.0 → 0.3.1. This is not a tagged distribution or marketplace release.
+
 ## Generic source 0.57.0 — 2026-11-27 (SOURCE PREVIEW)
 
 - Reconciled 45 portable skills with the independently installed 0.57.0 ChatGPT bundle: 27 existing skill versions advanced, 15 remain unchanged, and Translation, Translation Analysis and Terminology were added.

@@ -1,52 +1,13 @@
-"""P1-P4 synthetic contract checks; NOT observed ChatGPT/Codex/Claude runtime tests."""
+"""Public synthetic source/readback and oracle-permission checks; NOT observed ChatGPT/Codex/Claude runtime tests."""
 import hashlib
-from types import SimpleNamespace
-import json
 from pathlib import Path
-import runpy
 import tempfile
 import unittest
 
 BASE = Path(__file__).resolve().parents[1]
-ENG = BASE / "skills/loom-foo-skill-engineering"
 TASK = BASE / "skills/loom-foo-agent-task-design"
 VERIFY = BASE / "skills/loom-foo-change-verification"
-router = SimpleNamespace(**runpy.run_path(str(ENG / "scripts/evaluate_routing_observations.py"), run_name="__routing_tests__"))
-
-class RoutingEvidenceTests(unittest.TestCase):
-    def setUp(self):
-        self.cases = [{"id": "owner", "expected_owner": "loom-foo-skill-engineering"},
-                      {"id": "negative", "expected_owner": "none"}]
-
-    def test_absent_observation_is_not_pass(self):
-        self.assertEqual(router.evaluate(self.cases, [])["status"], "INCOMPLETE_NOT_CONFIRMED")
-
-    def test_model_claim_is_not_host_observation(self):
-        observations = [{"case_id": "owner", "origin": "MODEL_REPORT", "trace_ref": "self",
-                         "selected_owner": "loom-foo-skill-engineering", "root_read_observed": True}]
-        self.assertEqual(router.evaluate(self.cases, observations)["cases"][0]["routing"], "NOT_CONFIRMED")
-
-    def test_wrong_owner_fails(self):
-        observations = [{"case_id": "owner", "origin": "HOST_TRACE", "trace_ref": "trace-1",
-                         "selected_owner": "none"}]
-        self.assertEqual(router.evaluate(self.cases, observations)["status"], "ROUTING_FAIL")
-
-    def test_correct_routing_does_not_prove_read(self):
-        observations = [{"case_id": "owner", "origin": "HOST_TRACE", "trace_ref": "trace-2",
-                         "selected_owner": "loom-foo-skill-engineering"}]
-        row = router.evaluate(self.cases, observations)["cases"][0]
-        self.assertEqual((row["routing"], row["root_delivery"]), ("PASS", "NOT_CONFIRMED"))
-
-    def test_positive_and_negative_traces(self):
-        observations = [{"case_id": "owner", "origin": "HOST_TRACE", "trace_ref": "trace-3",
-                         "selected_owner": "loom-foo-skill-engineering", "root_read_observed": True},
-                        {"case_id": "negative", "origin": "HOST_TRACE", "trace_ref": "trace-4",
-                         "selected_owner": "none"}]
-        self.assertEqual(router.evaluate(self.cases, observations)["status"], "OBSERVED_WITHIN_SCOPE")
-
-    def test_duplicate_or_unknown_cases_fail_closed(self):
-        with self.assertRaises(ValueError): router.evaluate(self.cases, [{"case_id": "missing"}])
-        with self.assertRaises(ValueError): router.evaluate(self.cases, [{"case_id": "owner"},{"case_id": "owner"}])
+# Developer-only routing evaluator checks remain outside the public distribution.
 
 class SourceAndReadbackTests(unittest.TestCase):
     def test_source_signed_slices_opt_in(self):

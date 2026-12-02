@@ -10,6 +10,8 @@ import sys
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+# Public distribution boundary; developer-only skills are not public payloads.
+PUBLIC_EXCLUDED_SKILLS = {"loom-foo-skill-engineering"}
 FORBIDDEN_COMPONENTS = {"private", "owner-private", "owner_private", "reconciliation",
                         "legacy-2026-11-01", "incident-archive", "session-history"}
 FORBIDDEN_FILENAMES = {"ATLAS_CONTEXT_PROFILE.md", "ATLAS_INTAKE_PROFILE.md",
@@ -94,6 +96,8 @@ def check(root: Path = ROOT) -> dict:
             fail("malformed inventory item")
             continue
         key = obj["id"]
+        if key.lower() in PUBLIC_EXCLUDED_SKILLS:
+            fail(f"INTERNAL_ONLY_SKILL: inventory {key}")
         if key in expected or not isinstance(obj.get("version"), str):
             fail(f"invalid/duplicate inventory entry: {key}")
         expected[key] = obj.get("version")
@@ -134,6 +138,9 @@ def check(root: Path = ROOT) -> dict:
         if ".git" in path.relative_to(root).parts:
             continue
         rel = path.relative_to(root)
+        if any(part.lower() in PUBLIC_EXCLUDED_SKILLS for part in rel.parts):
+            fail(f"INTERNAL_ONLY_SKILL: {rel}")
+            continue
         if path.is_symlink():
             fail(f"symlink in distribution: {rel}")
             continue
@@ -146,6 +153,8 @@ def check(root: Path = ROOT) -> dict:
             except UnicodeDecodeError:
                 fail(f"non-UTF8 source: {rel}")
                 continue
+            if rel.parts[0] == "skills" and any(skill in text.lower() for skill in PUBLIC_EXCLUDED_SKILLS):
+                fail(f"INTERNAL_ONLY_SKILL_REFERENCE: {rel}")
             if SECRET.search(text) or PRIVATE_LOCATOR.search(text):
                 fail(f"secret or owner document locator: {rel}")
 

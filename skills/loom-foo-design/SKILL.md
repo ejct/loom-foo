@@ -3,7 +3,7 @@ name: loom-foo-design
 description: "Create integrated cross-disciplinary visual/product design where no narrower specialist owns the whole result. Not a mandatory design router."
 metadata:
   family: "design"
-  version: "0.8.0"
+  version: "0.8.1"
   project: "loom-foo"
 compatibility: "Portable Agent Skills-compatible guidance; specialist tools and editable design environments are optional, host-dependent."
 ---
@@ -38,7 +38,7 @@ Own **integrated design decisions and finished artifacts** across product/UX, in
 
 Prefer the **narrowest genuine output owner** when available: `loom-foo-typography` for typesetting/type systems; `loom-foo-graphic-design` for poster/campaign/editorial graphic composition; `loom-foo-information-design` for semantic diagrams/infographics; `loom-foo-icon-design` for app/UI symbols and production exports; `loom-foo-experience-design` for user flows, information architecture and interaction behavior; `loom-foo-identity-design` for brand identity systems; `loom-foo-design-systems` for reusable tokens/component contracts and system governance; `loom-foo-design-review` for standalone audit/critique/comparison. Do not invoke any as a mandatory phase of this skill. If one is unavailable, deliver within the actual host's capabilities and identify unsupported checks.
 
-Prefer another owner when the primary deliverable is: system/agent architecture (`loom-foo-architecture-design`), the lifecycle of Agent Skills (`loom-foo-skill-engineering`), generic factual research, software logic without design decisions, or numerical/data correctness (`Data` specialists). A user merely asking for a picture can use the host image tool directly; do not insert this skill's process unless design judgment materially matters. A design request to a named tool (e.g. Figma) retains that tool's specific workflow and prerequisites.
+Prefer another owner when the primary deliverable is: system/agent architecture (`loom-foo-architecture-design`), the lifecycle of Agent Skills (use a separately available authoring tool if appropriate), generic factual research, software logic without design decisions, or numerical/data correctness (`Data` specialists). A user merely asking for a picture can use the host image tool directly; do not insert this skill's process unless design judgment materially matters. A design request to a named tool (e.g. Figma) retains that tool's specific workflow and prerequisites.
 
 ## Operating procedure
 

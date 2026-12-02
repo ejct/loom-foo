@@ -32,12 +32,17 @@ EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 # Internal source identifiers must never enter the generic reviewed public payload.
 PRIVATE_SOURCE_REFERENCE = re.compile(r"ejct/" + r"LoomDev|plugin" + r"rel_[A-Za-z0-9_\-]+")
 
+# Public distribution boundary; developer-only skills are not public payloads.
+PUBLIC_EXCLUDED_SKILLS = {"loom-foo-skill-engineering"}
+
 class Reject(ValueError): pass
 
 def safe_path(s: str) -> PurePosixPath:
     p=PurePosixPath(s)
     if not s or s.startswith('/') or '\\' in s or any(c in ('', '.', '..') for c in s.split('/')):
         raise Reject(f"unsafe path: {s!r}")
+    if any(c.lower() in PUBLIC_EXCLUDED_SKILLS for c in p.parts):
+        raise Reject(f"INTERNAL_ONLY_SKILL: {s}")
     if any(c.lower() in FORBIDDEN_COMPONENTS for c in p.parts) or p.name in FORBIDDEN_NAMES:
         raise Reject(f"private/unsafe path: {s}")
     if p.suffix.lower() in BLOCKED_SUFFIXES:
@@ -63,6 +68,15 @@ def scan_content(name: str, raw: bytes):
     if name.endswith(('.md','.json','.yaml','.yml','.txt','.py','.toml','.sh')):
         try: s=raw.decode('utf-8')
         except UnicodeDecodeError: raise Reject(f'non-UTF8 text: {name}')
+        if name == "SKILL_INVENTORY.json":
+            try:
+                entries = json.loads(s)["skills"]
+                if any(str(entry.get("id", "")).lower() in PUBLIC_EXCLUDED_SKILLS for entry in entries):
+                    raise Reject("INTERNAL_ONLY_SKILL: public inventory")
+            except (KeyError, TypeError, AttributeError, json.JSONDecodeError) as exc:
+                raise Reject(f"invalid Skill inventory: {exc}") from exc
+        if name.startswith("skills/") and any(skill in s.lower() for skill in PUBLIC_EXCLUDED_SKILLS):
+            raise Reject(f"INTERNAL_ONLY_SKILL_REFERENCE: {name}")
         if DRIVE_ID.search(s): raise Reject(f'private source locator detected: {name}')
         if PRIVATE_SOURCE_REFERENCE.search(s):
             raise Reject(f'private development source identifier: {name}')
@@ -156,6 +170,9 @@ def build(source:Path, index_path:Path, output:Path):
         raise Reject('PRIVATE PLUGIN SOURCE: use separately reviewed generic source tree')
     if any((source / p).exists() for p in ('private', 'reconciliation', 'legacy-2026-11-01')):
         raise Reject('MIXED PRIVATE DEVELOPMENT SOURCE: export a clean generic-only tree first')
+    if any((source / "skills" / skill).exists() or (source / "skills" / skill).is_symlink()
+           for skill in PUBLIC_EXCLUDED_SKILLS):
+        raise Reject("INTERNAL_ONLY_SKILL: generic source tree")
     approved=load_index(index_path)
     all_source={str(p.relative_to(source)).replace('\\','/') for p in source.rglob('*') if p.is_file()}
     if not (set(approved)<=all_source):

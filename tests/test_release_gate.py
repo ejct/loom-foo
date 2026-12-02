@@ -74,6 +74,32 @@ class PublicReleaseBoundaryTests(unittest.TestCase):
                       for name in entries},
         }), encoding="utf-8")
 
+    def test_internal_skill_tree_rejected_even_without_index_entry(self):
+        self.index_with()
+        self.write("skills/loom-foo-skill-engineering/SKILL.md", "internal development tool")
+        with self.assertRaisesRegex(gate.Reject, "INTERNAL_ONLY_SKILL"):
+            gate.build(self.source, self.index, self.output)
+
+    def test_internal_skill_path_rejected_even_if_approved(self):
+        self.write("docs/loom-foo-skill-engineering/reference.md", "internal development tool")
+        self.index_with()
+        with self.assertRaisesRegex(gate.Reject, "INTERNAL_ONLY_SKILL"):
+            gate.build(self.source, self.index, self.output)
+
+    def test_internal_skill_inventory_entry_rejected(self):
+        data = json.loads((self.source / "SKILL_INVENTORY.json").read_text(encoding="utf-8"))
+        data["skills"].append({"id": "loom-foo-skill-engineering", "version": "0.0.0"})
+        self.write("SKILL_INVENTORY.json", json.dumps(data))
+        self.index_with()
+        with self.assertRaisesRegex(gate.Reject, "INTERNAL_ONLY_SKILL"):
+            gate.build(self.source, self.index, self.output)
+
+    def test_internal_skill_active_reference_rejected(self):
+        self.write("skills/loom-foo-test/references/owner.md", "Consult loom-foo-skill-engineering")
+        self.index_with()
+        with self.assertRaisesRegex(gate.Reject, "INTERNAL_ONLY_SKILL_REFERENCE"):
+            gate.build(self.source, self.index, self.output)
+
     def test_valid_complete_synthetic_package(self):
         self.index_with()
         self.assertEqual(gate.build(self.source, self.index, self.output), len(self.files()))

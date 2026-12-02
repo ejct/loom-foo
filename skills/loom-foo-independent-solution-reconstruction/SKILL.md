@@ -5,7 +5,7 @@ compatibility: Agent Skills-compatible clients; isolated agent contexts and scop
 metadata:
   family: "research"
   project: "loom-foo"
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 <!-- loom-foo Answer Receipt v0.3: shared response provenance and Process Trail projection -->
@@ -33,7 +33,7 @@ Do not intercept:
 - Requirements specification → `loom-foo-specification-design`.
 - Design of an empirical comparison or benchmark → `loom-foo-research-design`.
 - Evidence acquisition or assessment as the main goal → `loom-foo-evidence-acquisition` / `loom-foo-evidence-review`.
-- Creating/updating a skill → `loom-foo-skill-engineering`.
+- Creating/updating a skill → a separately available skill-authoring workflow, if available.
 
 These skills may inform a bounded ISR task, but ISR uniquely owns **sealing inputs, genuine context separation, freezing reconstructions, and convergence against the incumbent**.
 
