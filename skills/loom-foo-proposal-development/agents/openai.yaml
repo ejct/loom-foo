@@ -1,0 +1,4 @@
+interface:
+  display_name: Proposal Development
+  short_description: Develop proposals and assess consequential trade-offs
+  brand_color: '#F2B705'

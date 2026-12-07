@@ -1,6 +1,6 @@
 # loom-foo Terms of Use
 
-**Last updated:** 21 November 2026  
+**Last updated:** 7 December 2026  
 **Project:** `loom-foo` — generic Agent Skills distribution, current version: see `SKILL_INVENTORY.json`  
 **Maintainer:** `ejct` (GitHub account; https://github.com/ejct)
 
@@ -12,7 +12,7 @@ The Skills run within an AI host or other compatible runtime that you choose. Av
 
 ## 2. Software license and these terms
 
-The source code and other material covered by the repository's [MIT License](LICENSE) remain governed by that license, including its permissions, conditions and warranty disclaimer. **These Terms do not revoke or narrow rights granted by the MIT License.**
+This release of Loom-foo is distributed under the [Loom-foo Community License 1.0](LICENSE). Earlier valid MIT grants remain effective, including for material repeated in later releases. These Terms do not alter the rights or obligations granted under the applicable license.
 
 These Terms explain the conditions and limitations relevant to project support and to use of distributed Skills as a product. The host platform's terms and applicable laws also govern your use of that platform.
 
@@ -46,7 +46,7 @@ Support, maintenance and issue response times are **not guaranteed**. See [Suppo
 
 ## 7. Disclaimer and limitation of liability
 
-To the maximum extent allowed by applicable law, loom-foo is provided **"AS IS"** and **"AS AVAILABLE"**, without warranties of any kind. The MIT License contains the controlling software warranty and liability language for covered material.
+To the maximum extent allowed by applicable law, loom-foo is provided **"AS IS"** and **"AS AVAILABLE"**, without warranties of any kind. The applicable LICENSE contains the controlling warranty and liability language for covered material.
 
 To the extent permitted by applicable law, the maintainer is not liable for losses arising from inaccurate AI results, unauthorized or unintended external actions, unavailability of third-party platforms, or use of the package in an unsuitable environment. Nothing in these Terms excludes liability or rights that cannot legally be excluded or limited.
 
@@ -58,4 +58,4 @@ See the [Privacy Policy](PRIVACY.md). The data practices of AI hosts, connected 
 
 Questions about these Terms can be raised using the process in [Support](SUPPORT.md). Any material revision should update the date and be recorded in repository history.
 
-**Publication note:** These Terms are accessible in the public source repository. A separately vetted tagged distribution has not yet been released.
+**Publication note:** These Terms are accessible in the public source repository. Versioned archives, when published, are available through GitHub Releases.

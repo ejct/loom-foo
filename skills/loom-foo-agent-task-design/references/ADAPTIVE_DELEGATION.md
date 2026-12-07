@@ -1,6 +1,6 @@
 # Adaptive Refinement — Optional Agent Delegation
 
-Conditional reference for `loom-foo-agent-task-design` §15A. Applies only if a substantive refinement pass benefits from a distinct execution context. This document is **runtime-neutral**; Codex-specific capabilities are examples, not guaranteed hooks. It does not change the one-Task-Brief owner or require a new skill/agent profile.
+Conditional reference for `loom-foo-agent-task-design` §15A. Applies if a substantive refinement pass benefits from a distinct execution context, or an already warranted separate operation materially benefits from selective information disclosure under the L1 cue. This document is **runtime-neutral**; Codex-specific capabilities are examples, not guaranteed hooks. It does not change the one-Task-Brief owner or require a new skill/agent profile.
 
 ## 1. Decide whether to delegate
 
@@ -27,6 +27,18 @@ Before actual delegation, bind the smallest sufficient:
 6. **Return**: findings with consequences/resolution criteria or per-criterion observations, source coverage, identity, and uncertainty.
 
 Prefer not to pass the author's advocacy or detailed self-justification into a first adversarial review when a clean context is material. But **do not omit accepted product decisions, protected invariants or facts needed for a fair review**. A fresh context with no relevant evidence is worse than a well-grounded self-check.
+
+### Adaptive Information Isolation — conditional input selection
+
+For an already warranted distinct operation, compare ordinary full relevant context with a smaller initial input when prior exposure could materially anchor observation, derivation or judgment. Preserve the operative question, required owner intent, authoritative constraints, exact subject, relevant admissible evidence, legitimate criteria/oracle and permitted source/tool scope. Defer only nonessential preferred conclusions, incumbent mechanics, author advocacy, prior verdicts or peer outputs appropriate to that operation. Never suppress necessary facts, unfavorable evidence, safety/authority constraints or urgent risks to favor a conclusion.
+
+Verify what the worker inherits and can retrieve, including accessible sources/tools where material; an omitted item in a brief does not establish non-exposure. Preserve the first output before revealing deferred material when the distinction matters. Then reconcile the result with all material information and revise on evidence without silently overwriting the first observation. Report actual exposure and limitations; same-context reframing is not blinding, and distinct contexts do not establish independent model errors. If isolation is unavailable, use ordinary grounded work or an explicitly limited same-context challenge; if isolation is indispensable, restrict the claim. Do not spawn an extra worker, delay ordinary checks, create a context ledger, or grant new access merely to use this method.
+
+For incumbent-blind reconstruction as the actual requested outcome, Independent Derivation retains its own protocol. A prior verdict may be deferred but a legitimate oracle must remain available to the evaluator (or sealed in the authorized evaluation process as the protocol requires).
+
+### Complementary review allocation
+
+When multiple reviewers are already warranted, allocate materially distinct but sufficiently overlapping discovery questions according to the affected risk surfaces. Preserve the common controlling intent, exact candidate and necessary evidence. Freeze initial findings before cross-reviewer discussion where practical; do not withhold necessary evidence or delay urgent risk communication. Reconcile findings by evidence and failure mechanism rather than agreement count; preserve material dissent and inspect consequential gaps in the combined review surface. Avoid duplicate general reviews unless replication itself provides a material benefit. Preserve the existing single-context fallback and actual runtime evidence requirements. This allocation does not require extra reviewers, a separate adjudicator, new role profiles or an evaluation campaign.
 
 ## 4. Execution pattern
 

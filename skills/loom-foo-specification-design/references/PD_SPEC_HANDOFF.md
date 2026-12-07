@@ -5,7 +5,7 @@
 ## 15. Composition boundaries
 
 
-- `loom-foo-proposal-refinement` may hand accepted/bounded intent to this skill.
+- `loom-foo-proposal-development` may hand accepted/bounded intent to this skill.
 
 
 - `loom-foo-architecture-design` consumes Specification constraints and may return newly discovered legitimate feasibility/compatibility constraints for explicit reconsideration; it must not silently rewrite desired semantics.

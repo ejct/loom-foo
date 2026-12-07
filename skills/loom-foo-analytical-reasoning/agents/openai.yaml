@@ -1,0 +1,4 @@
+interface:
+  display_name: Analytical Reasoning
+  short_description: Derive conclusions, counterexamples and causal models
+  brand_color: '#F2B705'

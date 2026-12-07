@@ -1,59 +1,67 @@
 {
   "schema": 1,
   "bundle": "loom-foo",
-  "bundle_version": "0.58.0",
+  "bundle_version": "0.100.0",
   "skills": [
     {
+      "id": "loom-foo-advocacy",
+      "version": "0.2.0"
+    },
+    {
       "id": "loom-foo-agent-task-design",
-      "version": "0.23.0"
+      "version": "0.31.0"
+    },
+    {
+      "id": "loom-foo-analytical-reasoning",
+      "version": "0.4.0"
     },
     {
       "id": "loom-foo-architecture-design",
-      "version": "0.9.0"
+      "version": "0.11.0"
     },
     {
       "id": "loom-foo-architecture-review",
-      "version": "0.6.0"
+      "version": "0.7.0"
     },
     {
       "id": "loom-foo-change-review",
-      "version": "0.7.0"
-    },
-    {
-      "id": "loom-foo-change-verification",
-      "version": "0.9.0"
-    },
-    {
-      "id": "loom-foo-creative-reasoning",
-      "version": "0.3.0"
-    },
-    {
-      "id": "loom-foo-cross-context-transfer",
       "version": "0.8.0"
     },
     {
-      "id": "loom-foo-decision-reconciliation",
-      "version": "0.5.0"
+      "id": "loom-foo-change-verification",
+      "version": "0.10.0"
     },
     {
-      "id": "loom-foo-design",
-      "version": "0.8.1"
+      "id": "loom-foo-conceptual-modeling",
+      "version": "0.4.0"
+    },
+    {
+      "id": "loom-foo-configurator",
+      "version": "0.10.1"
+    },
+    {
+      "id": "loom-foo-creative-reasoning",
+      "version": "0.6.1"
+    },
+    {
+      "id": "loom-foo-cross-context-transfer",
+      "version": "0.11.0"
+    },
+    {
+      "id": "loom-foo-decision-analysis",
+      "version": "0.7.0"
     },
     {
       "id": "loom-foo-design-review",
-      "version": "0.7.0"
+      "version": "0.10.1"
     },
     {
       "id": "loom-foo-design-systems",
-      "version": "0.6.0"
-    },
-    {
-      "id": "loom-foo-drafting",
-      "version": "0.9.0"
+      "version": "0.9.1"
     },
     {
       "id": "loom-foo-editorial-review",
-      "version": "0.7.0"
+      "version": "0.9.0"
     },
     {
       "id": "loom-foo-email-intake",
@@ -61,119 +69,151 @@
     },
     {
       "id": "loom-foo-evidence-acquisition",
-      "version": "0.8.0"
+      "version": "0.10.0"
     },
     {
-      "id": "loom-foo-evidence-review",
-      "version": "0.7.0"
+      "id": "loom-foo-evidence-assessment",
+      "version": "0.10.0"
     },
     {
-      "id": "loom-foo-execution-inspector",
-      "version": "0.5.0"
-    },
-    {
-      "id": "loom-foo-experience-design",
-      "version": "0.7.0"
-    },
-    {
-      "id": "loom-foo-failure-learning",
-      "version": "0.10.1"
-    },
-    {
-      "id": "loom-foo-graphic-design",
+      "id": "loom-foo-execution-audit",
       "version": "0.6.0"
     },
     {
-      "id": "loom-foo-handoff",
+      "id": "loom-foo-execution-control",
+      "version": "0.13.0"
+    },
+    {
+      "id": "loom-foo-experience-design",
       "version": "0.11.1"
     },
     {
-      "id": "loom-foo-icon-design",
-      "version": "0.5.0"
+      "id": "loom-foo-exploratory-research",
+      "version": "0.4.0"
+    },
+    {
+      "id": "loom-foo-failure-learning",
+      "version": "0.17.1"
+    },
+    {
+      "id": "loom-foo-graphic-design",
+      "version": "0.9.1"
+    },
+    {
+      "id": "loom-foo-handoff",
+      "version": "0.14.1"
     },
     {
       "id": "loom-foo-identity-design",
-      "version": "0.5.0"
+      "version": "0.8.1"
     },
     {
-      "id": "loom-foo-independent-solution-reconstruction",
-      "version": "0.4.1"
+      "id": "loom-foo-independent-derivation",
+      "version": "0.5.1"
+    },
+    {
+      "id": "loom-foo-information-architecture",
+      "version": "0.5.0"
     },
     {
       "id": "loom-foo-information-design",
-      "version": "0.7.0"
+      "version": "0.11.1"
     },
     {
-      "id": "loom-foo-knowledge-intake",
-      "version": "0.10.0"
+      "id": "loom-foo-integrated-design",
+      "version": "0.13.2"
+    },
+    {
+      "id": "loom-foo-intent-understanding",
+      "version": "0.2.0"
+    },
+    {
+      "id": "loom-foo-knowledge-extraction",
+      "version": "0.11.0"
     },
     {
       "id": "loom-foo-knowledge-retrieval",
-      "version": "0.10.0"
+      "version": "0.16.0"
     },
     {
-      "id": "loom-foo-link-intake",
-      "version": "0.10.0"
+      "id": "loom-foo-magic-word",
+      "version": "0.12.0"
     },
     {
       "id": "loom-foo-narrative-design",
-      "version": "0.7.0"
-    },
-    {
-      "id": "loom-foo-onboarding",
-      "version": "0.3.1"
+      "version": "0.11.1"
     },
     {
       "id": "loom-foo-problem-understanding",
-      "version": "0.5.0"
+      "version": "0.8.0"
     },
     {
       "id": "loom-foo-project-integration",
       "version": "0.5.0"
     },
     {
-      "id": "loom-foo-project-knowledge-stewardship",
-      "version": "0.6.0"
-    },
-    {
-      "id": "loom-foo-project-planning",
-      "version": "0.10.1"
-    },
-    {
-      "id": "loom-foo-proposal-refinement",
-      "version": "0.10.1"
-    },
-    {
-      "id": "loom-foo-research-design",
+      "id": "loom-foo-project-knowledge-maintenance",
       "version": "0.9.0"
     },
     {
+      "id": "loom-foo-project-planning",
+      "version": "0.11.1"
+    },
+    {
+      "id": "loom-foo-proposal-development",
+      "version": "0.12.0"
+    },
+    {
+      "id": "loom-foo-prose-writing",
+      "version": "0.12.0"
+    },
+    {
+      "id": "loom-foo-quantitative-reasoning",
+      "version": "0.5.0"
+    },
+    {
+      "id": "loom-foo-research-design",
+      "version": "0.14.0"
+    },
+    {
       "id": "loom-foo-sanity-check",
-      "version": "0.9.1"
+      "version": "0.10.2"
+    },
+    {
+      "id": "loom-foo-source-retrieval",
+      "version": "0.13.0"
     },
     {
       "id": "loom-foo-specification-design",
-      "version": "0.8.0"
+      "version": "0.10.0"
+    },
+    {
+      "id": "loom-foo-symbol-design",
+      "version": "0.9.1"
+    },
+    {
+      "id": "loom-foo-systems-thinking",
+      "version": "0.3.0"
     },
     {
       "id": "loom-foo-terminology",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     {
       "id": "loom-foo-translation",
-      "version": "0.3.0"
+      "version": "0.4.0"
     },
     {
       "id": "loom-foo-translation-analysis",
-      "version": "0.3.0"
+      "version": "0.4.0"
     },
     {
       "id": "loom-foo-typography",
-      "version": "0.5.0"
+      "version": "0.8.1"
     },
     {
       "id": "loom-foo-ux-writing",
-      "version": "0.5.0"
+      "version": "0.8.1"
     },
     {
       "id": "loom-foo-work-decomposition",

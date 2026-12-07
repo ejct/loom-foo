@@ -1,0 +1,4 @@
+interface:
+  display_name: Magic Word
+  short_description: One word. Meaningful progress.
+  brand_color: '#F2B705'

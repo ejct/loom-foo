@@ -1,8 +1,8 @@
 {
   "name": "loom-foo",
+  "version": "0.100.0",
   "displayName": "Loom-foo",
-  "version": "0.58.0",
-  "description": "Clarify product ideas, improve designs, research evidence, plan work, and prepare AI-agent tasks with focused skills.",
+  "description": "Professional methods for design, research, reasoning, writing, planning, and engineering. Use Loom-foo alone to invite context-grounded initiative.",
   "author": {
     "name": "ejct",
     "url": "https://github.com/ejct"

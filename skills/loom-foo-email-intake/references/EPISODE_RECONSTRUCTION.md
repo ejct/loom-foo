@@ -38,4 +38,4 @@ Evidence gaps: [missing messages or attachments]
 - The last sender, absence of reply and an expired *inferred* deadline do not independently prove user obligation.
 - A known stale checkpoint or corrupted JSON cannot be used as a validated basis for deduplication.
 
-When there is insufficient evidence for a unique episode, give the supported messages and competing groupings instead of forcing a canonical ID. Project knowledge admission belongs to Knowledge Intake and its downstream owner, not this adapter.
+When there is insufficient evidence for a unique episode, give the supported messages and competing groupings instead of forcing a canonical ID. Project knowledge admission belongs to Knowledge Extraction and its downstream owner, not this adapter.

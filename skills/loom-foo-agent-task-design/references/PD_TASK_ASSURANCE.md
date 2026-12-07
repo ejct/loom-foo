@@ -20,7 +20,7 @@ Use the L1 **event-conditioned assurance** rule to decide whether to load this m
 | --- | --- | --- |
 | `EXPLICIT_REFINEMENT` | Apply the requested proportionate method to the actual artifact | The owner explicitly requested meaningful multi-pass review (not extra authority) |
 | `SOURCE_CONFLICT` | Compare actual controlling source, precedence and exact versions | Conflict is material across accepted constraints/decisions; preserve unresolved authority boundary |
-| `ACCEPTANCE_GAP` | Restore an objective done-when from accepted intent | Missing criterion reflects a material semantic/scope gap, not a minor wording edit |
+| `ACCEPTANCE_GAP` | Apply Goal Fidelity and Acceptance Feasibility; restore a necessary, observable, stage- and actor-feasible done-when | Material semantic/scope, evidence, temporal, capability or runtime contradiction persists after local correction |
 | `GOAL_SUBSTITUTION` | Apply the L1 Goal Fidelity Check to owner goal, accepted delegated outcome and acceptance evidence; repair wrong closure locally | A material goal/authority mismatch persists or fixing it affects dependent accepted units/invariants |
 | `CONTRACT_IMPACT` | Identify and directly check affected consumers/contracts | Direct checks cannot establish dependent invariants or compatibility |
 | `REPAIR_PROPAGATION` | Recheck changed property and relevant nearby regression | Repair materially changes dependent meanings/constraints, requiring a different check lens |

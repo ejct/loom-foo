@@ -1,14 +1,9 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "loom-foo",
+  "version": "0.100.0",
   "displayName": "Loom-foo",
-  "description": "Clarify product ideas, improve designs, research evidence, plan work, and prepare AI-agent tasks with focused skills.",
-  "version": "0.58.0",
-  "suggestedPrompts": [
-    "Help me turn a rough product idea into a focused concept and next steps.",
-    "Review my interface design and suggest practical UX improvements.",
-    "Help me prepare a precise task for an AI coding agent, with scope and acceptance checks."
-  ],
+  "description": "Professional methods for design, research, reasoning, writing, planning, and engineering. Use Loom-foo alone to invite context-grounded initiative.",
   "author": {
     "name": "ejct",
     "url": "https://github.com/ejct"
@@ -20,5 +15,9 @@
     "planning",
     "engineering",
     "verification"
-  ]
+  ],
+  "suggestedPrompts": [
+    "loom-foo"
+  ],
+  "logo": "assets/loom-foo-mark-v3.png"
 }

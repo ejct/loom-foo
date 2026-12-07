@@ -1,0 +1,4 @@
+interface:
+  display_name: Configurator
+  short_description: Set up, customize and check Loom-foo and learning
+  brand_color: '#F2B705'

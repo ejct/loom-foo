@@ -113,6 +113,11 @@ Ask:
 If scorer validity is material and unknown, surface the gap or route to specialist validation.
 
 
+## Data-conditioned policy evaluation
+
+For a data-conditioned policy that selects, abstains, activates, removes or ranks a method, identify the decision unit and which observations fit/select the rule, determine its action, label the outcome and score the fallback. Reuse of the same noisy measurement across these roles can create apparent gain without predictive utility; a task-level holdout alone may not separate within-task trial noise. Check a simple relevant structural baseline, use suitably separate scoring observations for prospective or generalization claims at the required unit, and preserve coverage, fallback outcomes, costs and uncertainty. If separation is unavailable, report replay as descriptive/conditional rather than prospective evidence. Routine static QA and evaluations without data-conditioned selection need no extra procedure.
+
+
 ## Interpretation limits
 
 

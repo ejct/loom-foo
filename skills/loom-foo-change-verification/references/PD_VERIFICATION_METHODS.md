@@ -34,7 +34,7 @@ A routine regression test does not require a research plan.
 Use generic evidence skills when their artifacts have independent value or the evidence work is substantial.
 
 `loom-foo-evidence-acquisition` may collect a large/reusable evidence body under an explicit Evidence Plan.
-`loom-foo-evidence-review` may assess that evidence body.
+`loom-foo-evidence-assessment` may assess that evidence body.
 
 Do not require this full chain for ordinary candidate verification.
 

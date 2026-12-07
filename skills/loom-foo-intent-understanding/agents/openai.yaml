@@ -1,0 +1,4 @@
+interface:
+  display_name: Intent Understanding
+  short_description: Understand intent and delegated decisions
+  brand_color: '#F2B705'

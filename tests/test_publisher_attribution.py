@@ -1,6 +1,7 @@
 """Static candidate checks: publisher, old-brand exclusion, icons deferred."""
 from __future__ import annotations
 import json
+import hashlib
 from pathlib import Path
 import unittest
 
@@ -32,16 +33,15 @@ class PublisherAttributionCandidateTests(unittest.TestCase):
         self.assertEqual("ejct", codex["interface"]["developerName"])
         self.assertEqual(root["extensions"]["com.openai"]["interface"], codex["interface"])
 
-    def test_current_mit_notice_and_owner_confirmed_rename(self):
-        license_text = self.read("LICENSE")
-        self.assertTrue(license_text.startswith("MIT License\n"))
-        self.assertIn("Copyright (c) 2026 ejct and contributors", license_text)
-        self.assertIn("The above copyright notice and this permission notice", license_text)
-        self.assertIn("WITHOUT WARRANTY", license_text)
+    def test_current_community_license_and_historical_mit_notices(self):
+        raw = (ROOT / "LICENSE").read_bytes()
+        self.assertEqual(hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest(), "3de445caf4b40c99f2f4316d8f4511c343b45deb")
+        self.assertTrue(raw.decode().startswith("Loom-foo Community License 1.0"))
         attribution = self.read("ATTRIBUTION.md")
         self.assertIn("third-party", attribution)
-        self.assertIn("same owner-maintained project", attribution)
-        self.assertNotIn("pending confirmation that its rights holders authorize replacing", attribution)
+        self.assertIn("Copyright (c) 2026 ejct and contributors", attribution)
+        self.assertIn("Copyright (c) 2026 " + "Loom" + "Loom contributors", attribution)
+        self.assertIn("The above copyright notice and this permission notice", attribution)
 
     def test_no_brand_retained_in_current_generic_source(self):
         old_name = "Loom" + "Loom"
@@ -51,33 +51,30 @@ class PublisherAttributionCandidateTests(unittest.TestCase):
                     or ".git" in path.relative_to(ROOT).parts):
                 continue
             with self.subTest(path=path.relative_to(ROOT).as_posix()):
-                self.assertNotIn(old_name, path.read_text(encoding="utf-8"))
+                text = path.read_text(encoding="utf-8")
+                if path.relative_to(ROOT).as_posix() == "ATTRIBUTION.md":
+                    text = "\n".join(line for line in text.splitlines() if line != "Copyright (c) 2026 " + old_name + " contributors")
+                self.assertNotIn(old_name, text)
             scanned += 1
         self.assertGreater(scanned, 240)
 
-    def test_unverified_private_reporting_and_icon_deferment(self):
+    def test_reporting_boundaries_and_native_artwork(self):
         publisher = self.read("PUBLISHER.md")
-        status = self.read("RELEASE_STATUS.md")
-        attribution = self.read("ATTRIBUTION.md")
         self.assertIn("no verified dedicated private privacy-contact channel", publisher)
         self.assertIn("only if enabled", publisher)
-        self.assertIn("not cleared for publication", self.read("README.md"))
-        self.assertIn("PUBLICATION_BLOCKED", status)
-        self.assertIn("no bundled icon images", attribution)
-        self.assertIn("separate pass", attribution)
-        self.assertNotIn("Lucide", attribution)
+        self.assertIn("not yet verified", self.read("RELEASE_STATUS.md"))
         root = self.manifest("plugin.json")["extensions"]["com.openai"]["interface"]
         codex = self.manifest(".codex-plugin/plugin.json")["interface"]
         for iface in (root, codex):
-            self.assertNotIn("logo", iface)
-            self.assertNotIn("composerIcon", iface)
-        self.assertNotIn("logo", self.manifest(".antigravity-plugin/plugin.json"))
-        self.assertFalse((ROOT / "assets").exists())
+            for key in ("logo", "composerIcon"):
+                self.assertTrue((ROOT / iface[key]).is_file())
+        self.assertTrue((ROOT / self.manifest(".antigravity-plugin/plugin.json")["logo"]).is_file())
 
     def test_rebranded_handoff_contract_is_not_an_old_protocol_claim(self):
         handoff = self.read("skills/loom-foo-handoff/SKILL.md")
         framing = self.read("skills/loom-foo-handoff/references/CHAT_TEXT_TRANSPORT.md")
-        self.assertIn('version: "0.11.1"', handoff)
+        version = next(x["version"] for x in self.manifest("SKILL_INVENTORY.json")["skills"] if x["id"] == "loom-foo-handoff")
+        self.assertIn(f'version: "{version}"', handoff)
         self.assertIn("Protocol: loom-foo Chat/Text Handoff v0.3", framing)
 
     def test_bundle_version_and_skill_versions(self):

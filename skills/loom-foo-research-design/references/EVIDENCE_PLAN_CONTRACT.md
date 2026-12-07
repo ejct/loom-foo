@@ -1,7 +1,7 @@
 ﻿# Evidence Plan Contract
 
 
-An Evidence Plan is a pre-evidence decision artifact. It specifies what evidence is worth acquiring, why it can discriminate the live alternatives, and how the result will be interpreted without overclaiming.
+An Evidence Plan precedes planned acquisition. It specifies what evidence is worth acquiring for a bounded knowledge goal or decision, how it can answer the question or discriminate live alternatives when required, and how the result will be interpreted without overclaiming. Preliminary orientation may precede it.
 
 
 The contract is semantic, not a fixed output template. Omit fields that are immaterial to a small case.
@@ -11,7 +11,7 @@ The contract is semantic, not a fixed output template. Omit fields that are imma
 
 
 ### 1. Decision / intended use
-State the concrete decision, transition, or claim the evidence can affect.
+State the concrete knowledge question, decision, transition, or claim the evidence can inform.
 
 
 Bad:
@@ -19,6 +19,7 @@ Bad:
 
 
 Better:
+- "describe which documented mechanisms exist in a defined source corpus"
 - "decide whether architecture A may rely on capability X"
 - "decide whether candidate B warrants another implementation iteration"
 - "decide whether a UX issue is caused by discoverability rather than task complexity"
@@ -53,7 +54,7 @@ A hypothesis is useful when it makes a discriminating prediction. It is not mand
 
 ### 4. Evidence-value gate
 Record the qualitative judgment:
-- why new evidence can change the decision;
+- why new evidence can materially improve knowledge or change the decision;
 - why current evidence is insufficient;
 - whether a cheaper check exists;
 - why the expected information justifies the cost/risk.
@@ -63,7 +64,7 @@ A numeric score is not required.
 
 
 ### 5. Identifiability / discriminating observation
-Name the observation that would separate the alternatives.
+When the question requires discrimination, name the observation that would separate the alternatives. Otherwise specify what observations would answer the descriptive/exploratory question and how adequacy is judged.
 
 
 If the same likely result is compatible with every live explanation, the plan is not discriminating enough.

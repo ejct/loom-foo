@@ -32,6 +32,10 @@ A route is a selection of **how a project reaches the owner outcome from the ver
 | Finish | What demonstrates the owner outcome is achieved, or when continuation is unjustified? |
 | Authority | Which decisions/actions are already authorized, proposed, or require a new approval? |
 
+## Conditional research programme
+
+A broad research programme is an application of the Project Route Plan, not a new required artifact. Preserve the intended knowledge outcome, current landscape and source limits; organize known branches and dependencies, detail the next justified checkpoint, and keep later work provisional until findings warrant it. If orientation materially affects the route, plan a bounded discovery step. A plan-only request does not authorize execution. Evidence Plans remain the research-design owner's artifact; a frozen confirmatory plan is not silently modified by discoveries. Track material changes and reuse existing research state; no mandatory registry, global coverage percentage or repeated approvals.
+
 ## Example: recovering a blocked source-led investigation
 
 **Goal:** Obtain the primary record, or document an evidence-backed inability to reach it under the authorized constraints. **Baseline:** One official collection is identified, access is blocked; several other catalogs were already searched with recorded negative results. **Assumption:** A second authorized access channel may exist.

@@ -1,6 +1,6 @@
 # change-review — detailed conditional method (PD_CHANGE_LENSES.md)
 
-> Source: exact private Loom-foo 0.35.1 `SKILL.md`. L1 retains activation, goal and authority precedence. Below sections are preserved in full, in source order; `references/...` paths refer to the owning skill root. Read this file only when its explicit L1 trigger applies.
+> Source: exact private Loom-foo 0.35.1 `SKILL.md`. L1 retains activation, goal and authority precedence. Original sections are retained in source order, with active discovery guidance added in change-review 0.8.0; `references/...` paths refer to the owning skill root. Read this file only when its explicit L1 trigger applies.
 
 ## 5. Review the affected surface, not the whole universe
 
@@ -20,6 +20,8 @@ Do not turn a small change into a whole-project audit by default.
 ## 6. Use proportional review lenses
 
 Use only lenses material to the change. For consequential reviews read `references/REVIEW_LENSES.md`.
+
+**Active review discovery.** For a material lens, select a concrete inspection, trace, counterexample, scenario walk, comparison or authorized probe capable of exposing the relevant failure mechanism. Examine the affected artifact and surrounding dependencies rather than merely answering generic quality questions. Where material, inspect interactions between selected lenses and consequential gaps in the examined surface. Preserve genuine non-risks and distinguish unexamined properties from supported conclusions. Do not require an exhaustive lens matrix, additional agents or a separate discovery pass for a small resolved change.
 
 Potential lenses:
 - functional/semantic correctness;

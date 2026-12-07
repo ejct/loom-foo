@@ -1,0 +1,4 @@
+interface:
+  display_name: Evidence Assessment
+  short_description: Assess collected evidence and uncertainty
+  brand_color: '#F2B705'

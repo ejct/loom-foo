@@ -1,4 +1,4 @@
-name: Validate loom-foo source preview
+name: Validate and publish loom-foo
 on:
   push:
     branches: [main]
@@ -17,11 +17,41 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install YAML validation dependency
-        run: python -m pip install --disable-pip-version-check --quiet PyYAML==6.0.2
-      - name: Validate generic Skills and private-data boundaries
-        run: python scripts/validate_distribution.py
-      - name: Verify fail-closed release builder
-        run: python -m unittest discover -s tests -v
-      - name: Check email intake source package
-        run: python skills/loom-foo-email-intake/tests/test_static.py
+      - run: python -m pip install --disable-pip-version-check --quiet PyYAML==6.0.2
+      - run: python scripts/validate_distribution.py
+      - run: python -m unittest discover -s tests -v
+      - name: Validate exact approved release and build archive
+        run: |
+          set -euo pipefail
+          python scripts/stage_approved_release.py "$RUNNER_TEMP/payload"
+          python scripts/check_candidate.py "$RUNNER_TEMP/payload"
+          python scripts/build_public_release.py --generic-source "$RUNNER_TEMP/payload" --approved-index release/0.100.0.json --output "$RUNNER_TEMP/loom-foo-0.100.0.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: loom-foo-0.100.0
+          path: ${{ runner.temp }}/loom-foo-0.100.0.zip
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: loom-foo-0.100.0
+          path: dist
+      - name: Publish authorized 0.100.0 release once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          test "$(python -c 'import json; print(json.load(open("SKILL_INVENTORY.json"))["bundle_version"])')" = 0.100.0
+          if gh release view v0.100.0 >/dev/null 2>&1; then
+            echo 'Release already exists; no replacement performed.'
+            exit 0
+          fi
+          (cd dist && sha256sum loom-foo-0.100.0.zip > SHA256SUMS.txt)
+          gh release create v0.100.0 dist/loom-foo-0.100.0.zip dist/SHA256SUMS.txt --target "$GITHUB_SHA" --title 'Loom-foo 0.100.0' --notes '54 Agent Skills. Magic Word, closed-loop execution, Local Learning, new reasoning methods, and Community License 1.0. See CHANGELOG.md. Client installation and behavior are not certified by static checks.'

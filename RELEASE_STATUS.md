@@ -1,24 +1,23 @@
-# loom-foo — release status
+# Release status
 
-**PUBLIC_SOURCE · PUBLICATION_BLOCKED · DISTRIBUTION_NOT_RELEASED**
+**Loom-foo 0.100.0 — public source release.**
 
-As of 27 November 2026, `ejct/loom-foo` is publicly accessible. This is a **source preview**, not a vetted tagged distribution or a marketplace release.
+54 skills, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
 
-## Current state
+## Compatibility
 
-- Source candidate **0.58.0**, 44 independently versioned Agent Skills and five native host manifests. Skill Engineering is excluded from the public distribution; the previous source preview remains historical.
-- Added Translation, Translation Analysis and Terminology; expanded 27 existing skill versions across evidence, planning, language, design, engineering and knowledge work.
-- The separately installed owner-private ChatGPT plugin was observed at 0.57.0 before generic source reconciliation. The public source excludes owner-only Knowledge profiles and binary assets. Matching bundle labels do not establish identical archives, host routing or installation.
-- GitHub Issues is available for non-sensitive support; no confidential reporting channel has been verified.
-- No published GitHub Releases.
+| Client | Source format | Fresh-context installation and behavior |
+|---|---|---|
+| ChatGPT | `plugin.json` | Not verified for this release |
+| Codex | `.codex-plugin/plugin.json` | Not verified |
+| Claude | `.claude-plugin/plugin.json` | Not verified |
+| Google Antigravity | `.antigravity-plugin/plugin.json` | Not verified |
+| Gemini CLI | `gemini-extension.json` | Not verified |
 
-## Outstanding gates
+## Getting started
 
-1. **Confidentiality and Git history — accepted known exposure.** A targeted review confirmed personal contact metadata and private development identifiers in historical commits. On 22 November 2026 the maintainer chose to retain the existing public history and accept those known disclosures without rewriting history. This is **not** an assertion of full history clearance or absence of credentials in every Git object. Reopen remediation if a real secret or materially different sensitive exposure is later found.
-2. **Exact release source.** Confirm intended candidate bytes, version and file hashes; obtain an actual owner approval before generating or labeling a public distribution.
-3. **Attribution and rights.** The maintainer confirmed that the prior product name refers to the same project, so the rename/notice wording alone is not a third-party rights blocker. Review any independently sourced code, assets or contributions before including them in a release.
-4. **Support and privacy.** Verify a private vulnerability-reporting route and a confidential privacy-request channel. Public Issues are inappropriate for sensitive disclosures.
-5. **Directory artwork.** Approved logo/composer assets are still deferred and may be required by native directory submissions.
-6. **Host validation.** Test installation and routing in relevant runtimes before claiming automatic selection or cross-host parity. Passing static CI is not runtime evidence.
+Clone `https://github.com/ejct/loom-foo.git` or obtain a versioned archive from GitHub Releases. Inspect [the inventory](SKILL_INVENTORY.json). Cloning or downloading does not install the plugin. Use your client's documented installation procedure for the relevant format. With the skill available, `loom-foo` is the natural invocation; concrete user tasks take precedence. ChatGPT may provide explicit `@loom-foo` selection when the plugin is available.
 
-**Public repository visibility does not imply publication clearance, a tagged release, marketplace listing, updated plugin installation or changed consumer pins.**
+## Release boundaries
+
+Source-available under the [Community License](LICENSE); earlier valid MIT permissions survive. Static source checks and packaging checks do not establish runtime discovery, selection, or efficacy. See [Support](SUPPORT.md) for contact options; dedicated confidential reporting channels are not yet verified.

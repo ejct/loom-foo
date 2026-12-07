@@ -35,7 +35,7 @@ For consequential revisions check the failure modes implicated by the actual cha
 
 ## 19. Workflow Configurator (opt-in)
 
-Use this mode only when the user asks to configure loom-foo for a particular task, conversation session, or project. Produce a reviewable settings draft and a ready-to-use task instruction derived from it. Do not route ordinary requests through a setup dialogue or change the ordinary Task Brief contract.
+Use this mode only when the user explicitly asks for a task-specific workflow instruction/settings draft (for a particular task, session, or project), including a handoff from `loom-foo-configurator`. General Loom-foo setup/configuration, readiness diagnosis, and learning settings are owned by Configurator. This mode retains the task workflow draft, not plugin configuration or persistent project mutation. Produce a reviewable settings draft and a ready-to-use task instruction derived from it. Do not route ordinary requests through a setup dialogue or change the ordinary Task Brief contract.
 
 This mode describes how a task should be handled; it does not change the actual runtime, load or install skills, install agent roles, launch agents, or modify every skill's behavior. State the difference between a requested target runtime and the runtime actually available. Never claim a draft was applied merely because it was produced.
 

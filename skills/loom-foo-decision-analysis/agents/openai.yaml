@@ -1,0 +1,4 @@
+interface:
+  display_name: Decision Analysis
+  short_description: Analyze bounded alternatives and decision evidence
+  brand_color: '#F2B705'

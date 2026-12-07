@@ -1,58 +1,124 @@
-# loom-foo · v0.58.0
+# loom-foo · v0.100.0
 
-**A little more know-how for your AI agents.**
+**Kung fu for your agents.**
 
-**Language:** English · [Українська](README.uk.md)
+English · [Українська](README.uk.md)
 
-44 specialized Agent Skills in one bundle, for design, research, writing, translation, planning, engineering and knowledge work.
+Loom-foo is a collection of Agent Skills that gives your AI agent professional methods for design, research, reasoning, writing, planning, and engineering.
 
-Skill Engineering is an internal development tool and is not included in the public bundle.
+Describe what you want to accomplish. Your agent can figure out how to approach it, choose the relevant skills, and put them to work.
 
-Give your assistant a task as you normally would. Loom-foo gives it methods to choose from, combine when useful, and apply to the work at hand.
+## The Magic Word
 
-> **Source preview.** The source is available here; a tagged distribution or marketplace release is not available yet. See [release status](RELEASE_STATUS.md).
+> loom-foo
+
+That's it.
+
+Sometimes you know exactly what you want. Sometimes you're curious to see where things can go.
+
+Invoke Loom-foo on its own to let your agent explore the context, discover opportunities, and pursue a worthwhile direction.
+
+**One word. Meaningful progress.**
+
+## A little less hand-holding
+
+### You don't have to know how.
+
+You don't need to be a researcher to commission research, an architect to evaluate a system, or a designer to explore a design problem.
+
+Loom-foo provides professional methods your agent can select, combine, and adapt to the task at hand.
+
+### Curiosity is useful.
+
+An unexpected connection. An overlooked possibility. A better question.
+
+Sometimes the most valuable contribution is something you hadn't thought to ask for. Loom-foo encourages agents to recognize these opportunities and develop them into something useful.
+
+### Think twice. Act once.
+
+Check assumptions before building on them. Examine the evidence before drawing conclusions. Review the result before calling it done.
+
+Loom-foo incorporates critical thinking, verification, and self-correction into the way your agent works.
+
+### Experience should count.
+
+A useful discovery or a mistake worth learning from shouldn't disappear when the conversation ends.
+
+Local Learning allows your agent to retain and reuse methodological experience across tasks and projects, within your privacy settings and available storage.
+
+### A receipt for the work.
+
+What methods were used? What was examined? What was actually done? What remains uncertain?
+
+The Answer Receipt provides a concise account of the agent's work, making its results easier to inspect and evaluate.
+
+## What's inside
+
+A growing collection of interconnected skills spanning six areas of competence.
+
+| Area | Capabilities |
+| --- | --- |
+| **Design** | Product and interaction design, information architecture, visual identity, typography, design systems |
+| **Research** | Exploration, evidence acquisition and assessment, conceptual modeling, analytical and quantitative reasoning, systems thinking |
+| **Planning** | Intent understanding, problem framing, decision analysis, proposals, project planning |
+| **Engineering** | Architecture, specifications, agent workflows, execution control, review and verification |
+| **Writing** | Narrative, prose, editorial review, UX writing, translation and terminology |
+| **Knowledge** | Source retrieval, knowledge extraction, context recovery and knowledge maintenance |
+
+Skills work independently or complement one another. You don't need to memorize their names or assemble workflows yourself.
+
+[Explore the skills](skills/) · [Skill inventory](SKILL_INVENTORY.json)
 
 ## How to use
 
-Once Loom-foo is installed in a compatible AI client, work as usual. Your assistant can select the relevant skills for your request, depending on the client's discovery and routing support.
+Once Loom-foo is available in your AI client, simply work as you normally would.
 
-In ChatGPT, if Loom-foo is installed and selectable, you can explicitly invoke it with `@loom-foo` alongside your task. You do not need to learn skill names or assemble a workflow yourself.
+- **Have a task?** Describe it in your own words.
+- **Want to explicitly involve Loom-foo?** Select the plugin or use the invocation mechanism supported by your client.
+- **Want to delegate the next move?** Use the Magic Word on its own.
 
-## What it helps with
+In ChatGPT, the explicit plugin invocation is `@loom-foo` where the plugin is available. Ordinary spelling variants such as `loom foo` and `loomfoo` are also recognized by the Magic Word guidance when the host makes the skill available.
 
-| Area | Typical work |
-| --- | --- |
-| Design | Product and UX concepts, interaction, visual identity, design systems, production handoff |
-| Research | Research plans, evidence gathering, assessment and grounded conclusions |
-| Writing and language | Drafting, editing, translation, translation analysis, terminology and UX writing |
-| Planning | Problem framing, decisions, project planning and continuity |
-| Engineering | Architecture, specifications, agent tasks, review and verification |
-| Knowledge | Context retrieval, knowledge intake, evidence-linked project stewardship |
+Native invocation and automatic skill discovery vary across AI clients.
 
-## How it works
+## Your agent. Your environment.
 
-Loom-foo follows the [Agent Skills format](https://agentskills.io/). Each skill provides instructions and, where useful, references or scripts. An assistant can select the relevant methods, load supporting material when needed and combine complementary skills.
+Loom-foo is built around the open [Agent Skills format](https://agentskills.io/), with distribution formats designed for:
 
-The emphasis is on concrete outcomes, evidence, proportional effort, explicit uncertainty and verification. Instructions do not grant permissions. Actual discovery, routing and execution depend on the host.
+- ChatGPT
+- Codex
+- Claude
+- Google Antigravity
+- Gemini CLI
 
-There is no required paid API, publisher-operated backend or central orchestrator.
+The skills themselves require no publisher-operated server, paid API, background daemon, or external orchestration service.
 
-## Availability and setup
+Local Learning uses permitted private storage where available and can be disabled. No automatic transmission of learning records to Loom-foo is required.
 
-This repository contains the [portable skills](skills/) and manifests for ChatGPT, Claude, Codex, Antigravity and Gemini. For source inspection or development:
+Your agent's capabilities, access, and permissions remain governed by your AI environment.
 
-```sh
-git clone https://github.com/ejct/loom-foo.git
-```
+## Getting started
 
-A source checkout is not an installation. Native setup and automatic selection depend on the client. This candidate is **not cleared for publication** as an installable public distribution.
+See [Release Status](RELEASE_STATUS.md) for available distributions, installation guidance, and verified platform support.
 
-For advanced source-based use, give a compatible agent access to the skill collection. See the [Agent Skills format](https://agentskills.io/) and your client's documentation.
+You can also explore the source directly in this repository.
 
-## Explore and contribute
+## Under the hood
 
-[All skills and versions](SKILL_INVENTORY.json) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Release status](RELEASE_STATUS.md)
+Each skill contains focused methodological guidance and supporting material that can be loaded when needed.
 
-Use [GitHub Issues](https://github.com/ejct/loom-foo/issues) for non-sensitive questions and bug reports. See [Security](SECURITY.md), [Privacy](PRIVACY.md) and [Terms](TERMS.md).
+Loom-foo combines selective skill activation, professional methods, fundamental reasoning, contextual initiative, and closed-loop execution.
 
-[MIT license](LICENSE) · Maintainer: [ejct](https://github.com/ejct).
+Actual activation and execution depend on the AI client and model. Skills provide guidance, not guarantees of correctness.
+
+## Explore
+
+[Skills](skills/) · [Changelog](CHANGELOG.md) · [What's new](WHATS_NEW.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md)
+
+[Privacy](PRIVACY.md) · [Security](SECURITY.md)
+
+---
+
+[Loom-foo Community License 1.0](LICENSE) — source-available. Free for personal, professional and internal business use, including paid work and ordinary outputs. Commercial redistribution and embedding into customer-facing product capabilities require separate permission under the license. Earlier MIT grants remain valid. For commercial inquiries use [Support](SUPPORT.md).
+
+Maintainer: [ejct](https://github.com/ejct).

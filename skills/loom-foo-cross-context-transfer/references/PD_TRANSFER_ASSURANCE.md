@@ -49,7 +49,7 @@ Use `VALIDATION_REQUIRED`.
 
 - "What can X teach Y?" -> this skill owns. When Y is a named user project, consume or obtain current project authority before target-fit conclusions; no knowledge-index requirement for target-free DISTILL or generic technique explanations.
 - "Design Y using X" -> `loom-foo-architecture-design` owns; this skill supplies transfer findings.
-- "Prepare proposal to adopt X" -> `loom-foo-proposal-refinement` owns; this skill supplies candidate local deltas.
+- "Prepare proposal to adopt X" -> `loom-foo-proposal-development` owns; this skill supplies candidate local deltas.
 - "Review whether X fits architecture Y" -> this skill evaluates transfer validity; architecture review can separately evaluate Y.
 
 Avoid recursive ownership.

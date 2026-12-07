@@ -1,0 +1,4 @@
+interface:
+  display_name: Translation
+  short_description: Translate and revise source-faithful texts
+  brand_color: '#F2B705'

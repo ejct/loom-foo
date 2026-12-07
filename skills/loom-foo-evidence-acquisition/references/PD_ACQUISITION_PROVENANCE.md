@@ -26,6 +26,10 @@ When transformed evidence is material:
 - preserve uncertainty or parser/model failure rather than inventing a value.
 
 Do not add unsupported interpretation, causal explanation, or evaluative judgment merely to make the package easier to read.
+### Quantitative calculation lineage (when material)
+
+For a material derived quantity, preserve the source/revision, eligible population and filters, observation unit, expected and obtained records when known, exclusions/missingness, units and conversions, inputs and formula/aggregation (including denominator, weighting and rounding when relevant). Reconcile comparable record counts without double-counting; distinguish a partial, unknown or failed retrieval from a valid zero. Keep the lineage recoverable through the existing evidence item or source pointer; do not invent missing counts or impose a separate artifact. Acquisition checks fidelity and arithmetic required by the plan, not causal meaning or decision sufficiency.
+
 ## 10. Preserve minimum useful provenance
 
 Provenance should be sufficient to recover what evidence came from where and how it was acquired when that matters.
@@ -59,7 +63,7 @@ Before packaging, perform an author-owned mechanical/fidelity check:
 - missing/unavailable/not-run items are explicit;
 - package claim/execution limits match the actual run.
 
-This does **not** assess whether the evidence is credible enough to accept a claim or decision. That belongs to `loom-foo-evidence-review`.
+This does **not** assess whether the evidence is credible enough to accept a claim or decision. That belongs to `loom-foo-evidence-assessment`.
 ## 12. Emit the Evidence Package
 
 The Evidence Package is one logical artifact. It may be tiny or may reference several raw artifacts.

@@ -7,8 +7,8 @@
 - `loom-foo-research-design` produces the controlling Evidence Plan.
 - `loom-foo-agent-task-design` may project one bounded acquisition step/task into an executor runtime; it is optional rather than mandatory.
 - domain-specific acquisition workflows may own their local procedure and emit or map into an Evidence Package.
-- `loom-foo-evidence-review` should assess the resulting package without requiring chat/tool-history reconstruction.
-- `loom-foo-decision-reconciliation` may later apply the Evidence Assessment to the decision surface.
+- `loom-foo-evidence-assessment` should assess the resulting package without requiring chat/tool-history reconstruction.
+- `loom-foo-decision-analysis` may later apply the Evidence Assessment to the decision surface.
 - bootstrap/runtime bindings resolve material execution access; they do not change evidence semantics.
 
 Avoid recursive ownership.
@@ -31,7 +31,7 @@ Before promotion, validate at least:
 - private/paid action without authority;
 - ordinary factual Q&A negative routing;
 - method-design request -> `loom-foo-research-design`;
-- evidence-interpretation request -> `loom-foo-evidence-review`;
+- evidence-interpretation request -> `loom-foo-evidence-assessment`;
 - attempted unsupported inference from raw evidence;
 - domain-specific acquisition workflow composition;
 - comparison against no-skill/default execution;

@@ -24,7 +24,7 @@ SECRET = re.compile(r"(?:ghp|gho|ghs|github_pat)_[A-Za-z0-9_]{20,}|sk-proj-[A-Za
 PRIVATE_LOCATOR = re.compile(
     r"https?://(?:docs|drive)\.google\.com/(?:document/d/|file/d/|drive/folders/)[A-Za-z0-9_-]{16,}"
 )
-ASSETS = ()  # UI artwork is intentionally deferred in generic sources
+ASSETS = ("assets/loom-foo-mark-v3.png",)
 
 
 # Plain local Markdown links only; external targets and fragment anchors are not
@@ -166,7 +166,11 @@ def check(root: Path = ROOT) -> dict:
 
     for path in root.rglob("*"):
         if path.is_file() and path.suffix.lower() in {".md", ".json", ".yaml", ".yml", ".py", ".txt", ".sh"}:
-            if ("Loom" + "Loom") in path.read_text(encoding="utf-8"):
+            brand_text = path.read_text(encoding="utf-8")
+            if path.relative_to(root).as_posix() == "ATTRIBUTION.md":
+                historical = "Copyright (c) 2026 " + "Loom" + "Loom contributors"
+                brand_text = "\n".join(line for line in brand_text.splitlines() if line != historical)
+            if ("Loom" + "Loom") in brand_text:
                 fail("deprecated product brand in current source: " + str(path.relative_to(root)))
 
     for problem in broken_relative_markdown_links(root):
@@ -174,10 +178,10 @@ def check(root: Path = ROOT) -> dict:
 
     missing_assets = [p for p in ASSETS if not (root / p).is_file()]
     if missing_assets:
-        warnings.append("UNEXPECTED_UNRECOVERED_ART: " + ", ".join(missing_assets))
-    warnings.append("PUBLIC_SUBMISSION_ICON_PASS_PENDING: generic manifests omit UI artwork")
+        fail("MISSING_BRAND_ASSET: " + ", ".join(missing_assets))
+    warnings.append("Native client behavior and directory acceptance are not established by static checks")
     return {
-        "status": "STATIC_PASS_PRIVATE_CANDIDATE" if not errors else "STATIC_FAIL",
+        "status": "STATIC_PASS_GENERIC_SOURCE" if not errors else "STATIC_FAIL",
         "skills": len(actual),
         "bundle_version": ver,
         "manifests": len(MANIFESTS),

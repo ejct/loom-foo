@@ -8,7 +8,7 @@ Use this skill when the requested primary output is a concrete task for another 
 
 Do not use it as the primary owner when the user is asking for:
 
-- a project proposal -> `loom-foo-proposal-refinement` owns;
+- a project proposal -> `loom-foo-proposal-development` owns;
 - architecture creation/evolution -> `loom-foo-architecture-design` owns;
 - architecture evaluation -> `loom-foo-architecture-review` owns;
 - same-workstream context continuation -> `loom-foo-handoff` owns restoration first;
@@ -147,6 +147,20 @@ Apply the following **counterexample checks** internally, not as a new required 
 5. Did Task Design itself narrow the agreed outcome to what is easy to test? Restore the **accepted delegated** scope and continue normal QA. If the **upstream accepted plan** is too narrow for the owner's current goal, report that gap to the appropriate planning/decision owner without silently rewriting its Work Units or declaring the parent closed.
 
 If a mismatch can be fixed locally, correct it before `TASK_READY`. A concrete goal-substitution issue is also an observable `GOAL_SUBSTITUTION` signal for L1 event-conditioned assurance; use multi-pass only when local correction leaves material competing requirements, dependent invariants or consequential regressions. A missing criterion alone does not justify adding review ceremony.
+
+### Acceptance Feasibility — local construction check
+
+Complement Goal Fidelity with its inverse: a correct delegated result must have a feasible authorized path to acceptance. For each material criterion, resolve only the dimensions that could change execution:
+
+- **Semantic necessity:** Is this a required property of the delegated result, a protected invariant, or a later root/operational obligation? Do not convert an incidental test mechanism into a product requirement.
+- **Evidence:** What sufficient observable and actual source can establish the claim? Evidence of no activity is different from absence of activity records. Use existing enforcement, logs or bounded comparisons only to the extent they prove the required property. Do not infer an unobservable negative.
+- **Temporal feasibility:** At what stage can the evidence exist? A reviewer must not be required to establish a future transition that depends on its own positive verdict. Keep later criteria assigned to the coordinator/operator at their actual stage; root acceptance waits for all its obligations.
+- **Actor capability and authority:** Can the assigned verifier obtain the evidence with its actual tools, workspace and permitted actions? Do not require a forbidden operation, expand permissions implicitly, or ask a worker to certify effects outside its observation boundary. An authorized observer may provide evidence if the contract permits.
+- **Runtime interpretation:** When dispatch or acceptance is machine-interpreted, check the actual target parser/schema/projection against the brief, not merely its human-readable wording. Confirm recognized criteria and their responsible stage before costly execution where a material mismatch is plausible. If the runtime cannot be inspected, qualify feasibility instead of claiming observed compatibility.
+
+Examples: a classification fixture that also requires proof of unrecorded external-resource inactivity has an evidence gap; a read-only fixture forbidding the only Git-status probe contradicts its own evidence requirement; a pre-finalization reviewer asked to prove Done creates a temporal cycle; a plain-text label ignored by a Markdown-heading parser creates a projection defect. In each case identify the genuine requirement, repair the authorized brief, fixture or verification route and retain material uncertainty. A real security requirement without sufficient evidence stays unresolved; a simple reversible local rename needs no additional artifact or ceremony. If the controlling contract must change beyond delegated authority, obtain the specific decision; preserve prior evidence and historical verdicts. Do not remove genuine obligations to manufacture a successful run.
+
+Apply this check locally alongside Goal Fidelity and Next-Step Readiness. If material contradictions remain after the smallest correction, use event-conditioned assurance (`ACCEPTANCE_GAP`) or route the precise unresolved authority/capability issue; do not start a mandatory review cycle.
 
 ## 5A. Conditional source-signed context slices (P2)
 

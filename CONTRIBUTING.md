@@ -6,7 +6,7 @@ Thanks for helping improve the Agent Skills collection. You can suggest a change
 
 - Check the [README](README.md), [Ukrainian README](README.uk.md), and [skill inventory](SKILL_INVENTORY.json) to locate the relevant skill and its current contract.
 - Keep one understandable concern per PR. For unrelated changes, use separate PRs.
-- This is a **public source preview**, not a tagged marketplace release. A merged PR does not install or publish a plugin.
+- This is a **public source repository**. A merged PR does not by itself install a plugin or establish marketplace availability.
 - **Never include** personal profiles, internal project details, private documents, credentials, private source/release identifiers, unlicensed assets, or confidential issue details. For sensitive concerns, consult [SECURITY.md](SECURITY.md) and [SUPPORT.md](SUPPORT.md); public Issues are not a secure reporting channel.
 
 ## Make a change
@@ -42,6 +42,10 @@ python3 -m unittest discover -s tests -v
 ```
 
 These are static/source and deterministic checks only. If claiming automatic skill selection, host-specific installation, or improved agent performance, provide actual host observations; do not infer them from CI.
+
+## Contribution rights
+
+Submit only material you have the right to contribute under the current LICENSE. Disclose relevant third-party rights. Where separate commercial licensing of your contribution requires additional permission, obtain that permission before acceptance. A pull request alone does not establish it.
 
 ## PR information
 

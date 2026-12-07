@@ -30,6 +30,10 @@ Do not assign criticality when only a low-fidelity screenshot suggests it. Do no
 
 Use identical tasks/context across alternatives. Identify what improves and regresses, including typographic clarity, screen real estate, information ordering, contrast, brand distinctiveness, implementation effort and flexibility. Choose a default only when trade-offs support it. Preserve acceptable unusual solutions.
 
+## Intent-blind interpretation (conditional)
+
+When the outcome depends on what the artifact communicates by itself, identify the exact version and realistic viewing/use context. Withhold the author's intended message, intended interpretation and rationale, while retaining necessary audience/task context, accessibility and safety information. Before unblinding, record and freeze the reviewer’s perceived purpose, apparent relationships, intended next action where relevant, ambiguities and the observable features that led to that interpretation. Then reveal the actual approved intent (or mark it unknown) and compare interpretation with it; distinguish material misunderstandings, reasonable alternative readings and legitimate ambiguity. An informed or same-context reviewer may still inspect artifact-first, but cannot claim a blind result after exposure to the intended answer; a genuinely separate context without that exposure is necessary to claim independent intent-blind review. Do not simulate users, equate one interpretation with audience comprehension, penalize intentionally open works, require this check for routine repairs or silently edit a review-only artifact.
+
 ## Independent review semantics
 
 Consulting Review instructions after creating the design in the **same conversation** remains self-check; no new independence arises from a label. If an independent evaluator is available and warranted, pass a frozen artifact plus brief without the author's justification or a prewritten verdict where practicable. Record actual reviewer, context and evidence rather than implying a separate agent ran.

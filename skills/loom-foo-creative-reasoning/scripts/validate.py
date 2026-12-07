@@ -26,7 +26,7 @@ if data.get('name')!=ROOT.name: errors.append('Name/folder mismatch')
 if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',ROOT.name) or len(ROOT.name)>64:
     errors.append('Invalid skill ID')
 metadata=data.get('metadata') or {}
-if metadata.get('version')!='0.2.0': errors.append('Wrong version')
+if metadata.get('version')!='0.5.0': errors.append('Wrong version')
 if metadata.get('family')!='design': errors.append('Wrong family')
 if metadata.get('project')!='loom-foo': errors.append('Wrong project')
 if not isinstance(data.get('description'),str) or len(data['description'])<40 or len(data['description'])>1024:
@@ -43,7 +43,7 @@ for clause in ['FIXED','FLEXIBLE','UNKNOWN','Concept Exploration Note','not a ma
     if clause not in text: errors.append(f'Missing expected contract clause: {clause}')
 try:
     fx=json.loads((ROOT/'tests/routing_cases.json').read_text(encoding='utf-8'))
-    if fx.get('skill')!=ROOT.name or fx.get('version')!='0.2.0': errors.append('Fixture identity/version mismatch')
+    if fx.get('skill')!=ROOT.name or fx.get('version')!='0.5.0': errors.append('Fixture identity/version mismatch')
     cases=fx.get('cases') or []
     if not cases: errors.append('Empty fixtures')
     ids=[x.get('id') for x in cases]
@@ -69,5 +69,5 @@ except (KeyError,ValueError,OSError,TypeError) as e:
 if errors:
     for err in errors: print('FAIL:',err,file=sys.stderr)
     sys.exit(1)
-print(f'STATIC PASS: {ROOT.name} v0.2.0, {npos} positive / {nneg} negative authored cases')
+print(f'STATIC PASS: {ROOT.name} v0.5.0, {npos} positive / {nneg} negative authored cases')
 print('NOT TESTED: host discovery, automatic routing, task execution, field impact')
