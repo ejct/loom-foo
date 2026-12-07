@@ -12,4 +12,4 @@ A mark should remain optically coherent at realistic use sizes; a brand may requ
 
 ## Distinguish roles
 
-Identity defines *what* visual relationships belong to the brand. Typography refines type craft; Icon Design builds functional or launcher symbols; Design Systems maps approved identity values to reusable product tokens and components; Graphic Design composes campaign artifacts. One integrated task can need multiple methods without mandatory skill chaining.
+Identity defines *what* visual relationships belong to the brand. Typography refines type craft; Symbol Design builds functional or launcher symbols; Design Systems maps approved identity values to reusable product tokens and components; Graphic Design composes campaign artifacts. One integrated task can need multiple methods without mandatory skill chaining.

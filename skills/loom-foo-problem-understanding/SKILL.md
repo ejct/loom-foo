@@ -1,12 +1,18 @@
 ---
 name: loom-foo-problem-understanding
-description: "Resolve blocking ambiguity into a bounded Understanding Model. Not routine task preprocessing or an already-owned artifact."
+description: "Resolve blocking ambiguity about a problem or situation into a bounded Understanding Model. Not ambiguity about what the user wants, routine task preprocessing or an already-owned artifact."
 compatibility: Agent Skills-compatible clients. May use project sources, connected tools, direct verification, external research, or bounded probes when available and proportionate.
 metadata:
   family: "planning"
   project: "loom-foo"
-  version: "0.5.0"
+  version: "0.8.0"
 ---
+
+<!-- loom-foo Execution Lifecycle v0.2: shared L1 projection -->
+**Execution lifecycle (shared L1).** Before substantive work on a Loom-foo task, apply `loom-foo-execution-control` Preflight: anchor the requested outcome and choose necessary methods, skills and references. Before terminal delivery, run Postflight against the actual requirements, actions and evidence; decide and execute feasible authorized material corrections. Before handing back unresolved work, challenge the proposed stopping reason, reconsider, and continue if a useful permitted action remains. Reuse the active task cycle; do not recursively invoke it for each consulted skill. If Execution Control or its references are inaccessible, perform these steps directly and qualify the limitation. The subject skill owns its result; preserve explicit cancellation, strict output, read-only/delegated scope, actual permissions, safety and specialist acceptance. Before committing to a material factual conclusion, practical recommendation or consequential route, identify the premises whose failure would change the result. Check unsupported decisive premises using the closest suitable evidence or direct test, irrespective of subjective confidence. Reuse existing adequate subject-owner checks; consult Sanity Check for unresolved bounded gaps and preserve specialist ownership. Correct, recheck changed conclusions or qualify unsupported reliance. Do not add ceremony to low-risk work or expand authority. No new authority, mandatory visible report, or host-hook claim follows.
+
+<!-- loom-foo Answer Receipt v0.4.1: shared presentation projection; v0.3 evidence contract retained -->
+**Answer Receipt v0.4.1 (presentation).** End ordinary user-facing prose with one compact receipt if any Agent Skill was actually consulted/applied. Strict JSON/XML/code-only, producer and parent SILENT contracts override the footer. This shared clause controls presentation over older local receipt examples; retain all v0.2/v0.3 evidence/Process Trail and specialized contracts. Use ordinary literal text lines in order: `Process · …` (when material distinct stages occurred), `Materials · …`, `Skills [Read / Refs / Applied] · …`, `Checks · …`, `Actions · …`, `Limits · …`, `Result · …`. Omit irrelevant/empty rows, not material exceptions; always show factual Result. One line per category when feasible; wrap long skill lists as compact continuation lines, not cards/tables/vertical skill panels. Prefer fine print, gray labels/versions, contrast for key results, inline code for literal object/skill IDs, error color only for material failures/blockers. No interpolation placeholders, dynamic components, or layout-only identities; readable copy/plain-text equivalent is the primary representation. Each triple stays adjacent to its actual skill ID and known version (unknown if material); explain qualifiers and concrete contributions, e.g. `●—● research-design v0.10.0 (model-reported: framed scope)` (illustrative; use actual values, never placeholder text). State model-reported provenance for the Applied axis once when shared, individually when mixed; show same-context review separately. Read: `FULL` ● only for identified contiguous model-visible exact SKILL.md through EOF; `PARTIAL` ◐; `METADATA_ONLY` ◐ + metadata only; `NOT_CONFIRMED` ?; `FAILED` ×. Refs: triggered only; ● all confirmed FULL, ◐ known incomplete, ○ known required none read, — none triggered, ? unknown; report material failed refs. Applied: ● concrete use evidenced/described, ◐ known incomplete, ○ known not applied, ? not evidenced; never infer from read. Materials use ● defined full scope, ◐ incomplete, ○ known unread, ? unknown, ⊘ blocked, × failed. Use ✓ only for evidence-supported scoped PASS, × failed, ? unverified/inconclusive, ○ known not run/not covered (qualify), — N/A, ! material limitation; no quarter circles or invented percentages. Counts of actions/probes are plain counts, not coverage or PASS. Use ordered Process Trail with actual repeated passes, known artifacts, findings and actor/provenance; don't invent events, independent actors, or effects. Preserve exact action target/state and material limits. No logging/tests merely for this footer. Use literal Markdown/plain text (explicit status words if needed) even if richer display is unavailable. See `docs/ANSWER_RECEIPT_V0.4.1.md` when accessible; this clause is standalone and changes no evidence schema, routing or specialized authority.
 
 <!-- loom-foo Answer Receipt v0.3: compact standalone projection -->
 **Answer Receipt.** Finish user-facing prose with one compact receipt naming only actually consulted/applied skills and versions, `SKILL.md` model-visible delivery (`FULL | PARTIAL | METADATA_ONLY | NOT_CONFIRMED | FAILED`), triggered L2 coverage, sources, checks, actions and limits. `FULL` requires complete contiguous exact text to EOF; a successful tool fetch alone is insufficient. Use ordered **Process Trail** for actual material review/repair/recheck stages, with artifact identity and honest `SAME_CONTEXT` versus observed separate actors. Never invent independent reviews, tests, host routing, publication or external effects. Omit the footer only for strict machine/code-only output contracts.
@@ -24,7 +30,7 @@ Core boundary:
 
 `materially ambiguous situation -> Understanding Model -> STOP or stronger owner`
 
-This skill owns **pre-owner ambiguity**, not generic critical thinking.
+This skill owns **pre-owner ambiguity about the problem or situation**, not generic critical thinking. If the intended user outcome, work mode, referent, scope, preferences or delegation itself remains materially unclear after ordinary interpretation/context recovery, use `loom-foo-intent-understanding` for that ambiguity. A clearly requested investigation of an unclear problem remains here or with the relevant research owner. Do not force an intent pass or reopen an already sufficient interpretation.
 
 ## L1 — ordinary execution and L2 selection
 
@@ -35,6 +41,10 @@ Reconstruct the exact ambiguity and distinguish facts, interpretations and unres
 - **Conflicting hypotheses, material alternatives or low-cost discriminating evidence would change the problem framing** → `references/PD_PROBLEM_CHALLENGE.md` (source H2 sections 6,7,8).
 
 **No-trigger:** a short, resolved ordinary case does not require all detailed references merely because this skill was selected. Existing specialist references linked inside these materials remain conditional on their original situations. A moved section does not grant new permissions or replace the owning L1 safeguards.
+
+**Conditional constructive clarification (L1).** Only after the blocking problem-ambiguity gate is satisfied, identify the particular missing operation that would change the next legitimate action. If the working representation conflates materially different subjects, states or scopes, attempt a discriminating pair and selectively refine the missing distinction; consult `loom-foo-conceptual-modeling` only for a substantive unresolved representation subproblem. If the blockage instead concerns what follows from rival interpretations or incompatible premises, consult `loom-foo-analytical-reasoning` only for the unresolved inference after the ordinary local challenge. Select the one relevant operation, not all reasoning skills; preserve the bounded Understanding Model and downstream owner. If the specialist is unavailable, use the smallest local check or retain the exact unknown. No consultation for routine interpretation, cheap direct evidence, settled problem, or downstream design/evidence-plan work.
+
+**Conditional Poetics (L1).** Only after the material problem ambiguity gate is satisfied, when the first interpretation obscures a plausible constraint, tension or property, examine actual evidence and alternative framings. If a different understanding can change the next legitimate action, read `references/POETICS.md`; read `references/POETICS_RESEARCH.md` when the domain-specific distinction or contrast is needed. Apply only relevant moves; retain the subject owner and preserve the user goal, known facts, existing owner boundaries and the bounded Understanding Model outcome. Do not load for routine task interpretation, user-intent clarification, a settled problem or downstream design work. No new mandatory phase, quality score or owner handoff. If the reference is unavailable, continue ordinary subject-owner work and do not claim delivery.
 
 ## 1. Routing gate
 
@@ -54,11 +64,11 @@ Do not use as primary owner when:
 
 Typical direct routes:
 
-- bounded project proposal -> `loom-foo-proposal-refinement`;
+- bounded project proposal -> `loom-foo-proposal-development`;
 - frozen/new architecture -> `loom-foo-architecture-review` / `loom-foo-architecture-design`;
 - bounded empirical uncertainty -> `loom-foo-research-design`;
-- existing evidence body -> `loom-foo-evidence-review`;
-- bounded alternatives/action synthesis -> `loom-foo-decision-reconciliation`;
+- existing evidence body -> `loom-foo-evidence-assessment`;
+- bounded alternatives/action synthesis -> `loom-foo-decision-analysis`;
 - bounded implementation/change -> relevant change owner.
 
 If the apparent downstream artifact is explicit but its framing is too unstable for that owner to proceed defensibly, use problem-understanding only for the blocking ambiguity, then hand off.

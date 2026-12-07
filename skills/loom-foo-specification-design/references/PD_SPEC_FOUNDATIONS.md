@@ -53,7 +53,7 @@ Typical triggers:
 Do not use this skill as the primary owner when the requested output is:
 
 
-- whether a project-local change should be adopted -> `loom-foo-proposal-refinement`;
+- whether a project-local change should be adopted -> `loom-foo-proposal-development`;
 
 
 - a new or changed architecture -> `loom-foo-architecture-design`;

@@ -1,0 +1,4 @@
+interface:
+  display_name: Email Intake
+  short_description: Find and reconstruct source-grounded email evidence
+  brand_color: '#F2B705'

@@ -24,7 +24,8 @@ FORBIDDEN_COMPONENTS = {
 }
 FORBIDDEN_NAMES = {
     "PRIVATE_BUILD_README.md", "OWNER_PRIVATE_GOOGLE_DRIVE_OPERATING_POLICY.md",
-    "ATLAS_CONTEXT_PROFILE.md", "ATLAS_INTAKE_PROFILE.md",
+    "ATLAS_CONTEXT_PROFILE.md", "ATLAS_INTAKE_PROFILE.md", "ATLAS_CANDIDATE_DELTA.md",
+    "HISTORICAL_KNOWLEDGE_PROFILE.md", "GREATER_VICTOR_CONTEXT_PROFILE.md", "OWNER_PRIVATE_LEARNING_JOURNAL.md",
 }
 BLOCKED_SUFFIXES = {".pyc", ".p12", ".pem", ".key", ".sqlite"}
 DRIVE_ID = re.compile(r"https?://(?:docs|drive)\.google\.com/(?:document/d/|file/d/|drive/folders/)[A-Za-z0-9_-]{16,}")
@@ -80,7 +81,11 @@ def scan_content(name: str, raw: bytes):
         if DRIVE_ID.search(s): raise Reject(f'private source locator detected: {name}')
         if PRIVATE_SOURCE_REFERENCE.search(s):
             raise Reject(f'private development source identifier: {name}')
-        if ("Loom" + "Loom") in s:
+        brand_text = s
+        if name == "ATTRIBUTION.md":
+            historical_notice = "Copyright (c) 2026 " + "Loom" + "Loom contributors"
+            brand_text = "\n".join(line for line in s.splitlines() if line != historical_notice)
+        if ("Loom" + "Loom") in brand_text:
             raise Reject(f'deprecated product brand in public package: {name}')
         # A deliberately strict default: public author contact metadata must be
         # externally reviewed and stored in an expressly allowed manifest only.

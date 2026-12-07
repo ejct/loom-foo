@@ -1,0 +1,4 @@
+interface:
+  display_name: Independent Derivation
+  short_description: Derive independent alternatives before comparison
+  brand_color: '#F2B705'

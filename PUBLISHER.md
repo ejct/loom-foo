@@ -1,6 +1,6 @@
-# Publisher identity and contact — public source preview
+# Publisher identity and contact — public source release
 
-**Status:** publicly accessible source metadata; final distribution approval remains outstanding.
+**Status:** public source and release metadata.
 
 ## Source-facing identity
 
@@ -10,7 +10,7 @@
 - **Claude / Antigravity `author.name`:** `ejct` with the same GitHub URL.
 - **Gemini manifest:** no author field is invented merely for cross-platform symmetry.
 
-Using an account handle for attribution does **not** establish copyright ownership of every file or asset. The inherited MIT copyright line remains in `LICENSE`.
+Using an account handle for attribution does **not** establish copyright ownership of every file or asset. The current LICENSE identifies the licensor; applicable historical MIT notices are preserved in ATTRIBUTION.md.
 
 ## Contacts and publication limits
 
@@ -21,6 +21,6 @@ Using an account handle for attribution does **not** establish copyright ownersh
 
 **Public contact options:** GitHub Issues for support and bug reports; optional GitHub Discussions for questions and ideas if enabled; links from [the maintainer's GitHub profile](https://github.com/ejct) to outside social/professional networks for private outreach. Neither Issues nor Discussions is a private messaging channel. Private vulnerability reporting applies only to security flaws, after it has been activated. No general-purpose private messaging channel is currently verified.
 
-**Release gate:** before a tagged release or directory submission, the owner confirms attribution, private contact channels and the exact reviewed package. This repository is already public, and its history still requires a confidentiality review.
+**Release scope:** the maintainer authorizes the exact distribution. Native directory submission and verification of confidential contact routes are separate activities.
 
 References: [Agent Plugins spec](https://agent-plugins.org/specification), [OpenAI submission rules](https://developers.openai.com/plugins/deploy/submission-errors), [GitHub vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository).

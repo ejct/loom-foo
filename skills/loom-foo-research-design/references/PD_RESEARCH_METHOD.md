@@ -64,6 +64,12 @@ When material, consider:
 - contamination and leakage checks.
 
 Do not cargo-cult these mechanisms into low-risk direct checks.
+### Adaptive Information Isolation — hypothesis-neutral acquisition
+
+When a preferred conclusion could materially bias a descriptive observation or source-acquisition subtask, express the task as neutral observable evidence obligations, including relevant supporting, contrary and limiting observations. Keep the actual knowledge goal at the required level, eligible sources/population, inclusion/exclusion rules, necessary definitions and facts, coverage, permissions and interpretation-critical constraints. Do not conceal counterevidence or narrow the search to desired findings.
+
+If a genuinely separate collector context is warranted and available, defer the nonessential preferred conclusion until initial observations are recorded; check inherited inputs and accessible source/tool scope before claiming blinding. Reveal material deferred context for final assessment, retain initial observations and explain revisions. In hypothesis-driven or confirmatory research, preserve the actual treatment, control, criteria and authorized sealing protocol; never strip a hypothesis or oracle needed for a valid method. A neutral prompt in an exposed context is useful reframing, not evidence of blindness. Evidence Acquisition retains faithful collection and Evidence Assessment retains claim interpretation. No compulsory blind study, separate worker or extra artifact.
+
 ## 10. Separate exploratory from confirmatory work
 
 Exploratory work is legitimate.

@@ -23,10 +23,10 @@ Use exactly one primary skill-local disposition:
 A bounded credible plan is ready for execution.
 
 ### `NO_NEW_EVIDENCE_NEEDED`
-Current evidence or decision state does not justify additional evidence acquisition.
+Current evidence or the intended knowledge/decision goal does not justify additional evidence acquisition.
 
 ### `NEED_CONTEXT`
-A specific missing decision, subject, constraint, or source prevents a defensible plan.
+A specific missing knowledge goal, decision, subject, constraint, or source prevents a defensible plan.
 
 ### `NEED_SPECIALIST_METHOD`
 The question is sufficiently clear, but correct design requires domain methodology the general skill should not improvise.
@@ -40,19 +40,20 @@ The request contains multiple materially independent evidence questions that sho
 These are skill-local workflow states, not foo-loom Core Kernel states and not project acceptance decisions.
 ## 17. Composition boundaries
 
-- `loom-foo-proposal-refinement` may hand off a `VALIDATION_REQUIRED` uncertainty to `loom-foo-research-design`.
+- `loom-foo-exploratory-research` may supply a sufficient landscape and bounded next question. Reuse it; no automatic rediscovery.
+- `loom-foo-proposal-development` may hand off a `VALIDATION_REQUIRED` uncertainty to `loom-foo-research-design`.
 - architecture workflows may hand off unresolved empirical assumptions or failure questions.
 - `loom-foo-cross-context-transfer` may supply external lessons or precedent; `loom-foo-research-design` still owns target-local evidence acquisition.
 - `loom-foo-research-design` may hand an accepted Evidence Plan to `loom-foo-agent-task-design` for executable task compilation.
-- evidence collected later should be interpreted by an evidence-review owner when available, not retroactively by changing the original plan.
+- evidence collected later should be interpreted by an evidence-assessment owner when available, not retroactively by changing the original plan.
 
 Do not create recursive ownership or silently absorb adjacent skills.
 ## Final checks
 
 Before returning `EVIDENCE_PLAN_READY`, verify that:
-- the decision that could change is explicit;
+- the bounded knowledge goal or decision is explicit;
 - the uncertainty is narrower than the whole project problem;
-- a plausible result can distinguish the live alternatives;
+- a plausible result can answer the question or distinguish live alternatives when the claim requires it;
 - a cheaper credible method was considered;
 - the method fits the intended claim;
 - measurement/oracle limitations are visible;

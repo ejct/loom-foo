@@ -64,6 +64,12 @@ Label topology honestly:
 Do not call self-verification independent.
 
 Independent verification may be required by a project/claim, but is not universally mandatory.
+### Adaptive Information Isolation — verdict versus oracle
+
+When a fresh first criterion judgment is already warranted and prior PASS/FAIL reports or advocacy could materially bias it, defer those judgments until the initial property-level observation is frozen, provided real context separation and needed evidence are available. Keep exact candidate/base, controlling criteria, authorized measurement method, legitimate reference answer/oracle (accessible to the evaluator or sealed in the authorized protocol as required), necessary observations, constraints and safety-relevant facts. A previous evaluator's verdict is not a substitute for an oracle. Preserve expected behavior and relevant failure context when reproducing a known defect or executing ordinary targeted regression.
+
+Check actual context inheritance and material access to withheld judgments; do not infer blindness from role names, separate threads or a request to disregard information already seen. After recording the initial judgment, reconcile it with material prior findings and counterevidence against the same authority and exact candidate; retain the first observation and explain any revision. Use existing criterion-level dispositions, distinguish context separation from independent sources/oracles/errors, and do not claim independent acceptance or require another verifier. If separation is unavailable, label same-context work or limit the claimed independence.
+
 ## 16. Builder claims are claims
 
 ### Exact-subject completion and evidence freshness

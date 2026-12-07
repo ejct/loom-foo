@@ -4,24 +4,24 @@
     "category": "Productivity",
     "developerName": "ejct",
     "displayName": "loom-foo",
-    "longDescription": "Turn complex product ideas and messy tasks into clear decisions and usable outputs. Explore UX directions, investigate evidence, shape plans and specifications, prepare AI-agent tasks, and review results with specialized skills matched to the work.",
-    "shortDescription": "Design, research & agent work",
+    "longDescription": "Professional methods your agent can choose and combine for design, research, reasoning, writing, planning, and engineering. Magic Word invites context-grounded initiative; Local Learning and Answer Receipt support continuity and inspection where available.",
+    "shortDescription": "Kung fu for your agents.",
     "brandColor": "#F2B705",
     "brandColorDark": "#FFD24A",
     "defaultPrompt": [
-      "Help me turn a rough product idea into a focused concept and next steps.",
-      "Review my interface design and suggest practical UX improvements.",
-      "Help me prepare a precise task for an AI coding agent, with scope and acceptance checks."
-    ]
+      "loom-foo"
+    ],
+    "logo": "./assets/loom-foo-mark-v3.png",
+    "composerIcon": "./assets/loom-foo-mark-v3.png"
   },
   "extensions": {
     "com.openai": {
-      "onboardingSkill": "./skills/loom-foo-onboarding/SKILL.md"
+      "onboardingSkill": "./skills/loom-foo-configurator/SKILL.md"
     }
   },
   "name": "loom-foo",
-  "version": "0.58.0",
-  "description": "Explore design, research, planning, writing and agent engineering with focused skills for clearer decisions and concrete deliverables.",
+  "version": "0.100.0",
+  "description": "Professional methods for design, research, reasoning, writing, planning, and engineering. Use Loom-foo alone to invite context-grounded initiative.",
   "author": {
     "name": "ejct",
     "url": "https://github.com/ejct"

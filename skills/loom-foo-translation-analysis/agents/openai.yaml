@@ -1,0 +1,4 @@
+interface:
+  display_name: Translation Analysis
+  short_description: Assess translation meaning and semantic drift
+  brand_color: '#F2B705'

@@ -1,0 +1,4 @@
+interface:
+  display_name: Knowledge Extraction
+  short_description: Extract reusable knowledge from supplied sources
+  brand_color: '#F2B705'

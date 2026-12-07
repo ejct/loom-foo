@@ -12,6 +12,8 @@ The event trigger is a **cue**, not itself proof of error. Decide based on the e
 | `RISKY_PRECONDITION` | permissions plus source-specific preconditions | verification grants action authority |
 | `GOAL_DRIFT` | compare accepted goal with short, feasible alternative | verification is necessarily the main deliverable |
 
+For `RECOMMENDATION_PREMISE`, use the actual goal and constraints, primary evidence of factual premises, direct feasibility checks, or an appropriate comparison with realistic alternatives. Distinguish evidence that an option exists from evidence it fits this user or will produce the desired outcome. If the decisive premise remains unsupported, make the reliance boundary explicit; a speculative experiment may still be useful.
+
 ## Local artifact probe
 
 `scripts/check_local_artifact.py --root ROOT --path FILE [--sha256 EXPECTED]`:

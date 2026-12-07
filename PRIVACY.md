@@ -1,7 +1,7 @@
 # loom-foo Privacy Policy
 
-**Last updated:** 21 November 2026  
-**Applies to:** the public generic `loom-foo` source candidate (version tracked in `SKILL_INVENTORY.json`; no tagged distribution yet)  
+**Last updated:** 7 December 2026  
+**Applies to:** the public generic `loom-foo` release (version tracked in `SKILL_INVENTORY.json`)  
 **Project maintainer:** `ejct` (GitHub account; https://github.com/ejct)
 
 ## 1. Scope
@@ -12,11 +12,15 @@ This policy describes the data practices of the **generic distributed loom-foo p
 
 ## 2. What the distributed package does and does not collect
 
-As provided in the current generic source candidate, the generic package does not include a publisher-operated account system, advertising system, analytics tracker, remote telemetry endpoint, or backend that automatically receives users' conversations.
+As provided in the current generic source, the generic package does not include a publisher-operated account system, advertising system, analytics tracker, remote telemetry endpoint, or backend that automatically receives users' conversations.
 
 Merely installing or invoking a loom-foo Skill does **not** send the user's prompts, files, or workspace content to the project maintainer through an infrastructure service operated by this package.
 
 This does **not** mean that using loom-foo involves no personal-data processing. The AI host and any tools or connections the user enables may process prompts, files, tool inputs, results, and related technical information according to their own policies.
+
+## Local Learning
+
+When the relevant guidance is active, Local Learning is enabled by default for eligible tasks and projects. It is intended to retain only minimized, permitted methodological experience and reuse it across work where appropriate. Use a native private learning journal only when the host makes it available, its destination and effective audience are verified, and the user authorizes the relevant persistence. Project-restricted information must remain within its permitted scope. If those conditions are not met, use session-only learning rather than creating an unauthorized store. Users can disable Local Learning; the host controls its storage, access, retention and deletion. Shared Learning is not enabled. There is no publisher-operated learning-record transfer service.
 
 ## 3. Information you may choose to share with the project
 
@@ -69,4 +73,4 @@ Requests concerning data held by OpenAI, GitHub, your AI host or another connect
 
 This policy may be updated when the distributed package, support channels or processing practices change. The date at the top identifies the published version. Material changes should be reflected in the repository's change history.
 
-**Publication note:** This document is accessible in the public source repository. A separately vetted, tagged distribution has not yet been released.
+**Publication status:** See [Release Status](RELEASE_STATUS.md).

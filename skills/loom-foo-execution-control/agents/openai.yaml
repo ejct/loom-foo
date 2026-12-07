@@ -1,0 +1,4 @@
+interface:
+  display_name: Execution Control
+  short_description: Select methods, check results and challenge premature stops
+  brand_color: '#F2B705'

@@ -1,4 +1,4 @@
 interface:
   display_name: Knowledge Retrieval
-  short_description: Retrieve evidence-grounded project knowledge
+  short_description: Retrieve grounded project or authorized personal knowledge
   brand_color: '#F2B705'

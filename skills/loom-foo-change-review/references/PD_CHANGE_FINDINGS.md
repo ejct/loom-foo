@@ -1,6 +1,6 @@
 # change-review — detailed conditional method (PD_CHANGE_FINDINGS.md)
 
-> Source: exact private Loom-foo 0.35.1 `SKILL.md`. L1 retains activation, goal and authority precedence. Below sections are preserved in full, in source order; `references/...` paths refer to the owning skill root. Read this file only when its explicit L1 trigger applies.
+> Source: exact private Loom-foo 0.35.1 `SKILL.md`. L1 retains activation, goal and authority precedence. Original sections are retained in source order, with finding challenge and risk-sensitive reporting guidance added in change-review 0.8.0; `references/...` paths refer to the owning skill root. Read this file only when its explicit L1 trigger applies.
 
 ## 8. Findings
 
@@ -17,6 +17,14 @@ For each material finding preserve enough to act and later verify closure:
 - status: OPEN | RESOLVED | REJECTED | ACCEPTED_RISK.
 
 Equivalent findings keep the same identity across remediation cycles.
+
+### Finding challenge
+
+Before presenting a consequential or disputed candidate finding, inspect the evidence needed to support its specific claim and search for material counterevidence, applicable guards, alternative interpretations, unreachable conditions or missing causal links. Use the smallest authorized discriminating check when necessary. Preserve uncertainty when the available evidence cannot resolve the claim. Do not infer validity from reviewer agreement or reject a consequential risk solely because its preconditions remain unverified. Distinguish finding validity, consequence, confidence and remediation status. Finding adjudication does not establish acceptance-criterion conformance or authorize repair. Use existing finding/non-risk semantics; no new required status field or separate verifier.
+
+### Risk-sensitive reporting
+
+Adjust discovery depth and reporting thresholds according to the consequences of missed defects, false alarms and further investigation. Prefer concise, well-supported actionable findings for routine reviews. Where a missed failure could have serious consequences, preserve materially plausible unresolved risks with explicit conditions, uncertainty and a discriminating validation path. Greater sensitivity does not justify unsupported defect claims, and greater precision does not justify silently suppressing consequential uncertainty. A refuted concern is not an open defect; record a material non-risk when useful. Do not change the evidentiary standard for factual claims, mandate a probe, or assign fixed precision/recall settings. Report a material unresolved risk as conditional within the existing disposition contract; do not imply REVIEW_COMPLETE while such a risk remains open. If missing evidence prevents a credible bounded review, use the existing NEED_CONTEXT or BLOCKED disposition.
 
 Read `references/FINDINGS_AND_SEVERITY.md` for detailed guidance.
 ## 9. Record non-risks when material
@@ -65,7 +73,7 @@ Before retention/promotion test at least:
 - scope/authority violation;
 - false positive resolved as non-risk;
 - architecture-review negative routing;
-- evidence-review negative routing;
+- evidence-assessment negative routing;
 - change-verification negative routing;
 - specialist-review escalation;
 - remediation handoff;

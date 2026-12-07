@@ -8,12 +8,12 @@ If a stronger primary-output owner can already operate safely, route directly.
 
 | Situation | Preferred owner |
 | --- | --- |
-| decision-ready project delta requested | proposal-refinement |
+| decision-ready project delta requested | proposal-development |
 | new/changed architecture requested | architecture-design |
 | frozen architecture evaluation | architecture-review |
 | bounded empirical uncertainty | research-design |
-| acquired evidence body | evidence-review |
-| bounded alternatives/action synthesis | decision-reconciliation |
+| acquired evidence body | evidence-assessment |
+| bounded alternatives/action synthesis | decision-analysis |
 | specification obligations | specification-design |
 | bounded implementation/change review | change-review |
 | exact factual/source uncertainty | direct verification/retrieval |

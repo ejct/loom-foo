@@ -1,25 +1,65 @@
 # Attribution and source licensing
 
-**Scope:** public, unreleased generic `loom-foo` source candidate. The owner-confirmed rename does not itself imply a transfer of intellectual-property rights; external contributions require their own rights and notices.
+This release of Loom-foo is distributed under the [Loom-foo Community License 1.0](LICENSE).
 
-## License
+Copyright © 2026 Viktor Cherniavskyi.
 
-The generic source currently carries the [MIT License](LICENSE) with the proposed current-project credit:
-
-> Copyright (c) 2026 ejct and contributors
-
-The maintainer confirmed on 22 November 2026 that the earlier product name identifies **the same owner-maintained project**, not a separate publisher or third-party rights holder. The current attribution to `ejct and contributors` reflects this continuing project identity; the former wording remains visible in historical Git records. **The rename itself is not an outstanding copyright-permission blocker.** This confirmation does not independently establish rights to every possible outside contribution. Preserve the original license and copyright notices of any distinct third-party material if such material is included.
+Earlier MIT grants remain effective. The historical notices below preserve those grants and attribution; they do not designate a second license for this release.
 
 ## Third-party material
 
-The current generic distribution source contains no bundled icon images, third-party icon artwork, fonts, or vendored third-party Python package source. Consequently, there are no icon-specific third-party license notices to distribute in this candidate.
+External research references and links do not transfer ownership of the referenced work. WCAG references point to W3C's [WCAG 2.2 recommendation](https://www.w3.org/TR/WCAG22/); the included UX-writing checks are operational verification prompts, not a reproduction of the standard. Applicable third-party rights and notices remain unaffected. The included project mark is distributed as part of this release. See [Release Status](RELEASE_STATUS.md).
 
-External research citations, links and optional development dependencies are not themselves included third-party source code. Review actual included assets and copied source material again whenever the package contents change.
+## Historical notices
 
-## Deferred project icons
+### Earlier public repository credit
 
-Per owner decision, the design/selection and licensing of logos and composer icons are deferred to a separate pass. The **generic** manifests intentionally omit image paths until files are selected and verified. A ChatGPT/Codex public package still requires a valid `logo` and `composerIcon`; the release builder must block packaging without them. The installed owner-private plugin and its historical art are unaffected.
+```text
+MIT License
 
-## Pre-publication checks
+Copyright (c) 2026 ejct and contributors
 
-Verify exact source ownership, any retained copyright notices, future graphical assets and their rights, all included third-party code, and the owner's separately approved export index and destination. This is not publication authorization.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### Earlier project-name credit
+
+```text
+MIT License
+
+Copyright (c) 2026 LoomLoom contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

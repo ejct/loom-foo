@@ -1,0 +1,4 @@
+interface:
+  display_name: Source Retrieval
+  short_description: Retrieve identified sources and their content
+  brand_color: '#F2B705'

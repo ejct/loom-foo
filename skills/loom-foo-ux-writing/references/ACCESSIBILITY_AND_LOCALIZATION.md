@@ -4,12 +4,14 @@ Read when accessible names/status messages, form errors, localization, or specif
 
 ## Accessibility checks tied to actual criteria
 
-- **WCAG 2.2 2.5.3 Label in Name (A):** when a control has a visible text label, its accessible name includes that visible text. Check actual implementation, not a proposed copy string alone.
-- **WCAG 2.2 3.3.1 Error Identification (A):** if an input error is automatically detected, identify the item and describe the error in text.
-- **WCAG 2.2 3.3.2 Labels or Instructions (A):** provide labels/instructions for required input.
-- **WCAG 2.2 3.3.3 Error Suggestion (AA):** provide known corrections, except where security or purpose would be jeopardized.
-- **WCAG 2.2 3.2.4 Consistent Identification (AA):** identify repeated functionality consistently.
-- **WCAG 2.2 4.1.2 Name, Role, Value (A):** programmatic labels/roles are an implementation condition, not achieved by copy alone.
+Use the [authoritative WCAG 2.2 criteria](https://www.w3.org/TR/2024/REC-WCAG22-20241212/) for normative conditions, exceptions and levels. The following are task-specific verification prompts, not substitutes for the criteria.
+
+- **2.5.3 Label in Name (A):** inspect a rendered labeled control and compare the visible wording with its computed accessible name; test voice-control discoverability where relevant.
+- **3.3.1 Error Identification (A):** submit invalid input; inspect whether the resulting text makes it possible to locate and understand the rejected field.
+- **3.3.2 Labels or Instructions (A):** attempt the input task using the rendered labels and instructions; inspect missing context or formatting expectations.
+- **3.3.3 Error Suggestion (AA):** test an error with a known safe correction and inspect the recovery message; also test cases where disclosure could undermine security or purpose.
+- **3.2.4 Consistent Identification (AA):** compare controls that perform the same function across representative screens for inconsistent naming.
+- **4.1.2 Name, Role, Value (A):** inspect the accessibility tree and test state changes; flag implementation gaps separately from copy.
 
 Prefer descriptive link names, visible form labels, accurate alt text for informative images and textual state identification; don't rely only on icon/color/position. Identify when screen-reader announcement timing, focus management, or live regions need actual UI/engineering validation. Do not assert that an arbitrary message is WCAG-compliant from heuristic inspection.
 
@@ -33,10 +35,10 @@ Sources: https://www.w3.org/TR/WCAG22/ ; https://www.w3.org/International/questi
 
 ## Additional content-related WCAG 2.2 criteria to consider
 
-- **3.3.4 Error Prevention (Legal, Financial, Data), AA:** for applicable consequential submissions, an implementation must provide reversibility, checking, or confirmation as specified by the criterion. Accurate confirmation copy is necessary but cannot establish the criterion on its own.
-- **3.3.7 Redundant Entry, A:** avoid requiring information already entered in the same process except allowed cases; copy cannot excuse a redundant interaction.
-- **4.1.3 Status Messages, AA:** relevant status messages must be programmatically determinable without receiving focus; text alone does not establish the announcement mechanism.
-- **1.4.1 Use of Color, A / 2.5.3 Label in Name, A:** meaning and accessible-name requirements need layout and DOM checks.
+- **3.3.4 Error Prevention (Legal, Financial, Data), AA:** exercise a representative consequential submission; inspect its review, correction, confirmation or recovery route against the applicable criterion.
+- **3.3.7 Redundant Entry, A:** repeat an input process across steps and identify requests for previously supplied information; check whether the criterion's exceptions apply.
+- **4.1.3 Status Messages, AA:** trigger representative status updates with assistive technology while retaining focus; verify what is announced and when.
+- **1.4.1 Use of Color, A / 2.5.3 Label in Name, A:** inspect meaning without color and compare actual visible labels to accessibility-tree names.
 
 Do not treat every explanatory design suggestion as a WCAG requirement. Distinguish normative success criteria, informative W3C Understanding documents and a product's own more stringent policy.
 

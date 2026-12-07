@@ -6,9 +6,9 @@ Identify objects users manipulate, their availability and lifetime, permissible 
 
 Model user expectations, system reality, visibility and reversibility: Can the user tell what changed? What is undoable? Does delayed processing preserve intent? Can focus/selection and user data survive interruption? Don't treat a confirmation modal as the universal solution.
 
-## Information architecture
+## Local information architecture in UX flows
 
-Organize around user concepts and retrieval tasks. Distinguish object ownership, location, grouping, navigation, search, filtering, disclosure and cross-linking. Test against real terms, entities, confusing overlaps and exceptional tasks. A proposed IA isn't proven by visual neatness.
+Organize around user concepts and retrieval tasks. Distinguish object ownership, location, grouping, navigation, search, filtering, disclosure and cross-linking. Test against real terms, entities, confusing overlaps and exceptional tasks. A proposed IA isn't proven by visual neatness. Standalone information structures, semantic classifications and access maps belong to Information Architecture when they are the primary design result; preserve these local methods for UX-owned tasks.
 
 ## Alternative generation
 

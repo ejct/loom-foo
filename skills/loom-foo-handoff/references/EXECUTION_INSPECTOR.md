@@ -1,6 +1,6 @@
-> **Compatibility note (Answer Receipt v0.2, 2026-11-17).** The independent `loom-foo-execution-inspector` skill owns new execution-inspection requests when available. This legacy reference is a fallback for stale or constrained runtimes. Preserve its evidence boundaries; do not claim current activation of the independent skill without a read.
+> **Compatibility note (Answer Receipt v0.2, 2026-11-17).** The independent `loom-foo-execution-audit` skill owns new execution-inspection requests when available. This legacy reference is a fallback for stale or constrained runtimes. Preserve its evidence boundaries; do not claim current activation of the independent skill without a read.
 
-# Execution Inspector
+# Execution Audit
 
 Use this mode when the user asks what skills, sources, actions, or checks were actually used in the current task or an explicitly accessible conversation.
 
@@ -81,7 +81,7 @@ Keep `EXECUTION_INSPECT` owned by `loom-foo-handoff`. If requested to freshly ve
 Keep the result proportional. A small task can use the compact form below:
 
 ```text
-Execution Inspector — <scope>
+Execution Audit — <scope>
 Evidence basis: <current conversation / exact receipt / partial history>
 
 | Skill | Availability | Loaded | Applied |

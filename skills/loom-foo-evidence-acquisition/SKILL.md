@@ -5,8 +5,14 @@ compatibility: Agent Skills-compatible clients. Web/search tools, project source
 metadata:
   family: "research"
   project: "loom-foo"
-  version: "0.8.0"
+  version: "0.10.0"
 ---
+
+<!-- loom-foo Execution Lifecycle v0.2: shared L1 projection -->
+**Execution lifecycle (shared L1).** Before substantive work on a Loom-foo task, apply `loom-foo-execution-control` Preflight: anchor the requested outcome and choose necessary methods, skills and references. Before terminal delivery, run Postflight against the actual requirements, actions and evidence; decide and execute feasible authorized material corrections. Before handing back unresolved work, challenge the proposed stopping reason, reconsider, and continue if a useful permitted action remains. Reuse the active task cycle; do not recursively invoke it for each consulted skill. If Execution Control or its references are inaccessible, perform these steps directly and qualify the limitation. The subject skill owns its result; preserve explicit cancellation, strict output, read-only/delegated scope, actual permissions, safety and specialist acceptance. Before committing to a material factual conclusion, practical recommendation or consequential route, identify the premises whose failure would change the result. Check unsupported decisive premises using the closest suitable evidence or direct test, irrespective of subjective confidence. Reuse existing adequate subject-owner checks; consult Sanity Check for unresolved bounded gaps and preserve specialist ownership. Correct, recheck changed conclusions or qualify unsupported reliance. Do not add ceremony to low-risk work or expand authority. No new authority, mandatory visible report, or host-hook claim follows.
+
+<!-- loom-foo Answer Receipt v0.4.1: shared presentation projection; v0.3 evidence contract retained -->
+**Answer Receipt v0.4.1 (presentation).** End ordinary user-facing prose with one compact receipt if any Agent Skill was actually consulted/applied. Strict JSON/XML/code-only, producer and parent SILENT contracts override the footer. This shared clause controls presentation over older local receipt examples; retain all v0.2/v0.3 evidence/Process Trail and specialized contracts. Use ordinary literal text lines in order: `Process · …` (when material distinct stages occurred), `Materials · …`, `Skills [Read / Refs / Applied] · …`, `Checks · …`, `Actions · …`, `Limits · …`, `Result · …`. Omit irrelevant/empty rows, not material exceptions; always show factual Result. One line per category when feasible; wrap long skill lists as compact continuation lines, not cards/tables/vertical skill panels. Prefer fine print, gray labels/versions, contrast for key results, inline code for literal object/skill IDs, error color only for material failures/blockers. No interpolation placeholders, dynamic components, or layout-only identities; readable copy/plain-text equivalent is the primary representation. Each triple stays adjacent to its actual skill ID and known version (unknown if material); explain qualifiers and concrete contributions, e.g. `●—● research-design v0.10.0 (model-reported: framed scope)` (illustrative; use actual values, never placeholder text). State model-reported provenance for the Applied axis once when shared, individually when mixed; show same-context review separately. Read: `FULL` ● only for identified contiguous model-visible exact SKILL.md through EOF; `PARTIAL` ◐; `METADATA_ONLY` ◐ + metadata only; `NOT_CONFIRMED` ?; `FAILED` ×. Refs: triggered only; ● all confirmed FULL, ◐ known incomplete, ○ known required none read, — none triggered, ? unknown; report material failed refs. Applied: ● concrete use evidenced/described, ◐ known incomplete, ○ known not applied, ? not evidenced; never infer from read. Materials use ● defined full scope, ◐ incomplete, ○ known unread, ? unknown, ⊘ blocked, × failed. Use ✓ only for evidence-supported scoped PASS, × failed, ? unverified/inconclusive, ○ known not run/not covered (qualify), — N/A, ! material limitation; no quarter circles or invented percentages. Counts of actions/probes are plain counts, not coverage or PASS. Use ordered Process Trail with actual repeated passes, known artifacts, findings and actor/provenance; don't invent events, independent actors, or effects. Preserve exact action target/state and material limits. No logging/tests merely for this footer. Use literal Markdown/plain text (explicit status words if needed) even if richer display is unavailable. See `docs/ANSWER_RECEIPT_V0.4.1.md` when accessible; this clause is standalone and changes no evidence schema, routing or specialized authority.
 
 <!-- loom-foo Answer Receipt v0.3: compact standalone projection -->
 **Answer Receipt.** Finish user-facing prose with one compact receipt naming only actually consulted/applied skills and versions, `SKILL.md` model-visible delivery (`FULL | PARTIAL | METADATA_ONLY | NOT_CONFIRMED | FAILED`), triggered L2 coverage, sources, checks, actions and limits. `FULL` requires complete contiguous exact text to EOF; a successful tool fetch alone is insufficient. Use ordered **Process Trail** for actual material review/repair/recheck stages, with artifact identity and honest `SAME_CONTEXT` versus observed separate actors. Never invent independent reviews, tests, host routing, publication or external effects. Omit the footer only for strict machine/code-only output contracts.
@@ -32,7 +38,7 @@ Execute the exact current acquisition contract under independently checked actio
 
 **Conditional method index (read the selected file before its detailed method is needed):**
 
-- **Multiple planned items, transformed/raw lineage, reproducibility, provenance or substantial package integrity require detailed handling** → `references/PD_ACQUISITION_PROVENANCE.md` (source H2 sections 6,10,11,12,13).
+- **Multiple planned items, transformed/raw lineage, quantitative calculation lineage, reproducibility, provenance or substantial package integrity require detailed handling** → `references/PD_ACQUISITION_PROVENANCE.md` (source H2 sections 6,10,11,12,13).
 - **Retry, source substitution, missing natural executor or capability failure may change what the evidence means** → `references/PD_ACQUISITION_RECOVERY.md` (source H2 sections 9,15).
 - **A multi-party handoff, candidate test, special output or consequential completion requires detailed downstream disposition** → `references/PD_ACQUISITION_OUTPUT.md` (source H2 sections 18,19,20).
 
@@ -59,7 +65,7 @@ Typical triggers include:
 Do not use this skill as the primary owner when:
 
 - the evidence method, comparator, population, oracle, or stopping rule still needs design -> `loom-foo-research-design`;
-- the user wants interpretation/synthesis of already-collected evidence -> `loom-foo-evidence-review` when available;
+- the user wants interpretation/synthesis of already-collected evidence -> `loom-foo-evidence-assessment` when available;
 - the primary output is one executable implementation/change task -> `loom-foo-agent-task-design`;
 - the request is ordinary factual Q&A or a casual lookup with no durable acquisition contract;
 - the task is a domain-specific acquisition workflow that already has a stronger owner and no generic package handoff is needed.
@@ -162,6 +168,8 @@ Critical invariant:
 `COMPLETE_ZERO != FAILED`.
 
 A valid zero result may be important evidence.
+
+**Conditional incremental Evidence Package (L1).** For material multi-item acquisition whose evidence or coverage would be costly to reconstruct, establish the existing authorized destination, actual write capability and required provenance before collecting material evidence. Save inspected evidence or permitted recoverable source pointers and per-item execution dispositions incrementally at meaningful acquisition batches; include genuine negative results, failures, exceptions and deviations without conflation. Preserve the package and remaining scope independently of chat; verify material saves by readback where feasible, reconcile uncertain writes before retrying, and explicitly mark unavailable or unverified persistence. Continue feasible authorized work, but do not claim required durable delivery or package readiness from unsaved evidence. Use existing project records and the Execution Control checkpoint method when useful/available; no separate journal, fixed cadence, new authority or mandatory storage for short/chat-only/no-write work.
 
 ## Conditional coverage and execution continuity
 

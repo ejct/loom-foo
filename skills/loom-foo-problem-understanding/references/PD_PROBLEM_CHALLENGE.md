@@ -41,6 +41,6 @@ When current sources, direct inspection, retrieval, deterministic checks, or a b
 
 If substantial new evidence must be designed, hand off to `loom-foo-research-design`.
 
-If evidence already exists and the primary question is what it supports, hand off to `loom-foo-evidence-review`.
+If evidence already exists and the primary question is what it supports, hand off to `loom-foo-evidence-assessment`.
 
 Do not silently perform a large research program under this skill.

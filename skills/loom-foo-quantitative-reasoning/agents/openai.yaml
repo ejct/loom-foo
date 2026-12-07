@@ -1,0 +1,4 @@
+interface:
+  display_name: Quantitative Reasoning
+  short_description: Derive quantities, bounds and conditional probabilities
+  brand_color: '#F2B705'
