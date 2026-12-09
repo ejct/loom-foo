@@ -1,0 +1,15 @@
+{
+  "name": "loom-foo",
+  "description": "Kung fu for your agents.",
+  "owner": {
+    "name": "ejct",
+    "url": "https://github.com/ejct"
+  },
+  "plugins": [
+    {
+      "name": "loom-foo",
+      "source": "./",
+      "description": "Professional Agent Skills for design, research, reasoning, writing, planning and engineering."
+    }
+  ]
+}
