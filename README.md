@@ -4,9 +4,11 @@
 
 English · [Українська](README.uk.md)
 
-Loom-foo is a collection of Agent Skills that gives your AI agent professional methods for design, research, reasoning, writing, planning, and engineering.
+Loom-foo is a methodological system expressed as a network of interconnected Agent Skills. It gives your AI agent professional methods for design, research, reasoning, writing, planning, and engineering that can be selected, combined, and adapted to the task.
 
 Describe what you want to accomplish. Your agent can figure out how to approach it, choose the relevant skills, and put them to work.
+
+[How Loom-foo is organized](METHOD_STRUCTURE.md) · [Source map](METHOD_MAP.md)
 
 ## The Magic Word
 
@@ -54,7 +56,7 @@ The Answer Receipt provides a concise account of the agent's work, making its re
 
 ## What's inside
 
-A growing collection of interconnected skills spanning six areas of competence.
+A growing network of methods spanning six areas of competence.
 
 | Area | Capabilities |
 | --- | --- |
