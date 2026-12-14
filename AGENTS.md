@@ -15,6 +15,10 @@ This repository contains the portable generic Agent Skills distribution. Optiona
 
 - Skill Engineering is internal-only for now. Exclude its entire skill directory, its inventory entry and active dependencies from every public source projection and package. An independently available authoring tool may be used without making it a bundled dependency. Changing this distribution boundary requires maintainer authorization.
 
+## Source navigation
+
+[Method structure](METHOD_STRUCTURE.md) and the [generated source map](METHOD_MAP.md) provide optional, read-only navigation to method contracts and their cross-references.
+
 ## Contributions
 
 Use [CONTRIBUTING.md](CONTRIBUTING.md) and [the PR template](.github/PULL_REQUEST_TEMPLATE.md) for ordinary public changes. Keep both README languages aligned when shared product copy changes. A green check does not authorize a release or reveal private development provenance.
