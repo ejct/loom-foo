@@ -4,6 +4,29 @@
 
 English · [Українська](README.uk.md)
 
+## Install in ChatGPT
+
+1. Open [ChatGPT on the web](https://chatgpt.com/) and go to **Plugins**. Look for **Add ZIP file**.
+2. [Download loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip). Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
+3. Select **Add ZIP file**, choose the downloaded file and follow the prompts.
+4. Open a new chat, type `@` and select **loom-foo** from the suggestions. Try asking “Review this signup flow and identify the biggest obstacle for a new user.”
+
+**No Add ZIP file?** Check that you’re using the web version and the intended workspace. In a managed workspace, ask an admin about plugin uploads. If the option is unavailable, this import method is unavailable to you. [OpenAI’s import guide](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+
+The imported copy won’t update automatically. We verified the archive and its checksum. Import on a fresh account remains unverified.
+
+## Use the skills in one Codex project
+
+Save the ZIP linked above in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
+
+```sh
+unzip -n "$HOME/Downloads/loom-foo-0.100.0.zip" 'skills/*' -d .agents
+```
+
+Start Codex in the project and look for `loom-foo-execution-control` in the skills list. This adds skills without registering a plugin.
+
+## What is Loom-foo?
+
 Loom-foo is a methodological system expressed as a network of interconnected Agent Skills. It gives your AI agent professional methods for design, research, reasoning, writing, planning, and engineering that can be selected, combined, and adapted to the task.
 
 Describe what you want to accomplish. Your agent can figure out how to approach it, choose the relevant skills, and put them to work.
@@ -101,7 +124,7 @@ Your agent's capabilities, access, and permissions remain governed by your AI en
 
 ## Getting started
 
-See [Release Status](RELEASE_STATUS.md) for available distributions, installation guidance, and verified platform support.
+[Compatibility and release status](RELEASE_STATUS.md)
 
 You can also explore the source directly in this repository.
 
