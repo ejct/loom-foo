@@ -27,15 +27,13 @@ The imported copy won’t update automatically. We verified the archive and its 
 
 ## Load the skills in Codex for one project
 
-From the project root on macOS or Linux, run the following in a shell with Git installed. Use a fresh destination to avoid overwriting existing skills.
+Download the ZIP above and save it in your Downloads folder. From the project root on macOS or Linux, run this command with `unzip` installed. It skips existing files. If you already have Loom-foo, use a clean project to avoid mixing versions.
 
 ```sh
-test ! -e .agents/skills && test ! -L .agents/skills && mkdir -p .agents &&
-git clone --depth 1 --branch v0.100.0 https://github.com/ejct/loom-foo.git .agents/loom-foo &&
-ln -s loom-foo/skills .agents/skills
+unzip -n "$HOME/Downloads/loom-foo-0.100.0.zip" 'skills/*' -d .agents
 ```
 
-If `.agents/skills` already exists, skip the commands above. Extract the [release ZIP](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip) outside your project and copy only the desired folders from `skills/` into `.agents/skills/`, preserving existing folders. Start Codex in the project and check the skills list for `execution-control`. This loads individual skills without registering the plugin. [Codex skill locations](https://developers.openai.com/codex/skills/)
+Start Codex in the project and check the skills list for `loom-foo-execution-control`. This loads individual skills without registering the plugin. [Codex skill locations](https://developers.openai.com/codex/skills/)
 
 ## Release boundaries
 
