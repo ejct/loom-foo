@@ -6,9 +6,9 @@ English · [Українська](README.uk.md)
 
 Loom-foo connects 54 skills for AI agents. Describe a task and your agent can choose and combine methods from research, analysis, design, writing, planning, and engineering.
 
-> Half our users abandon signup. Should we shorten the form?
+> I spend two hours a week preparing a report. Is it worth spending 20 hours to automate it?
 
-Your agent can compare funnel data with user feedback, consider other explanations, and suggest a test to find out whether form length is really the problem.
+If you still need half an hour to check each report, you’ll recover those 20 hours in week 14. Your agent can compare automation with a simpler template and help you find out which sections people actually use.
 
 [Install Loom-foo](#installation) · [How Loom-foo is organized](METHOD_STRUCTURE.md) · [Source map](METHOD_MAP.md)
 
@@ -119,7 +119,7 @@ Choose one method per client. We checked the archive and skill extraction. Clien
 1. Open [ChatGPT on the web](https://chatgpt.com/) and go to **Plugins**. Look for **Add ZIP file**.
 2. [Download loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip). Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
 3. Select **Add ZIP file**, choose the downloaded file and follow the prompts.
-4. Open a new chat, type `@` and select **loom-foo** from the suggestions. Try asking “Review this signup flow and identify the biggest obstacle for a new user.”
+4. Open a new chat, type `@` and select **loom-foo** from the suggestions. If you can select the plugin, it’s available in this chat.
 
 **No Add ZIP file?** Check that you’re using the web version and the intended workspace. In a managed workspace, ask an admin about plugin uploads. If the option is unavailable, this import method is unavailable to you. [OpenAI’s import guide](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 
