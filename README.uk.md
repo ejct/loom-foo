@@ -4,7 +4,14 @@
 
 [English](README.md) · Українська
 
-## Як встановити в ChatGPT
+## Встановлення
+
+[ChatGPT](#chatgpt) · [Claude](#claude) · [Claude Code](#claude-code) · [Codex](#codex) · [Google Antigravity](#google-antigravity) · [Gemini CLI](#gemini-cli)
+
+Виберіть один спосіб для свого клієнта. Архів і розпакування навичок перевірено. Роботу в самих клієнтах ще не підтверджено.
+
+### ChatGPT
+
 
 1. Відкрийте [ChatGPT у браузері](https://chatgpt.com/) і перейдіть у **Plugins** (Плагіни). Перевірте, чи є кнопка **Add ZIP file** (Додати ZIP-файл).
 2. [Завантажте loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip). Залиште файл запакованим. Через **Code → Download ZIP** на GitHub ви отримаєте архів вихідного коду.
@@ -14,16 +21,51 @@
 **Немає кнопки Add ZIP file?** Перевірте, чи ви у вебверсії та чи вибрали потрібний робочий простір. Якщо ним керує організація, уточніть в адміністратора, чи дозволено імпорт плагінів. Без цієї опції встановити плагін у такий спосіб не вийде. [Довідка OpenAI](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 
 Імпортована копія не оновлюється автоматично. Ми перевірили архів і контрольну суму. Імпорт у новому акаунті ще не перевіряли.
+### Claude
 
-## Навички для Codex в одному проєкті
+У [Customize](https://claude.ai/customize) відкрийте **Plugins**. Якщо доступний імпорт власного плагіна, завантажте туди [loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip) без розпакування. Перевірте, чи з’явився **loom-foo** серед установлених плагінів. Якщо імпорт недоступний, користувачі Claude Code можуть встановити навички локально. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
 
-Збережіть ZIP за посиланням вище в папці `Downloads`. У macOS або Linux виконайте цю команду з кореня проєкту. Вона пропускає наявні файли, тому для перевірки використайте проєкт без попередньої версії Loom-foo.
+### Claude Code
+
+Збережіть [loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip) у папці `Downloads`. У macOS або Linux виконайте команду з кореня проєкту без попередньої версії Loom-foo. Наявні файли буде пропущено.
+
+```sh
+unzip -n "$HOME/Downloads/loom-foo-0.100.0.zip" 'skills/*' -d .claude
+```
+
+Запустіть Claude Code у проєкті й введіть `/loom-foo-execution-control`. Перевірте, чи команда є в підказках. Це локальні [навички проєкту](https://code.claude.com/docs/en/skills).
+
+### Codex
+
+
+Збережіть [loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip) в папці `Downloads`. У macOS або Linux виконайте цю команду з кореня проєкту. Вона пропускає наявні файли, тому для перевірки використайте проєкт без попередньої версії Loom-foo.
 
 ```sh
 unzip -n "$HOME/Downloads/loom-foo-0.100.0.zip" 'skills/*' -d .agents
 ```
 
 Запустіть Codex у проєкті та знайдіть `loom-foo-execution-control` у списку навичок. Цей спосіб додає навички без реєстрації плагіна.
+### Google Antigravity
+
+Якщо встановлено [Antigravity CLI](https://antigravity.google/docs/plugins/), виконайте в терміналі
+
+```sh
+agy plugin install https://github.com/ejct/loom-foo
+agy plugin list
+```
+
+Знайдіть `loom-foo` у списку плагінів. Без CLI можна скористатися командою з розділу [Codex](#codex) для локальних [навичок робочого простору](https://antigravity.google/docs/skills).
+
+### Gemini CLI
+
+У терміналі з установленим [Gemini CLI](https://geminicli.com/docs/extensions/) виконайте ці команди. Перегляньте запит на підтвердження перед встановленням.
+
+```sh
+gemini extensions install https://github.com/ejct/loom-foo
+gemini extensions list
+```
+
+Перевірте, чи є `loom-foo` у списку розширень і чи воно увімкнене. Обидві команди встановлення з GitHub використовують поточний вміст репозиторію, який може відрізнятися від ZIP релізу.
 
 ## Що таке Loom-foo
 
