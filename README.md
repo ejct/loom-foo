@@ -15,6 +15,16 @@ English · [Українська](README.uk.md)
 
 The imported copy won’t update automatically. We verified the archive and its checksum. Import on a fresh account remains unverified.
 
+## Use the skills in one Codex project
+
+Save the ZIP linked above in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
+
+```sh
+unzip -n "$HOME/Downloads/loom-foo-0.100.0.zip" 'skills/*' -d .agents
+```
+
+Start Codex in the project and look for `loom-foo-execution-control` in the skills list. This adds skills without registering a plugin.
+
 ## What is Loom-foo?
 
 Loom-foo is a methodological system expressed as a network of interconnected Agent Skills. It gives your AI agent professional methods for design, research, reasoning, writing, planning, and engineering that can be selected, combined, and adapted to the task.
@@ -114,7 +124,7 @@ Your agent's capabilities, access, and permissions remain governed by your AI en
 
 ## Getting started
 
-[Compatibility and Codex skill setup](RELEASE_STATUS.md)
+[Compatibility and release status](RELEASE_STATUS.md)
 
 You can also explore the source directly in this repository.
 

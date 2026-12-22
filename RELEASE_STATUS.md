@@ -14,26 +14,9 @@
 | Google Antigravity | `.antigravity-plugin/plugin.json` | Not verified |
 | Gemini CLI | `gemini-extension.json` | Not verified |
 
-## Install in ChatGPT
+## Getting started
 
-1. Open [ChatGPT on the web](https://chatgpt.com/) and go to **Plugins**. Look for **Add ZIP file**.
-2. [Download loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip). Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
-3. Select **Add ZIP file**, choose the downloaded file and follow the prompts.
-4. Open a new chat, type `@` and select **loom-foo** from the suggestions. Try asking “Review this signup flow and identify the biggest obstacle for a new user.”
-
-**No Add ZIP file?** Check that you’re using the web version and the intended workspace. In a managed workspace, ask an admin about plugin uploads. If the option is unavailable, this import method is unavailable to you. [OpenAI’s import guide](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
-
-The imported copy won’t update automatically. We verified the archive and its checksum. Import on a fresh account remains unverified.
-
-## Load the skills in Codex for one project
-
-Download the ZIP above and save it in your Downloads folder. From the project root on macOS or Linux, run this command with `unzip` installed. It skips existing files. If you already have Loom-foo, use a clean project to avoid mixing versions.
-
-```sh
-unzip -n "$HOME/Downloads/loom-foo-0.100.0.zip" 'skills/*' -d .agents
-```
-
-Start Codex in the project and check the skills list for `loom-foo-execution-control`. This loads individual skills without registering the plugin. [Codex skill locations](https://developers.openai.com/codex/skills/)
+Clone `https://github.com/ejct/loom-foo.git` or obtain a versioned archive from GitHub Releases. Inspect [the inventory](SKILL_INVENTORY.json). Cloning or downloading does not install the plugin. Use your client's documented installation procedure for the relevant format. With the skill available, `loom-foo` is the natural invocation; concrete user tasks take precedence. ChatGPT may provide explicit `@loom-foo` selection when the plugin is available.
 
 ## Release boundaries
 
