@@ -10,7 +10,7 @@ Loom-foo connects 54 skills for AI agents. Describe a task and your agent can ch
 
 Your agent can compare funnel data with user feedback, consider other explanations, and suggest a test to find out whether form length is really the problem.
 
-[Install Loom-foo](#installation) · 
+[Install Loom-foo](#installation) · [How Loom-foo is organized](METHOD_STRUCTURE.md) · [Source map](METHOD_MAP.md)
 
 ## The Magic Word
 
