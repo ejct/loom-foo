@@ -13,15 +13,15 @@ If an accepted change makes a runtime routing/memory/instruction projection stal
 A runtime projection is not a substitute for canonical project sources.
 ## 10. Relation to Project Evidence Trail
 
-Decision 07 owns compact project-local evidence/continuity policy.
+Use the project's established evidence and continuity policy when available; do not infer an external decision from this guidance.
 
 This skill may update PROJECT_STATE or equivalent when a durable transition changes continuation-relevant state, but:
 - PROJECT_STATE is not a universal database;
 - observations.jsonl is not duplicated into Project Knowledge Delta;
 - Project Knowledge Delta is not a new evidence trail.
-## 11. Relation to K12 Reconciliation
+## 11. Relation to lifecycle reconciliation
 
-K12 remains the Kernel lifecycle primitive. This skill is a project-level procedural projection of durable reconciliation.
+Where a runtime provides lifecycle reconciliation, that mechanism retains its own responsibilities. This skill owns project-level procedural reconciliation; no specific runtime is required.
 
 It must add value beyond “remember to update docs” by:
 - resolving project-native owners/surfaces;
@@ -30,7 +30,7 @@ It must add value beyond “remember to update docs” by:
 - preserving history;
 - making the actual durable delta inspectable.
 
-No K13, knowledge registry, or reconciliation service is created.
+No new lifecycle primitive, knowledge registry, or reconciliation service is created.
 ## 12. Relation to producing skills
 
 Producing a proposal/specification/architecture/review/verification/Decision Surface does not canonize it.

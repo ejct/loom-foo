@@ -31,7 +31,7 @@ Minimal example (illustrative, not a claim about any live app):
 | --- | --- | --- |
 | Request accepted by local queue | “Report added to the queue” | Not yet processing or complete |
 | Processing actually started | “Generating your report” | No fabricated ETA |
-| Report generated, delivery not confirmed | “Report ready. Delivery is pending.” | Creation is not delivery |
+| Report generated, delivery not confirmed | “Report ready. Delivery hasn’t been confirmed.” | Creation is not delivery |
 | Generation failed; retry supported | “Couldn’t generate the report. Try again.” | Only when retry actually exists |
 
 ## Feedback and error method

@@ -74,7 +74,7 @@ Store locators or narrowly scoped summaries, not raw credentials, private docume
 
 ### Conditional integration
 
-Keep `EXECUTION_INSPECT` owned by `loom-foo-handoff`. If requested to freshly verify properties, defer that work to `loom-foo-change-verification` or other appropriate owner. The relevant release or verification owner retains its own evidence duties; do not create a new skill, central telemetry service or universal return schema. Test this contract on a prior release receipt and one observed structured local run before adding any cross-skill requirements.
+New execution-inspection requests belong to `loom-foo-execution-audit` when available; `loom-foo-handoff` owns only this legacy `EXECUTION_INSPECT` fallback when the specialist is unavailable. If requested to freshly verify properties, defer that work to `loom-foo-change-verification` or other appropriate owner. The relevant release or verification owner retains its own evidence duties; do not create a new skill, central telemetry service or universal return schema. Test this contract on a prior release receipt and one observed structured local run before adding any cross-skill requirements.
 
 ## Receipt format
 

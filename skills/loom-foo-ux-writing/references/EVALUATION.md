@@ -24,9 +24,8 @@ Do not claim higher conversion, reduced cognitive load or accessibility conforma
 - **Consequential copy change**: Recommend an actual comprehension probe (e.g., ask participants what they expect a control to do before pressing it); compare the incumbent and proposal with a defined outcome and practical guardrails such as error rates or unintended actions.
 - **System-wide terminology migration**: Check a real string inventory, duplicates, near-synonyms, UI locations, translations, impact and rollback plan. Cross-component governance belongs to Design Systems.
 
-Read test fixtures in `tests/task_cases.md` when setting up a first-use candidate check. Static fixtures cannot prove runtime routing or real-user improvement.
+When setting up a first-use candidate check, use separately supplied maintainer fixtures if available; otherwise construct task-specific cases using the evidence distinctions above. Do not claim to have run the omitted fixture set. Static fixtures cannot prove runtime routing or real-user improvement.
 
-Sources: https://www.nngroup.com/articles/ux-writing-study-guide/ ; https://www.nngroup.com/articles/ux-writing-faqs/ ; https://developers.openai.com/blog/eval-skills
 
 ## Test understanding and action prediction, not copy aesthetics
 
@@ -36,4 +35,4 @@ For consequential multi-step content, prefer task-situated moderated studies wit
 
 Record: observed task success or failure, mispredicted outcomes, wrong recipient/amount expectations, avoidable support requests, recovery errors, false-success interpretations, assistive-technology findings, and localization failures. Choose a guardrail against harmful conversion improvements (for example unintended consent or irreversible action). Do not claim causality from unrandomized feedback, a single quote or a copy-only edit when the interaction changed too.
 
-Source: https://www.nngroup.com/articles/testing-content-websites/ ; https://www.nngroup.com/articles/usability-data-in-analysis/ ; https://pair.withgoogle.com/guidebook-v2/chapter/errors-failing/
+Sources: https://www.nngroup.com/articles/ux-writing-study-guide/ ; https://www.nngroup.com/articles/ux-writing-faqs/ ; https://developers.openai.com/blog/eval-skills ; https://www.nngroup.com/articles/testing-content-websites/ ; https://www.nngroup.com/articles/usability-data-in-analysis/ ; https://pair.withgoogle.com/guidebook-v2/chapter/errors-failing/

@@ -48,7 +48,8 @@ When user-supplied text, logos, fonts, imagery, numbers or layout are authoritat
 | Poster, campaign, editorial graphic, communication layout | `loom-foo-graphic-design` |
 | Infographic, explanatory diagram, information topology | `loom-foo-information-design` |
 | UI glyphs, app icons, pictogram systems | `loom-foo-symbol-design` |
-| UX flows, user-facing behavior, IA, interaction model | `loom-foo-experience-design` |
+| UX flows, user-facing behavior, interaction model and local IA | `loom-foo-experience-design` |
+| Standalone semantic organization, classification, content structure and access paths | `loom-foo-information-architecture` |
 | Cross-platform token/component architecture and system evolution | `loom-foo-design-systems` |
 | Brand mark and coherent identity system | `loom-foo-identity-design` |
 | Standalone visual/interaction critique, audit, comparison | `loom-foo-design-review` |

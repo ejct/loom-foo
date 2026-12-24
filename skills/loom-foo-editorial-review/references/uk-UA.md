@@ -5,7 +5,7 @@ Version: 0.1 · Checked source pointers: 2026-11-14. Applicable to Ukrainian-lan
 ## Source authority and freshness
 
 1. **Primary normative source:** National Commission on State Language Standards, standard «Український правопис», effective **28 March 2026**, approved by Commission decision No. 47 dated **1 March 2026**. Announcement: https://mova.gov.ua/news/ukrainskyi-pravopys-iak-standart-derzhavnoi-movy-nabrav-chynnosti . The official publication is authoritative for specific sections; locate and inspect the actual rule before citing a paragraph. Availability at runtime is not guaranteed.
-2. **Ministry of Education and Science explanation:** https://mon.gov.ua/news/nabrav-chynnosti-standart-derzhavnoi-movy-ukrainskyi-pravopys . MОН describes largely technical/editorial revisions; do not infer that all examples or section numbers stayed unchanged without checking.
+2. **Ministry of Education and Science explanation:** https://mon.gov.ua/news/nabrav-chynnosti-standart-derzhavnoi-movy-ukrainskyi-pravopys . МОН describes largely technical/editorial revisions; do not infer that all examples or section numbers stayed unchanged without checking.
 3. **Lexicographic resources:** Ukrainian Language Information Fund, National Academy of Sciences of Ukraine — https://ulif.mon.gov.ua/slovniki-ukrayini ; dictionaries online https://lcorp.ulif.org.ua/dictua/ . Verify the exact current entry, wordform and intended meaning when contested.
 
 These are **source pointers**, not evidence that an individual reviewer has opened a rule or word entry. Web access, dictionary contents and sources may change; document retrieval date/version for consequential judgments.

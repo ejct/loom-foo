@@ -1,0 +1,4 @@
+interface:
+  display_name: Fact Checking
+  short_description: Verify claims against sources and explain corrections
+  brand_color: '#F2B705'

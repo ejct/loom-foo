@@ -54,7 +54,7 @@ def classify(url: str) -> dict:
     owner, repo = parts[0], parts[1]
     if repo.endswith(".git") and len(repo) > 4:
         repo = repo[:-4]
-    if repo in {".", ".."} or repo.startswith(".") or repo.endswith("."):
+    if repo in {".", "..", ".git"} or repo.endswith("."):
         return {"type": "GITHUB_OTHER"}
     out = {"type": "GITHUB_REPO", "owner": owner, "repo": repo, "canonical_url": f"https://github.com/{owner}/{repo}"}
     if len(parts) == 2:
@@ -77,8 +77,20 @@ def classify(url: str) -> dict:
                    raw_tail="/".join(parts[3:]), ref_status="UNRESOLVED")
     elif head == "releases":
         out["type"] = "GITHUB_RELEASES" if len(parts) == 3 else "GITHUB_RELEASE"
-        if len(parts) >= 5 and parts[3] == "tag":
-            out["tag"] = "/".join(parts[4:])
+        if len(parts) == 3:
+            out["release_kind"] = "COLLECTION"
+        else:
+            # Preserve the exact linked object; do not guess tag/asset boundaries.
+            tail = parts[3:]
+            out.update(release_tail="/".join(tail), release_kind="OTHER")
+            if tail == ["latest"]:
+                out["release_kind"] = "LATEST"
+            elif len(tail) >= 2 and tail[0] == "tag":
+                out.update(release_kind="TAG", tag="/".join(tail[1:]))
+            elif len(tail) >= 3 and tail[:2] == ["latest", "download"]:
+                out.update(release_kind="LATEST_ASSET", ref_status="UNRESOLVED")
+            elif len(tail) >= 3 and tail[0] == "download":
+                out.update(release_kind="ASSET", ref_status="UNRESOLVED")
     elif head in {"actions", "security", "compare", "projects", "wiki", "tags", "branches"}:
         out.update(type="GITHUB_SECTION", section=head)
     else:

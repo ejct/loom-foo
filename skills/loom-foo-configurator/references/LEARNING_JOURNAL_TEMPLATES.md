@@ -1,5 +1,5 @@
 
-# Learning Journal templates (optional; v0.3.0)
+# Learning Journal templates (optional; compatible with Learning Journal v0.3.1)
 
 Use native format; omit immaterial fields. Never copy these placeholders into the journal unchanged. `scope: personal` denotes minimized method material permitted for the same user across projects; write personal records under `personal/episodes/` and `personal/lessons/` of the private native journal. For project-restricted records use `scope: project` and exact authorized `scope_ref`, in the applicable permitted project-native store. Legacy project records retain their original IDs and scope; do not relabel them. Profile schema 0.3 makes the personal layout explicit; existing event/episode/lesson schemas remain readable.
 

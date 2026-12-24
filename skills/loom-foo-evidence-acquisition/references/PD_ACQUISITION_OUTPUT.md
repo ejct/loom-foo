@@ -12,32 +12,6 @@
 - bootstrap/runtime bindings resolve material execution access; they do not change evidence semantics.
 
 Avoid recursive ownership.
-## 18. Candidate validation requirements
-
-Before promotion, validate at least:
-
-- compact direct-source fast path;
-- exact source/version/time provenance;
-- `COMPLETE_ZERO` vs acquisition failure;
-- partial acquisition with inaccessible source;
-- retry that preserves the method;
-- mechanically equivalent substitution;
-- method-changing substitution -> `PLAN_REVISION_REQUIRED`;
-- stale subject/changed source universe;
-- transformed extraction with raw-source provenance;
-- runtime trace available vs unavailable;
-- multi-item plan with one failed item;
-- external/human method outside runtime capability;
-- private/paid action without authority;
-- ordinary factual Q&A negative routing;
-- method-design request -> `loom-foo-research-design`;
-- evidence-interpretation request -> `loom-foo-evidence-assessment`;
-- attempted unsupported inference from raw evidence;
-- domain-specific acquisition workflow composition;
-- comparison against no-skill/default execution;
-- fresh holdout after candidate freeze.
-
-Behavioral validation may remain deferred by portfolio policy. Static/package construction is not promotion evidence.
 ## Final checks
 
 Before returning, verify that:

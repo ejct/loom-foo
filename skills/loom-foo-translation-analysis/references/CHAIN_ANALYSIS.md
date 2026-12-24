@@ -9,4 +9,4 @@ Receive actual ordered versions, profiles, declared transition type and directio
 
 Example: A “you” → B informal singular → C generic “you” does not restore the original uncertainty about which person was meant; the final surface string matches but the intermediate decision is only evidenced by B. Final text again permits multiple readings; this is broadened availability, not proof that the original range was retained through the chain.
 
-Research precedent: Saba & Skiena, EMNLP 2025, https://aclanthology.org/2025.emnlp-main.524/ (repeated translation as a way to generate evaluation data; does not establish that our particular routes isolate language effects or improve user outcomes).
+Research precedent: Saba & Skiena, EMNLP 2025, https://aclanthology.org/2025.emnlp-main.524/ (repeated translation as a way to generate evaluation data; does not establish that a particular translation route isolate language effects or improve user outcomes).

@@ -1,4 +1,4 @@
-name: Validate and publish loom-foo
+name: Validate loom-foo source and published baseline
 on:
   push:
     branches: [main]
@@ -12,8 +12,6 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    outputs:
-      publish_needed: ${{ steps.archive.outputs.publish_needed }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,70 +20,21 @@ jobs:
       - run: python -m pip install --disable-pip-version-check --quiet PyYAML==6.0.2
       - run: python scripts/validate_distribution.py
       - run: python -m unittest discover -s tests -v
-      - name: Validate exact approved release and build archive
-        id: archive
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
+      - name: Validate source preview payload (no publication)
         run: |
           set -euo pipefail
-          publish_needed=true
-          if gh release view v0.101.0 >/dev/null 2>&1; then
-            # The published payload is immutable; repository documentation updates
-            # are not a new release. Reject all other indexed payload drift.
-            git fetch --no-tags --depth=1 origin refs/tags/v0.101.0
-            published_commit="$(git rev-parse 'FETCH_HEAD^{commit}')"
-            git diff --exit-code "$published_commit" HEAD -- release/0.101.0.json skills/
-            python - "$published_commit" <<'PY'
-          import json, subprocess, sys
-          index = json.load(open("release/0.101.0.json"))
-          live_docs = {"README.md", "README.uk.md", "WHATS_NEW.md", "WHATS_NEW.uk.md"}
-          paths = sorted(set(index["files"]) - live_docs)
-          subprocess.run(["git", "diff", "--exit-code", sys.argv[1], "HEAD", "--", *paths], check=True)
-          PY
-            git worktree add --detach "$RUNNER_TEMP/published-source" "$published_commit"
-            cd "$RUNNER_TEMP/published-source"
-            publish_needed=false
-          fi
-          echo "publish_needed=$publish_needed" >> "$GITHUB_OUTPUT"
-          python scripts/stage_approved_release.py "$RUNNER_TEMP/payload" release/0.101.0.json
-          python scripts/check_candidate.py "$RUNNER_TEMP/payload"
-          python scripts/build_public_release.py --generic-source "$RUNNER_TEMP/payload" --approved-index release/0.101.0.json --output "$RUNNER_TEMP/loom-foo-0.101.0.zip"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: loom-foo-0.101.0
-          path: ${{ runner.temp }}/loom-foo-0.101.0.zip
-  publish:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.validate.outputs.publish_needed == 'true'
-    needs: validate
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: loom-foo-0.101.0
-          path: dist
-      - name: Publish authorized 0.101.0 release once
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
+          python scripts/stage_source_preview.py "$RUNNER_TEMP/preview"
+          python scripts/check_candidate.py "$RUNNER_TEMP/preview"
+      - name: Verify pinned published release independently of preview
         run: |
           set -euo pipefail
-          test "$(python -c 'import json; print(json.load(open("SKILL_INVENTORY.json"))["bundle_version"])')" = 0.101.0
-          if gh release view v0.101.0 >/dev/null 2>&1; then
-            echo 'Release already exists; no replacement performed.'
-            exit 0
-          fi
-          python - <<'PYZIP'
-          from zipfile import ZipFile, ZIP_DEFLATED
-          prefix = "skills/loom-foo-skill-safety/"
-          with ZipFile("dist/loom-foo-0.101.0.zip") as src, ZipFile("dist/loom-foo-skill-safety-0.1.0.zip", "w", ZIP_DEFLATED) as dst:
-              members = sorted(n for n in src.namelist() if n.startswith(prefix) and not n.endswith("/"))
-              assert prefix + "SKILL.md" in members
-              for name in members:
-                  dst.writestr(name.removeprefix("skills/"), src.read(name))
-          PYZIP
-          (cd dist && sha256sum loom-foo-0.101.0.zip loom-foo-skill-safety-0.1.0.zip > SHA256SUMS.txt)
-          gh release create v0.101.0 dist/loom-foo-0.101.0.zip dist/loom-foo-skill-safety-0.1.0.zip dist/SHA256SUMS.txt --target "$GITHUB_SHA" --title 'Loom-foo 0.101.0' --notes '55 Agent Skills. New: Skill Safety, with a standalone download for users without the full bundle. See CHANGELOG.md. Client installation and behavior are not certified by static checks.'
+          git fetch --no-tags --depth=1 origin refs/tags/v0.101.0
+          published="$(git rev-parse 'FETCH_HEAD^{commit}')"
+          test "$published" = 46c44c06894c9963a11ced803e5c4ca357b2b1f8
+          git diff --exit-code "$published" HEAD -- release/0.101.0.json
+          git worktree add --detach "$RUNNER_TEMP/published-source" "$published"
+          cd "$RUNNER_TEMP/published-source"
+          python scripts/stage_approved_release.py "$RUNNER_TEMP/published-payload" release/0.101.0.json
+          python scripts/check_candidate.py "$RUNNER_TEMP/published-payload"
+          python scripts/build_public_release.py --generic-source "$RUNNER_TEMP/published-payload" --approved-index release/0.101.0.json --output "$RUNNER_TEMP/loom-foo-0.101.0.zip"
+          echo 'bef57a60e0dfc0780fbb6d8e9934f2c11fd7560cb660b73074738fbbfccaf7a7  loom-foo-0.101.0.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)

@@ -6,6 +6,8 @@ Read when user asks for cross-screen or product-level content standards, not for
 
 Prefer an actual product glossary, established component text and accepted UX decisions. Record `concept → preferred term → forbidden/ambiguous synonyms → usage context`, and note disputed terminology. Do not silently invent a canonical term from a single screenshot. Distinguish named entities, visible UI labels, technical API terms, accessible names, and translation keys.
 
+For an unresolved concept, sense or multilingual term relation, use the conditional Terminology collaboration in the owning root. UX Writing retains the product-content decision and its behavior constraints; a term candidate is not a canonical vocabulary write or approved UI label.
+
 ## Voice versus tone
 
 Stable **voice** expresses product identity: level of directness, technicality, formality and point of view. **Tone** adapts to stakes, user task, unfamiliarity and failures without assuming feelings or using empathy scripts. Provide a small representative chart, for example:

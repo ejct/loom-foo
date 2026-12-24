@@ -36,12 +36,6 @@ A component-level `PASS` or synthetic regression suite does not establish that t
 
 Preserve exact source, reviewer, run, attempt and receipt identities in project-local evidence, not in this reusable skill. The synthetic case illustrates this boundary; it is not user-specific evidence or a mandate for portfolio-wide testing. Never claim skill-level causality from an unverified activation.
 
-## 9. First-use dogfood and validation
-
-This is an experimental candidate. First real user-reported incident is a development/dogfood case. Preserve exact skill/routing subject identity for each observed run; record actual activation, recovery, evidence fidelity, causal restraint, ceremony, persistence boundary and proposed delta utility. Include negative routing examples and failures of this skill itself. Compare with no-skill C0 only in properly isolated contexts under an external frozen evaluation contract; never simulate a clean C0 from a chat that already loaded this skill. Reserve genuinely fresh cases for post-freeze holdouts. Never mutate another campaign's frozen subjects or oracle.
-
-Read `tests/DOGFOOD_PROTOCOL.md` when conducting the pilot or curating test cases. Use the new friction-negative fixtures to detect both missed activation and false psychological routing.
-
 ## Final check
 
 Before closing, answer: Did we recover the task? Did we preserve the user's actual report? What is established versus conjectural? What is the minimum justified owner/delta? Is the output small enough for the situation? What was actually written or applied? What evidence would prove the fix? If there is no justified change, say so plainly.

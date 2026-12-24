@@ -9,7 +9,7 @@ Choose one:
 ### `CONVERGED`
 No unresolved Critical/Major architecture findings; critical scenarios have coherent responses; invariants are compatible; material decisions have rationale; assumptions are explicit; fixes survive regression; no material framing challenge remains; empirical unknowns are bounded/handed to validation; another pass has low expected information value.
 
-For consequential designs, two stable fresh passes are a strong default to dogfood, not an immutable law.
+For consequential designs, repeat a fresh challenge only when a material correction, new evidence, or unresolved assumption warrants another discriminating check. Two stable fresh passes can be a useful separately warranted dogfood procedure, not a default completion gate or proof of independence.
 
 ### `VALIDATION_REQUIRED`
 A material design choice depends on empirical evidence.

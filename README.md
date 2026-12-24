@@ -1,10 +1,10 @@
-# loom-foo · v0.101.0
+# loom-foo · source preview for v0.102.0
 
 **Kung fu for your agents.**
 
 English · [Українська](README.uk.md)
 
-Loom-foo connects 55 skills for AI agents. Describe a task and your agent can choose and combine methods from research, analysis, design, writing, planning, and engineering.
+Loom-foo connects 56 skills for AI agents. Describe a task and your agent can choose and combine methods from research, analysis, design, writing, planning, and engineering.
 
 > I spend two hours a week preparing a report. Is it worth spending 20 hours to automate it?
 

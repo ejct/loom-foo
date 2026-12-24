@@ -10,7 +10,7 @@ Declare requested corpus/segment and record actual covered portions when buildin
 
 ## Proportionate record
 
-A one-term result can simply contain term, context, definition/meaning, source/locator, alternative(s) and uncertainty. For a reusable resource add only needed stable local concept/sense identity, language/locale, definition, terms and usage constraints, mapping/relations, source authority/version, proposed/approved/unknown/superseded status, reviewer/owner and affected usages. Evidence confidence and acceptance are independent. Never invent review provenance. If resource already has an approved model, preserve it.
+A one-term result can simply contain term, context, definition/meaning, source/locator, alternative(s) and uncertainty. For a reusable resource add only needed stable local concept/sense identity, language/locale, definition, terms and usage constraints, mapping/relations, source authority/version, proposed/approved/unknown/superseded status, reviewer/owner and affected usages. Evidence confidence and acceptance are independent. Never invent review provenance. If the resource already has an approved model, preserve it. Illustrative draft record: concept `session-auth` (authenticated interaction lifetime); en `session`; uk-UA candidate `сеанс автентифікації`; scope: authentication UI; authority: no approved glossary supplied; status: proposed; source: illustrative scenario only. Keep it distinct from a workshop-session concept and do not assign a canonical ID or approve a term from this example.
 
 ## Review and update
 

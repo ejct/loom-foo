@@ -10,6 +10,10 @@ Load only the relevant sections for a task.
 - Use correct language tagging (`lang`) on web content where applicable; check real fallback and typographic variation after font loading. Don't assume all script glyphs are present in a variable-font subset.
 - For other scripts, consider shaping, directionality, line-breaking conventions, diacritics and local writing practice; do not apply Cyrillic/Latin kerning assumptions universally.
 
+### Worked mixed-direction specimen (illustrative)
+
+For an Arabic UI label containing an English product name and a Latin price such as `السعر: Atlas (12.50 USD)`, inspect three distinct properties: glyph coverage (including punctuation and digits), contextual Arabic shaping, and bidirectional visual order with correct base direction and isolation of the embedded LTR run. Keep logical source order and meaningful characters; do not manually reverse strings or insert arbitrary spaces to repair rendering. Render in the actual target environment at normal and constrained widths, inspect joining, parentheses, digit order, line breaks, selection/copy and assistive-technology behavior where supported. A screenshot or font coverage table alone cannot establish all three properties. Record the exact renderer/font/fallback and any unchecked behavior.
+
 ## Web/UI
 
 - Treat responsive text as part of behavior: increased text size, zoom, user-defined spacing, content expansion, reduced width, control states, tables, sticky regions and overflow.

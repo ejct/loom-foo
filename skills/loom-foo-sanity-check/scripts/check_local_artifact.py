@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only, bounded evidence probe for the *current local file*, not remote effects.
 
-Exit: 0 match, 2 unsupported/missing/mismatch, 1 bad arguments.
+Exit: 0 observed; 2 unsupported/missing/mismatch or invalid arguments (argparse).
 """
 import argparse
 import hashlib
@@ -32,6 +32,8 @@ def probe(root: str, path: str, expected_hash: Optional[str] = None) -> dict:
     result.update({"size_bytes": size, "sha256": actual_hash})
     if expected_hash is not None and actual_hash != expected_hash.lower():
         return result | {"reason": "sha256_mismatch"}
+    if expected_hash is None:
+        return result | {"status": "OBSERVED", "reason": "local_file_exists_and_hash_computed"}
     return result | {"status": "OBSERVED", "reason": "local_file_exists_and_hash_checked"}
 
 

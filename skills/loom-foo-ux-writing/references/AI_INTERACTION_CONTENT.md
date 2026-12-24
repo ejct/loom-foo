@@ -47,4 +47,4 @@ From Google People + AI guidance, adapt three separate content obligations: (a) 
 
 For irreversible or sensitive external effects (send, publish, purchase, permission, delete), the user's approval should be tied to the *specific* operation, target/audience, payload and salient consequences. Present missing details as a blocking prerequisite when needed. UX Writing can describe this contract but cannot grant permission, implement approvals or assert host enforcement.
 
-Additional sources: https://pair.withgoogle.com/guidebook-v2/chapter/mental-models/ ; https://pair.withgoogle.com/guidebook-v2/chapter/explainability-trust/ ; https://pair.withgoogle.com/guidebook-v2/chapter/errors-failing/ ; https://pair.withgoogle.com/chapter/feedback-controls/
+Additional sources: https://pair.withgoogle.com/guidebook-v2/chapter/mental-models/ ; https://pair.withgoogle.com/guidebook-v2/chapter/explainability-trust/ ; https://pair.withgoogle.com/guidebook-v2/chapter/errors-failing/ ; https://pair.withgoogle.com/guidebook-v2/chapter/feedback-controls/

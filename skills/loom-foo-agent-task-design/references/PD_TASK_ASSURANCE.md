@@ -26,6 +26,8 @@ Use the L1 **event-conditioned assurance** rule to decide whether to load this m
 | `REPAIR_PROPAGATION` | Recheck changed property and relevant nearby regression | Repair materially changes dependent meanings/constraints, requiring a different check lens |
 | `REPEATED_DISTINCT_FAILURE` | Diagnose new actual failures and changed premises | Sequential repairs reveal different material flaws with no stable resolution |
 | `RUNTIME_BOUNDARY_GAP` | Verify source reachability/permissions/output materialization | Repairing transfer risks changing goal, visibility, authority or acceptance semantics |
+| `UNNECESSARY_AUTHORITY_GATE` | Compare actual authority and effect; remove only invented gates | A material authority conflict remains or repair affects dependent accepted obligations |
+| `COMPLETION_CLAIM` | Check actual evidence or exact-scope readback | A material cross-property contradiction persists after the local check; an unsupported claim alone does not trigger multi-pass |
 
 A `COMPLETION_CLAIM` with no tool proof belongs to a local Sanity Check or exact-scope readback, not automatic multi-pass. A simple Goal Fidelity mismatch repaired in construction is not by itself a new mandatory review pass. One failed test requires repair and targeted retest, not a new audit. An unavailable private source may produce `NEED_CONTEXT`; it is not permission to reconstruct it. A high-risk external action still needs its **existing** approval/risk gate even if no refinement cycle applies; refinement never substitutes for authorization.
 

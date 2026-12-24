@@ -20,19 +20,13 @@
 - `loom-foo-agent-task-design` may project a bounded subset of the Specification into one executable Task Brief.
 
 
-- future `loom-foo-change-verification` should compare an exact candidate with the accepted Specification rather than reconstructing intent from implementation.
+- `loom-foo-change-verification`, when available, compares an exact candidate with the accepted Specification rather than reconstructing intent from implementation.
 
 
-- future project-knowledge stewardship may integrate accepted Specification state and downstream trace links.
+- `loom-foo-project-knowledge-maintenance`, when available and authorized, may reconcile accepted Specification state and downstream trace links.
 
 
 Avoid recursive ownership.
-## 16. Candidate validation requirements — use-first alignment (2026-11-17)
-
-For ordinary compatible skill-content maintenance, verify frontmatter, required references, authority, semantic preservation and task-specific positive/negative examples; **use the revised skill in real work** rather than imposing a compulsory promotion campaign. The historical C0/no-skill comparison and unseen holdout requirements in the 0.4.0 root are explicitly superseded for this ordinary migration. If the user authorizes a frozen comparative campaign or a material empirical lift claim, retain a frozen subject, fair no-skill comparator, representative cases and a genuinely fresh holdout. Do not silently alter any already-frozen external evaluation plan.
-
-Representative checks when material: low-risk simple behavior stays compact; accepted proposal does not rerun project-choice deliberation; `NEW_SPEC` versus `EVOLVE_SPEC` and `NO_SPEC_DELTA`; remove solution leakage while retaining mandated implementation constraints; handle authority conflicts, empirical uncertainty, missing failures/states, provenance and unaffected obligations; do not claim `SPEC_READY` without source fidelity. Architecture, implementation-task and conformance requests must route to their own owners. A static pass is never host-routing or model-application proof.
-
 ## Final checks
 
 

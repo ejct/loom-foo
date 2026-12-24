@@ -2,7 +2,7 @@
 """Small deterministic checker for actual text edits (not a grammar evaluator).
 
 Usage:
-  python scripts/check_invariants.py --case tests/sample.json --output-file /tmp/result.txt
+  python scripts/check_invariants.py --case /path/to/your-case.json --output-file /path/to/your-result.txt
 
 A case JSON object must contain source (str); optional exact protected_fragments,
 expected_contains, forbidden_contains, unchanged (bool), and exact_output (str).

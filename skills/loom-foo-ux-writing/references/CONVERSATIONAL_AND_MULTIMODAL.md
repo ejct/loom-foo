@@ -14,6 +14,12 @@ For each message identify: intent/goal, what the system has understood or not un
 - **Streaming and progressive responses:** distinguish provisional text, generated suggestions and committed actions. Avoid narrating “finished” before completion; a partial spoken utterance must not imply an unconfirmed commitment.
 - **Interruptibility / read-back:** if the product supports repeat, slow, stop, cancel, correction or switching to screen, label/announce that mechanism. If it does not, report a design dependency instead of advertising nonexistent controls.
 
+## Spatial orientation (conditional)
+
+For spatial content, identify the supported reference frame (user/view, world/room, or named object) before naming directions. Match the wording to actual tracking confidence, target identity, distance and available navigation controls; do not promise an unseen/occluded target or infer an available gesture. Use a stable object label plus a supported relative direction when useful. When tracking or target position is uncertain, state the uncertainty and offer a supported reorientation/recovery action rather than guessing. The interaction owner supplies the actual coordinate frame, attention and safety behavior; copy does not certify safe navigation.
+
+Illustrative: a tracked panel is outside the current view and the product supports a reliable directional cue: “Settings is to your left.” If tracking is unavailable and the product supports recentering: “Position unavailable. Recenter to locate Settings.” If recentering is not implemented, flag the missing recovery dependency instead of advertising it. Verify actual frame, localization, accessibility and channel consistency on the rendered product.
+
 ## Safety, privacy and consent
 
 When content includes private names, records, prices, directions or account information, confirm that the chosen channel is appropriate for the user's environment. Avoid reading sensitive details aloud without an actual permission/context model. A spoken “yes” may not establish approval of an exact recipient, payment amount, destructive scope or edited payload; specify the review and confirmation boundary supplied by the product.
