@@ -1,0 +1,77 @@
+name: Add the complete Loom-foo 0.101.0 package
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/publish-complete-101.yml', 'release/0.101.0.complete.json', 'release/0.101.0-complete-*', 'release/0.101.0-complete-docs/**', 'scripts/stage_complete_101.py']
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-complete-101.yml', 'release/0.101.0.complete.json']
+permissions:
+  contents: read
+concurrency:
+  group: complete-101-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - run: python -m pip install --disable-pip-version-check --quiet PyYAML==6.0.2
+      - name: Build and verify the authorized bytes
+        run: |
+          set -euo pipefail
+          python scripts/stage_complete_101.py "$RUNNER_TEMP/payload"
+          python scripts/check_candidate.py "$RUNNER_TEMP/payload"
+          python scripts/build_public_release.py --generic-source "$RUNNER_TEMP/payload" --approved-index release/0.101.0.complete.json --output dist/loom-foo-0.101.0-complete.zip
+          echo '556173d03fbdb872c14da997ffd6a363704487d6c08895cb8966387dcaf53c31  loom-foo-0.101.0-complete.zip' > dist/SHA256SUMS-complete.txt
+          (cd dist && sha256sum -c SHA256SUMS-complete.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-loom-foo-101
+          path: dist/
+  publish:
+    if: github.repository == 'ejct/loom-foo' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: exact-loom-foo-101
+          path: dist
+      - name: Add files to the existing release without replacing existing assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ejct/loom-foo
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin refs/tags/v0.101.0
+          test "$(git rev-parse 'FETCH_HEAD^{commit}')" = 46c44c06894c9963a11ced803e5c4ca357b2b1f8
+          echo '556173d03fbdb872c14da997ffd6a363704487d6c08895cb8966387dcaf53c31  loom-foo-0.101.0-complete.zip' | (cd dist && sha256sum -c -)
+          (cd dist && sha256sum -c SHA256SUMS-complete.txt)
+          gh api "repos/$GH_REPO/releases/tags/v0.101.0" > before.json
+          jq -e '.id == 496128681 and (.draft | not) and (.immutable | not) and .tag_name == "v0.101.0" and ([.assets[].id] | contains([934585266,934585262,934585264]))' before.json
+          for f in loom-foo-0.101.0-complete.zip SHA256SUMS-complete.txt; do
+            if jq -e --arg file "$f" '.assets[] | select(.name == $file)' before.json >/dev/null; then
+              h="$(sha256sum "dist/$f" | cut -d' ' -f1)"
+              jq -e --arg file "$f" --arg hash "sha256:$h" '.assets[] | select(.name == $file and .digest == $hash)' before.json >/dev/null
+            else
+              gh release upload v0.101.0 "dist/$f"
+            fi
+          done
+          gh release edit v0.101.0 --notes-file release/0.101.0-complete-notes.md
+          gh api "repos/$GH_REPO/releases/tags/v0.101.0" > after.json
+          jq -e '.id == 496128681 and ([.assets[].id] | contains([934585266,934585262,934585264]))' after.json
+          for f in loom-foo-0.101.0-complete.zip SHA256SUMS-complete.txt; do
+            h="$(sha256sum "dist/$f" | cut -d' ' -f1)"
+            jq -e --arg file "$f" --arg hash "sha256:$h" '.assets[] | select(.name == $file and .digest == $hash)' after.json >/dev/null
+          done
