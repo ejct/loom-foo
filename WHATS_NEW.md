@@ -5,14 +5,17 @@ Revision 1.3 · 2026-12-24. Highlights from portable source releases and earlier
 Language: English · [Українська](WHATS_NEW.uk.md) · [Changelog](CHANGELOG.md) · [Release status](RELEASE_STATUS.md)
 
 
-## 0.101.0 — Skill Safety and clearer setup
+## 0.101.0 — Check an agent skill before it runs
 
-- **Review skills before installing or updating them.** When you ask Loom-foo to install a third-party skill, it should review the exact files first and pause if it cannot verify that those are the files the installer will use. Repository reviews now flag risks that could affect a skill, including risks in its dependencies or build and release files. This is guidance for the agent, not a host-level block.
-- **Check a suspicious skill you've already installed.** Skill Rescue separates what was installed, what actually ran, and what impact you can confirm. [Skill Safety is also available as a standalone ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-skill-safety-0.1.0.zip). If you already have the full 0.101.0 bundle, don't install a second copy. [Read about both workflows](README.md#skill-safety).
-- **Find the right installation steps.** The English and Ukrainian guides cover ChatGPT, Claude, Claude Code, Codex, Google Antigravity, and Gemini CLI. The Claude plugin marketplace configuration was also corrected. [Installation guide](README.md#installation).
-- **See how the 55 skills fit together.** The new [method guide](METHOD_STRUCTURE.md) explains the roles skills play; the [source map](METHOD_MAP.md) shows where they refer to one another.
+**New: Skill Safety.** Use Pre-install Check to review the exact files of a third-party skill before installing or updating it. If you've already installed a suspicious skill, use Skill Rescue from a clean session. It separates what was installed from what actually ran and what impact can be confirmed.
 
-[Release downloads](https://github.com/ejct/loom-foo/releases/tag/v0.101.0) · [Technical changelog](CHANGELOG.md#01010--skill-safety). The release checks do not establish installation or automatic skill selection in each client.
+**Updated: Execution Control and Source Retrieval.** Loom-foo's instructions now direct the agent to check third-party skills before installation and to flag repository findings that could affect a skill. These are agent instructions, not a block enforced by the client. Automatic selection hasn't been verified in a live client.
+
+[Download the standalone Skill Safety ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-skill-safety-0.1.0.zip) if you don't have the full bundle, or [read the guide](skills/loom-foo-skill-safety/SKILL.md) without installing it.
+
+**Already in the repository before this release:** the bilingual [installation guide](README.md#installation), Claude marketplace configuration fix, [method guide](METHOD_STRUCTURE.md), and [source map](METHOD_MAP.md). They are included in the 0.101.0 snapshot, not new skill features.
+
+[Release downloads](https://github.com/ejct/loom-foo/releases/tag/v0.101.0) · [Technical changelog](CHANGELOG.md#01010--skill-safety).
 
 ## 0.100.0 — Better task continuity and context-grounded initiative
 
