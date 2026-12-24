@@ -1,6 +1,6 @@
 # Release status
 
-**Source preview for Loom-foo 0.102.0. Not published as a package.**
+**Loom-foo 0.101.0. The current source contains changes not included in the published ZIP.**
 
 56 skills in this source preview, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
 

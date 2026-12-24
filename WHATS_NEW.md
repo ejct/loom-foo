@@ -5,7 +5,7 @@ Revision 1.3 · 2026-12-24. Highlights from portable source releases and earlier
 Language: English · [Українська](WHATS_NEW.uk.md) · [Changelog](CHANGELOG.md) · [Release status](RELEASE_STATUS.md)
 
 
-## 0.102.0 — Fact checking and stronger task follow-through (source preview)
+## After the 0.101.0 ZIP: Fact Checking and stronger task follow-through (source only)
 
 - **Check a specific claim.** Fact Checking traces it back to the source, separates what the evidence supports from what remains uncertain, and states the correction without overstating it.
 - **Recover evidence before relying on it.** If required instructions or a source arrive incomplete, the agent should retrieve the missing part or say what it couldn't check. It can reuse a source it already read in full when the exact version still matches.

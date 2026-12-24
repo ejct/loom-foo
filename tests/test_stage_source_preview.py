@@ -23,12 +23,12 @@ class SourcePreviewTests(unittest.TestCase):
             path = self.root / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
-        self.write("SKILL_INVENTORY.json", {"bundle_version": "0.102.0"})
+        self.write("SKILL_INVENTORY.json", {"bundle_version": "0.101.0"})
         self.write("release/0.101.0.json", {"files": {self.doc: "historic"}})
         self.preview = {"origin": "unapproved-source-preview", "approved_by_owner": False,
-                        "bundle_version": "0.102.0",
+                        "bundle_version": "0.101.0",
                         "files": {n: hashlib.sha256(b).hexdigest() for n, b in bodies.items()}}
-        self.write("release/0.102.0.preview.json", self.preview)
+        self.write("release/0.101.0.preview.json", self.preview)
         self.out = self.home / "staged"
 
     def write(self, name, value):
@@ -55,7 +55,7 @@ class SourcePreviewTests(unittest.TestCase):
         for change, message in [({"bundle_version": "0.103.0"}, "Preview index version mismatch"),
                                 ({"approved_by_owner": True}, "must be explicitly unapproved")]:
             with self.subTest(change=change):
-                self.write("release/0.102.0.preview.json", self.preview | change)
+                self.write("release/0.101.0.preview.json", self.preview | change)
                 with self.assertRaisesRegex(ValueError, message):
                     stage(self.root, self.out)
                 self.assertFalse(self.out.exists())

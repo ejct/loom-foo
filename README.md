@@ -1,4 +1,6 @@
-# loom-foo · source preview for v0.102.0
+# loom-foo · v0.101.0
+
+The current source includes changes that are not in the published v0.101.0 ZIP.
 
 **Kung fu for your agents.**
 
