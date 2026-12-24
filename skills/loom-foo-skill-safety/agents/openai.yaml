@@ -1,0 +1,4 @@
+interface:
+  display_name: Skill Safety
+  short_description: Review skills before installation or after an incident
+  brand_color: '#F2B705'

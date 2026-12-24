@@ -333,6 +333,7 @@
     "skills/loom-foo-sanity-check/references/TRIGGERS_AND_ORACLES.md": "bb8c18de7a1bf7d27e6c428648fce38d2c9f12c66fe45413dc6088df784102b4",
     "skills/loom-foo-sanity-check/scripts/check_local_artifact.py": "f3aa50af10a6b45d024a8385487f6c2e647efb7da8ba370d87ead6ae7f0c0a78",
     "skills/loom-foo-skill-safety/SKILL.md": "7a6ec9d6d040ab0455ac6cf5948517055d43f2a4b094c1e036c18bf2ecb239ab",
+    "skills/loom-foo-skill-safety/agents/openai.yaml": "82778b7e3ee2e59c78644f9779f72a0180825323c712ef0e8255d132492c8b4e",
     "skills/loom-foo-skill-safety/references/ADVISORIES.md": "cc32eee2a108d7931f5a8e0890b3f6785cba1f4e526d6f01fed51e8c05043719",
     "skills/loom-foo-skill-safety/references/ALREADY_INSTALLED.md": "f71a94cb87a258b0563b5c289e2d9c749b1c48732da3ac70a7955dada57a4a2d",
     "skills/loom-foo-skill-safety/references/ARTIFACT_REVIEW.md": "476cf77aaa56814cdd00978a881b8bcac49335c7ec9f5dd2a066849579c1e042",
