@@ -1,12 +1,12 @@
 # Changelog
 
-## Source changes after the 0.101.0 ZIP (not packaged)
+## Additional updates in the complete 0.101.0 package
 
 - Add Fact Checking for bounded verification of factual claims, distinct from source retrieval and evidence assessment.
 - Improve exact-source recovery, intent fidelity and reference reuse; consolidate shared receipt instructions and check Local Learning opt-out before opening the journal.
 - Add an explanation of the direction chosen through Magic Word and a recipient-perspective review for professional writing.
 - Integrate integrity fixes across existing skills while preserving the two Skill Safety workflows from 0.101.0. Earlier L1/L2 relocation is not included.
-- This is a source preview, not an installed or published package. Runtime selection and operation are unverified.
+- These changes are included in the complete package, but not in the original published ZIP. Runtime selection and operation are unverified.
 
 ### Added
 

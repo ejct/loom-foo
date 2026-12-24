@@ -1,14 +1,14 @@
 # Release status
 
-**Loom-foo 0.101.0. The current source contains changes not included in the published ZIP.**
+**Loom-foo 0.101.0. The [complete ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip) contains all 56 skills. The original ZIP remains available with 55 skills.**
 
-56 skills in this source preview, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
+56 skills in the complete package, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
 
 ## Compatibility
 
 | Client | Source format | Fresh-context installation and behavior |
 |---|---|---|
-| ChatGPT | `plugin.json` | Not verified for this preview |
+| ChatGPT | `plugin.json` | Not verified for this package |
 | Codex | `.codex-plugin/plugin.json` | Not verified |
 | Claude | `.claude-plugin/plugin.json` | Not verified |
 | Google Antigravity | `.antigravity-plugin/plugin.json` | Not verified |

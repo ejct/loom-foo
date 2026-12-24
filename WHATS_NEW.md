@@ -2,26 +2,28 @@
 
 English · [Українська](WHATS_NEW.uk.md) · [Changelog](CHANGELOG.md) · [Installation](README.md#installation)
 
-## In the v0.101.0 download: the agent checks suspicious skills
+## v0.101.0
+
+[Download the complete package](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip) · 56 skills. The original ZIP remains available, but does not contain all the changes below.
+
+### Skill Safety: the agent checks suspicious skills
 
 **Skill Safety** tells the agent how to inspect the exact files of an outside skill before installing or updating it, without running those files. If a suspicious skill is already installed, the agent can review it from a session that cannot load the suspect skill. It distinguishes what was installed from what actually ran and what impact the evidence supports.
 
 The package also updates **Execution Control** and **Source Retrieval**: the agent is directed to check skills before installation and flag repository findings that could affect a skill. This is guidance for the agent, not an automatic block in your app. Automatic selection hasn't been verified in a live client.
 
-[Download Loom-foo v0.101.0](https://github.com/ejct/loom-foo/releases/tag/v0.101.0) · [Download only Skill Safety](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-skill-safety-0.1.0.zip) · [Read the Skill Safety guide](skills/loom-foo-skill-safety/SKILL.md)
+[Download only Skill Safety](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-skill-safety-0.1.0.zip) · [Read the Skill Safety guide](skills/loom-foo-skill-safety/SKILL.md)
 
-The standalone download is for people who don't already have Skill Safety in Loom-foo. No second copy is needed.
+The standalone ZIP contains a skill folder, not an importable plugin. Unpack it only for a client that supports installing individual skill folders, or follow the guide without installing. No second copy is needed if Loom-foo already includes the skill.
 
-## Available from the repository, not in the v0.101.0 download
-
-The following changes are in the current repository. The [installation guide](README.md#installation) shows which methods fetch the repository and which use the published package. Installing the published ZIP won't add these changes.
+### Other changes
 
 - **The agent can check a specific claim.** Fact Checking traces the claim to its sources and explains what's supported, what's wrong, and what it couldn't establish.
 - **The agent should recover missing material before relying on it.** This applies to required instructions and sources; if it can't recover them, it should say what remains unchecked. It can reuse a full, still-available source when the exact version matches.
 - **The agent should stick to the requested outcome.** When it chooses a direction through Magic Word, it should explain its choice. When it prepares professional writing, it should review what the intended reader will understand.
 - **The agent gives a shorter account of its work.** It still distinguishes instructions read from methods used. If Local Learning is explicitly off, the agent is directed not to open the learning journal.
 
-**Skills:** Fact Checking (added); Execution Control, Intent Understanding, Magic Word, Prose Writing and [other updates and repairs](CHANGELOG.md#source-changes-after-the-01010-zip-not-packaged).
+**Skills:** Fact Checking (added); Execution Control, Intent Understanding, Magic Word, Prose Writing and [other updates and repairs](CHANGELOG.md#additional-updates-in-the-complete-01010-package).
 
 ## 0.100.0 — Better task continuity and context-grounded initiative
 

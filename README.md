@@ -1,6 +1,6 @@
 # loom-foo · v0.101.0
 
-**Installing from a ZIP?** The published v0.101.0 download includes Skill Safety, but not Fact Checking or the other updates in the current repository. [See what each contains](WHATS_NEW.md).
+**[Download Loom-foo v0.101.0](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip)** · 56 skills. Includes Skill Safety, Fact Checking and the [rest of the 101 update](WHATS_NEW.md).
 
 **Kung fu for your agents.**
 
@@ -122,7 +122,9 @@ You can also explore the source directly in this repository.
 
 ## Installation
 
-The ChatGPT, Claude, Claude Code and Codex instructions below use the published ZIP. The Antigravity and Gemini CLI commands fetch the repository instead.
+For ChatGPT, Claude, Claude Code or Codex, download [the complete v0.101.0 ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip). The Antigravity and Gemini CLI commands fetch the repository.
+
+**Already installed?** These ZIP steps describe a fresh installation. In Claude Code and Codex, `unzip -n` skips existing files; do not use it to update an installed copy. A same-version replacement in ChatGPT and Claude has not been verified.
 
 [ChatGPT](#chatgpt) · [Claude](#claude) · [Claude Code](#claude-code) · [Codex](#codex) · [Google Antigravity](#google-antigravity) · [Gemini CLI](#gemini-cli)
 
@@ -132,7 +134,7 @@ Choose one method per client. We checked the archive and skill extraction. Clien
 
 
 1. Open [ChatGPT on the web](https://chatgpt.com/) and go to **Plugins**. Look for **Add ZIP file**.
-2. [Download loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip). Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
+2. Choose `loom-foo-0.101.0-complete.zip`. Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
 3. Select **Add ZIP file**, choose the downloaded file and follow the prompts.
 4. Open a new chat, type `@` and select **loom-foo** from the suggestions. If you can select the plugin, it’s available in this chat.
 
@@ -141,14 +143,14 @@ Choose one method per client. We checked the archive and skill extraction. Clien
 The imported copy won’t update automatically. We verified the archive and its checksum. Import on a fresh account remains unverified.
 ### Claude
 
-Open **Plugins** in [Customize](https://claude.ai/customize). If custom plugin upload is available, upload [loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip) without extracting it. Check for **loom-foo** among installed plugins. If upload is unavailable, Claude Code users can install skills locally. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
+Open **Plugins** in [Customize](https://claude.ai/customize). If custom plugin upload is available, upload `loom-foo-0.101.0-complete.zip` without extracting it. Check for **loom-foo** among installed plugins. If upload is unavailable, Claude Code users can install skills locally. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
 
 ### Claude Code
 
-Save [loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip) in `Downloads`. On macOS or Linux, run this from the root of a project without an older Loom-foo installation. Existing files are skipped.
+Save `loom-foo-0.101.0-complete.zip` in `Downloads`. On macOS or Linux, run this from the root of a project without an older Loom-foo installation. Existing files are skipped.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.101.0.zip" 'skills/*' -d .claude
+unzip -n "$HOME/Downloads/loom-foo-0.101.0-complete.zip" 'skills/*' -d .claude
 ```
 
 Start Claude Code in the project and type `/loom-foo-execution-control`. Check the suggestions for that command. This installs [project skills](https://code.claude.com/docs/en/skills).
@@ -156,10 +158,10 @@ Start Claude Code in the project and type `/loom-foo-execution-control`. Check t
 ### Codex
 
 
-Save [loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip) in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
+Save `loom-foo-0.101.0-complete.zip` in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.101.0.zip" 'skills/*' -d .agents
+unzip -n "$HOME/Downloads/loom-foo-0.101.0-complete.zip" 'skills/*' -d .agents
 ```
 
 Start Codex in the project and look for `loom-foo-execution-control` in the skills list. This adds skills without registering a plugin.
