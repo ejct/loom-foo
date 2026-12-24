@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "bundle": "loom-foo",
-  "bundle_version": "0.100.0",
+  "bundle_version": "0.101.0",
   "skills": [
     {
       "id": "loom-foo-advocacy",
@@ -81,7 +81,7 @@
     },
     {
       "id": "loom-foo-execution-control",
-      "version": "0.13.0"
+      "version": "0.14.0"
     },
     {
       "id": "loom-foo-experience-design",
@@ -180,8 +180,12 @@
       "version": "0.10.2"
     },
     {
+      "id": "loom-foo-skill-safety",
+      "version": "0.1.0"
+    },
+    {
       "id": "loom-foo-source-retrieval",
-      "version": "0.13.0"
+      "version": "0.14.0"
     },
     {
       "id": "loom-foo-specification-design",

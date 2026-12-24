@@ -41,3 +41,5 @@ Retain historical display statuses `FULL_TRANSCRIPT`, `PARTIAL_TRANSCRIPT`, `MET
 - "Add insights from this video to knowledge index" → acquire source here; knowledge index intake owns bounded admission/authority after source acquisition.
 - A video URL with `list=` + `v=` → the individual video is the primary referent, not the whole playlist.
 - A playlist URL → scoped collection; no unapproved wholesale processing.
+
+For Agent Skill adoption or a plausible skill-related finding, carry exact origin, revision or package, observed digest when available, inspected paths, dependencies, behavior and evidence gaps to Skill Safety. Keep unrelated repository findings in the general review.

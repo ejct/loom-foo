@@ -5,6 +5,10 @@ Revision 1.2 · 2026-12-07. Highlights from portable source releases and earlier
 Language: English · [Українська](WHATS_NEW.uk.md) · [Changelog](CHANGELOG.md) · [Release status](RELEASE_STATUS.md)
 
 
+## 0.101.0 — Skill Safety
+
+Check a third-party agent skill before installation, or assess a suspicious skill already installed. [Read about both workflows](README.md#skill-safety).
+
 ## 0.100.0 — Better task continuity and context-grounded initiative
 
 Invoke the Magic Word for useful authorized progress, use explicit intent grounding and proactive premise checks, and retain permitted lessons across eligible tasks. New reasoning and information-architecture methods support complex decisions. Client discovery, behavior and private persistence depend on actual host support and authority.

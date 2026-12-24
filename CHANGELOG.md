@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.101.0 — Skill Safety
+
+- **Pre-install Check:** review the exact content of a third-party skill before installing or updating it through Loom-foo. Hold when the package cannot be reviewed or the installer cannot use the reviewed files.
+- **Skill Rescue:** triage an already-installed suspicious skill without running it again. The same skill can also be used independently; do not install a second copy alongside the bundle.
+- Source Retrieval and Execution Control now hand off skill-related risks before installation. Native client routing has not been verified.
+
 ## 0.100.0 — public release
 
 This release supersedes the 0.58.0 public source preview and contains 54 skills.
