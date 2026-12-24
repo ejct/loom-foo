@@ -3,7 +3,7 @@
 import hashlib, json, pathlib, sys, shutil
 root=pathlib.Path(__file__).resolve().parents[1]
 out=pathlib.Path(sys.argv[1])
-index=json.loads((root/'release/0.100.0.json').read_text())
+index=json.loads((root/(sys.argv[2] if len(sys.argv)>2 else 'release/0.100.0.json')).read_text())
 assert index['approved_by_owner'] is True and index['origin']=='reviewed-generic-source'
 assert not out.exists()
 files=index['files']

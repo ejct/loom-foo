@@ -1,16 +1,16 @@
-# loom-foo · v0.100.0
+# loom-foo · v0.101.0
 
 **Kung fu for your agents.**
 
 English · [Українська](README.uk.md)
 
-Loom-foo connects 54 skills for AI agents. Describe a task and your agent can choose and combine methods from research, analysis, design, writing, planning, and engineering.
+Loom-foo connects 55 skills for AI agents. Describe a task and your agent can choose and combine methods from research, analysis, design, writing, planning, and engineering.
 
 > I spend two hours a week preparing a report. Is it worth spending 20 hours to automate it?
 
 If you still need half an hour to check each report, you’ll recover those 20 hours in week 14. Your agent can compare automation with a simpler template and help you find out which sections people actually use.
 
-[Install Loom-foo](#installation) · [How Loom-foo is organized](METHOD_STRUCTURE.md) · [Source map](METHOD_MAP.md)
+[Install Loom-foo](#installation) · [How Loom-foo is organized](METHOD_STRUCTURE.md) · [Source map](METHOD_MAP.md) · [Skill Safety](#skill-safety)
 
 ## The Magic Word
 
@@ -85,6 +85,17 @@ In ChatGPT, the explicit plugin invocation is `@loom-foo` where the plugin is av
 
 Native invocation and automatic skill discovery vary across AI clients.
 
+## Skill Safety
+
+Check an agent skill without running it.
+
+- **Pre-install Check.** When you ask Loom-foo to install or update a third-party skill, it reviews the contents before installation. The review applies only to the files checked. If essential files can't be reviewed or the installer can't use those exact files, put the installation on hold.
+- **Skill Rescue.** Already installed a suspicious skill? Find out what was installed, whether there's evidence the agent loaded it or acted on its instructions, and what to do next. Installation alone doesn't mean the skill ran.
+
+[Open the Skill Safety guide](skills/loom-foo-skill-safety/SKILL.md) in a clean session that won't load the suspect skill. You don't need to install the full Loom-foo bundle.
+
+If your Loom-foo bundle already includes Skill Safety, do not install a second copy.
+
 ## Your agent. Your environment.
 
 Loom-foo is built around the open [Agent Skills format](https://agentskills.io/), with distribution formats designed for:
@@ -117,7 +128,7 @@ Choose one method per client. We checked the archive and skill extraction. Clien
 
 
 1. Open [ChatGPT on the web](https://chatgpt.com/) and go to **Plugins**. Look for **Add ZIP file**.
-2. [Download loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip). Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
+2. [Download loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip). Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
 3. Select **Add ZIP file**, choose the downloaded file and follow the prompts.
 4. Open a new chat, type `@` and select **loom-foo** from the suggestions. If you can select the plugin, it’s available in this chat.
 
@@ -126,14 +137,14 @@ Choose one method per client. We checked the archive and skill extraction. Clien
 The imported copy won’t update automatically. We verified the archive and its checksum. Import on a fresh account remains unverified.
 ### Claude
 
-Open **Plugins** in [Customize](https://claude.ai/customize). If custom plugin upload is available, upload [loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip) without extracting it. Check for **loom-foo** among installed plugins. If upload is unavailable, Claude Code users can install skills locally. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
+Open **Plugins** in [Customize](https://claude.ai/customize). If custom plugin upload is available, upload [loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip) without extracting it. Check for **loom-foo** among installed plugins. If upload is unavailable, Claude Code users can install skills locally. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
 
 ### Claude Code
 
-Save [loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip) in `Downloads`. On macOS or Linux, run this from the root of a project without an older Loom-foo installation. Existing files are skipped.
+Save [loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip) in `Downloads`. On macOS or Linux, run this from the root of a project without an older Loom-foo installation. Existing files are skipped.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.100.0.zip" 'skills/*' -d .claude
+unzip -n "$HOME/Downloads/loom-foo-0.101.0.zip" 'skills/*' -d .claude
 ```
 
 Start Claude Code in the project and type `/loom-foo-execution-control`. Check the suggestions for that command. This installs [project skills](https://code.claude.com/docs/en/skills).
@@ -141,10 +152,10 @@ Start Claude Code in the project and type `/loom-foo-execution-control`. Check t
 ### Codex
 
 
-Save [loom-foo-0.100.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.100.0/loom-foo-0.100.0.zip) in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
+Save [loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip) in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.100.0.zip" 'skills/*' -d .agents
+unzip -n "$HOME/Downloads/loom-foo-0.101.0.zip" 'skills/*' -d .agents
 ```
 
 Start Codex in the project and look for `loom-foo-execution-control` in the skills list. This adds skills without registering a plugin.

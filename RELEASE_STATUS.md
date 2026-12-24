@@ -1,8 +1,8 @@
 # Release status
 
-**Loom-foo 0.100.0 — public source release.**
+**Loom-foo 0.101.0 — public source release.**
 
-54 skills, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
+55 skills, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
 
 ## Compatibility
 
