@@ -1,13 +1,18 @@
 # What's new in Loom-foo
 
-Revision 1.2 · 2026-12-07. Highlights from portable source releases and earlier source previews. Actual skill selection and execution depend on the host, available tools and permissions. No measured efficacy is claimed.
+Revision 1.3 · 2026-12-24. Highlights from portable source releases and earlier source previews. Actual skill selection and execution depend on the host, available tools and permissions. No measured efficacy is claimed.
 
 Language: English · [Українська](WHATS_NEW.uk.md) · [Changelog](CHANGELOG.md) · [Release status](RELEASE_STATUS.md)
 
 
-## 0.101.0 — Skill Safety
+## 0.101.0 — Skill Safety and clearer setup
 
-Check a third-party agent skill before installation, or assess a suspicious skill already installed. [Read about both workflows](README.md#skill-safety).
+- **Review skills before installing or updating them.** When you ask Loom-foo to install a third-party skill, it should review the exact files first and pause if it cannot verify that those are the files the installer will use. Repository reviews now flag risks that could affect a skill, including risks in its dependencies or build and release files. This is guidance for the agent, not a host-level block.
+- **Check a suspicious skill you've already installed.** Skill Rescue separates what was installed, what actually ran, and what impact you can confirm. [Skill Safety is also available as a standalone ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-skill-safety-0.1.0.zip). If you already have the full 0.101.0 bundle, don't install a second copy. [Read about both workflows](README.md#skill-safety).
+- **Find the right installation steps.** The English and Ukrainian guides cover ChatGPT, Claude, Claude Code, Codex, Google Antigravity, and Gemini CLI. The Claude plugin marketplace configuration was also corrected. [Installation guide](README.md#installation).
+- **See how the 55 skills fit together.** The new [method guide](METHOD_STRUCTURE.md) explains the roles skills play; the [source map](METHOD_MAP.md) shows where they refer to one another.
+
+[Release downloads](https://github.com/ejct/loom-foo/releases/tag/v0.101.0) · [Technical changelog](CHANGELOG.md#01010--skill-safety). The release checks do not establish installation or automatic skill selection in each client.
 
 ## 0.100.0 — Better task continuity and context-grounded initiative
 
