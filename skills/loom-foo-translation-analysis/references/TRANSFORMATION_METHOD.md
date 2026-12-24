@@ -21,7 +21,7 @@ These are property-level descriptions, not mutually exclusive text-level grades.
 
 ## Dimensions and assessment
 
-Check semantic, logical, pragmatic, cultural, social, temporal, emotional, stylistic, aesthetic and structural dimensions only where relevant. Examples: actor and action; negation and quantifier scope; indirect request; honorifics; historical word sense; degree of certainty; irony; sound and wordplay; narrative and markup. Structural changes need no adverse finding if they preserve the requested result.
+Check semantic, logical, pragmatic, cultural, social, temporal, emotional, stylistic, aesthetic and structural dimensions only where relevant. When category boundaries materially affect comparison or structured output, use the definitions and contrasts in `EXCHANGE_CONTRACT.md`; choose one primary dimension per independently supported property. Examples: actor and action; negation and quantifier scope; indirect request; honorifics; historical word sense; degree of certainty; irony; sound and wordplay; narrative and markup. Structural changes need no adverse finding if they preserve the requested result.
 
 Assess each finding against the actual brief: `structurally_conditioned`, `contextually_justified`, `stylistic_tradeoff`, `error`, `unresolved`, `not_applicable`. More than one condition may apply; select the dominant assessment and explain nuance. Structural conditioning does not automatically excuse a bad translation. Optional MQM error labels can be attached for actual errors, not all changes; refer to https://www.themqm.org/mqm-pillars/typology/. Distinguish severity/reader impact from confidence in the observation. If the brief is missing, evaluate factual distortion but keep optional style judgments conditional.
 

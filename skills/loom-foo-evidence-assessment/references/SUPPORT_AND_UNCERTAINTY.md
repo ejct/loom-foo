@@ -59,7 +59,7 @@ If no defensible reconciliation exists, use `MIXED` and preserve the unresolved 
 
 Qualitative confidence may be useful when it explains assessment robustness.
 
-Confidence should fall when material uncertainty comes from:
+Confidence in the assessment should fall when uncertainty undermines the chosen evidence relation itself, for example because the following issues cannot be adequately characterized:
 - incomplete acquisition;
 - weak measurement validity;
 - imprecision;
@@ -69,7 +69,7 @@ Confidence should fall when material uncertainty comes from:
 - temporal mismatch;
 - scope extrapolation.
 
-Do not lower confidence merely because the result is unfavorable.
+A well-established absence of adequate evidence can justify high confidence in `INSUFFICIENT` while leaving the underlying claim unresolved. Do not lower confidence merely because the result is unfavorable.
 
 ## Unknown discipline
 

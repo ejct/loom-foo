@@ -20,13 +20,16 @@ SHORT_HOSTS = {"youtu.be", "www.youtu.be"}
 def _time_seconds(v: str | None) -> int | None:
     if not v:
         return None
-    if v.isascii() and v.isdigit():
-        return int(v)
-    m = PART.fullmatch(v)
-    if not m or not any(x is not None for x in m.groups()):
+    try:
+        if v.isascii() and v.isdigit():
+            return int(v)
+        m = PART.fullmatch(v)
+        if not m or not any(x is not None for x in m.groups()):
+            return None
+        h, mn, s = (int(x or 0) for x in m.groups())
+        return h * 3600 + mn * 60 + s
+    except ValueError:
         return None
-    h, mn, s = (int(x or 0) for x in m.groups())
-    return h * 3600 + mn * 60 + s
 
 
 def classify(raw: str) -> dict:
@@ -68,7 +71,13 @@ def classify(raw: str) -> dict:
             return {"type": "INVALID_YOUTUBE_VIDEO"}
         out = {"type": "YOUTUBE_VIDEO", "video_id": vid,
                "canonical_url": f"https://www.youtube.com/watch?v={vid}"}
-        t = _time_seconds((q.get("t") or q.get("start") or q.get("time_continue") or [None])[0])
+        # Preserve query precedence. A fragment timestamp is a fallback, not
+        # an override of an explicitly supplied query timestamp.
+        f = parse_qs(u.fragment, keep_blank_values=True)
+        time_values = q.get("t") or q.get("start") or q.get("time_continue")
+        if time_values is None:
+            time_values = f.get("t") or f.get("start") or f.get("time_continue")
+        t = _time_seconds((time_values or [None])[0])
         if t is not None:
             out["start_seconds"] = t
         lst = (q.get("list") or [None])[0]

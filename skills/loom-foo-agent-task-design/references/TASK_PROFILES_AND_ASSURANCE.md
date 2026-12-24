@@ -4,21 +4,7 @@ Read the relevant full profile or quality checks for a review, repair or consequ
 
 ## 11. Reviewer / audit profile
 
-
-
-
-
-
-
-
 For `REVIEW_AUDIT` tasks:
-
-
-
-
-
-
-
 
 - freeze the exact subject under review;
 - state evaluator mutation authority explicitly, normally read-only unless remediation is requested;
@@ -27,22 +13,7 @@ For `REVIEW_AUDIT` tasks:
 - define blocking scope so the reviewer does not expand into unlimited exploration;
 - require findings to distinguish candidate defects, test/probe defects, environment limitations, authority/input gaps, and genuine authority conflicts where material.
 
-
-
-
-
-
-
-
 A review PASS does not automatically accept, merge, publish, or promote the subject.
-
-
-
-
-
-
-
-
 
 ### P4 — role permissions and oracle boundaries
 
@@ -50,21 +21,7 @@ When a delegated review depends on independence or read-only operation, preserve
 
 ## 12. Repair / remediation profile
 
-
-
-
-
-
-
-
 For remediation tasks:
-
-
-
-
-
-
-
 
 - bind the exact failed finding(s) and current base/candidate when material;
 - preserve unaffected accepted semantics;
@@ -72,40 +29,11 @@ For remediation tasks:
 - require rerunning the affected gate and relevant regressions;
 - create a new lineage only when a real immutable/authority/scope/semantic boundary requires it.
 
-
-
-
-
-
-
-
 Do not turn an ordinary implementation defect into a governance transition. When a defect can be repaired locally without changing authority, scope, immutable subject identity, accepted semantics, or an experimental treatment, repair it, rerun the affected gate and relevant regressions, and continue the same task.
-
-
-
-
-
-
-
-
 
 ## 14. Task quality review
 
-
-
-
-
-
-
-
 Before returning the task, challenge it:
-
-
-
-
-
-
-
 
 - Is there exactly one primary result?
 - Is this actually one coherent task?
@@ -136,49 +64,13 @@ Before returning the task, challenge it:
 - Does materialization require authority not granted by this task?
 - If raw experimental/review evidence is materialized, is the raw output preserved verbatim?
 
-
-
-
-
-
-
-
 Restore the smallest exact semantic slice when a compression-loss check fails. Do not respond by restoring the entire original prompt.
-
-
-
-
-
-
-
 
 Remove instructions that fail this review.
 
-
-
-
-
-
-
-
-
 ## 15. Adversarial checks
 
-
-
-
-
-
-
-
 For consequential tasks, explicitly probe for:
-
-
-
-
-
-
-
 
 - `AUTHORITY_LEAK` — permission inferred from capability/context;
 - `SCOPE_EXPANSION` — adjacent work pulled into the task;
@@ -212,11 +104,4 @@ For consequential tasks, explicitly probe for:
 - `OUTPUT_IDENTITY_DRIFT` — materialized output cannot be tied to the produced subject/version when identity matters.
 - `OUTPUT_DUPLICATE_TRUTH` — competing durable copies are created instead of one natural owner plus cross-reference.
 - `RAW_OUTPUT_MUTATION` — materialization changes raw experimental/audit output rather than preserving it verbatim.
-
-
-
-
-
-
-
 

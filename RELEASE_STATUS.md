@@ -1,14 +1,14 @@
 # Release status
 
-**Loom-foo 0.101.0 — public source release.**
+**Source preview for Loom-foo 0.102.0. Not published as a package.**
 
-55 skills, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
+56 skills in this source preview, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
 
 ## Compatibility
 
 | Client | Source format | Fresh-context installation and behavior |
 |---|---|---|
-| ChatGPT | `plugin.json` | Not verified for this release |
+| ChatGPT | `plugin.json` | Not verified for this preview |
 | Codex | `.codex-plugin/plugin.json` | Not verified |
 | Claude | `.claude-plugin/plugin.json` | Not verified |
 | Google Antigravity | `.antigravity-plugin/plugin.json` | Not verified |

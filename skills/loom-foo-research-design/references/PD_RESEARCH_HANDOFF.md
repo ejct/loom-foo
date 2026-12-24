@@ -43,7 +43,7 @@ These are skill-local workflow states, not foo-loom Core Kernel states and not p
 - `loom-foo-exploratory-research` may supply a sufficient landscape and bounded next question. Reuse it; no automatic rediscovery.
 - `loom-foo-proposal-development` may hand off a `VALIDATION_REQUIRED` uncertainty to `loom-foo-research-design`.
 - architecture workflows may hand off unresolved empirical assumptions or failure questions.
-- `loom-foo-cross-context-transfer` may supply external lessons or precedent; `loom-foo-research-design` still owns target-local evidence acquisition.
+- `loom-foo-cross-context-transfer` may supply external lessons or precedent; `loom-foo-research-design` still owns the design of target-local evidence acquisition; `loom-foo-evidence-acquisition` owns execution of a bounded acquisition contract when applicable.
 - `loom-foo-research-design` may hand an accepted Evidence Plan to `loom-foo-agent-task-design` for executable task compilation.
 - evidence collected later should be interpreted by an evidence-assessment owner when available, not retroactively by changing the original plan.
 

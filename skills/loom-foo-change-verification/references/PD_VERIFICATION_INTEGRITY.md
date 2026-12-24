@@ -20,7 +20,7 @@ Possible evidence:
 - exact environment/tool version.
 
 Do not create a universal verifier registry/object.
-### P4 — reviewer runtime boundary
+### Reviewer runtime boundary
 
 If a read-only claim matters, inspect whether the host actually blocks writes through available tools (including subprocesses), not only the role's frontmatter. If the candidate can change acceptance tests or the test runner, compare the pre-change oracle before accepting a green verdict. Separate `HOST_ENFORCED_READ_ONLY`, `INSTRUCTION_ONLY` and `NOT_CONFIRMED` as evidence qualifiers; these are not new global state primitives. A local/synthetic mutation test cannot certify host protection.
 
@@ -33,7 +33,7 @@ Verify:
 
 For consequential outbound actions, verify **approval drift** and **aggregate effect** only when material to this exact subject and its controlling authority. Read `references/EXTERNAL_EFFECT_REGRESSIONS.md` for paired negative/positive scenarios and evidence requirements. Preserve the distinction between a passing synthetic dispatcher test, an observed runtime-native permission check, and successful enforcement on the real tool-call path.
 
-For one-use or otherwise consequential runtime transitions, map the material integration path from entrypoint through dispatch/variant selection and host methods to the first irreversible effect. Where an existing routing/validation branch determines safety, obtain direct evidence that the intended branch is actually selected on the exact candidate. Prefer one isolated, realistic end-to-end route probe using the real relevant methods with external effects mocked over additional component-only tests. A real `backup_exact()` test does not establish that `promote()` invokes the correct validator. If the integration path was exercised only through `FakeOps` or equivalent, report it as `NOT_COVERED` or fidelity-limited instead of claiming a production-lifecycle PASS. Never require a production attempt as the verification probe.
+For one-use or otherwise consequential runtime transitions, map the material integration path from entrypoint through dispatch/variant selection and host methods to the first irreversible effect. Where an existing routing/validation branch determines safety, obtain direct evidence that the intended branch is actually selected on the exact candidate. Prefer one isolated, realistic end-to-end route probe using the real relevant methods with external effects mocked over additional component-only tests. A passing backup-function test does not establish that the promotion operation invokes the correct validator. If the integration path was exercised only through mocked operations, report it as `NOT_COVERED` or fidelity-limited instead of claiming a production-lifecycle PASS. Never require a production attempt as the verification probe.
 
 Broaden regression only when coupling, defect history, release contract, or claim scope justifies it.
 
@@ -80,30 +80,6 @@ Before a positive completion, fix or PASS claim, tie it to an observed result fo
 Existing builder test reports, screenshots, logs, or “all checks pass” statements are evidence inputs to inspect/challenge, not inherited verdicts.
 
 For consequential verification, independently reproduce the material property when the contract requires independence or when builder-controlled verifier integrity is at risk.
-## 21. Candidate validation requirements
-
-Before retention/promotion test at least:
-- two-criterion fast path;
-- clear PASS;
-- clear FAIL;
-- INCONCLUSIVE due environment fidelity;
-- NOT_COVERED vs PASS;
-- missing criteria -> NEED_CRITERIA;
-- builder suite green but one property unproven;
-- candidate changes verifier/golden;
-- negative/mutation evidence;
-- bounded regression;
-- stale/wrong candidate identity;
-- ordinary check selection vs research-design escalation;
-- self vs independent verification labeling;
-- evidence-acquisition/review composition;
-- change-review negative routing;
-- architecture-review negative routing;
-- PASS != ACCEPTED;
-- C0 ordinary verification baseline;
-- fresh holdout.
-
-Behavioral execution may remain deferred by portfolio policy. Static/package checks are not retention evidence.
 ## Final checks
 
 Before returning verify that:

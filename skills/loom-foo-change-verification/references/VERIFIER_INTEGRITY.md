@@ -19,11 +19,11 @@ Useful project-native evidence:
 - exact runtime/tool/environment.
 
 ## Non-goals
-No universal verifier registry, mandatory hash, new evidence ontology, DSL, state machine, or Kernel primitive.
+No universal verifier registry, mandatory hash, new evidence ontology, DSL, state machine, or runtime primitive.
 
 Verifier integrity is one evidence-quality concern inside verification, not a new owner.
 
-## P4 — real permissions and acceptance-oracle integrity
+## Real permissions and acceptance-oracle integrity
 
 Distinguish a role contract (`INSTRUCTION_ONLY`), observed `HOST_ENFORCED_READ_ONLY`, and `NOT_CONFIRMED`. A prompt, role label, fresh context or omitted Write/Edit API does **not** prove shell and other mutation paths are blocked. Use actual sandbox/permission controls where available and authorized; a negative write probe must use safe scratch fixtures, never mutate a protected production artifact.
 

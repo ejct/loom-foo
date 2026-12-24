@@ -5,6 +5,15 @@ Revision 1.3 · 2026-12-24. Highlights from portable source releases and earlier
 Language: English · [Українська](WHATS_NEW.uk.md) · [Changelog](CHANGELOG.md) · [Release status](RELEASE_STATUS.md)
 
 
+## 0.102.0 — Fact checking and stronger task follow-through (source preview)
+
+- **Check a specific claim.** Fact Checking traces it back to the source, separates what the evidence supports from what remains uncertain, and states the correction without overstating it.
+- **Recover evidence before relying on it.** If required instructions or a source arrive incomplete, the agent should retrieve the missing part or say what it couldn't check. It can reuse a source it already read in full when the exact version still matches.
+- **Keep the task on course.** The agent should preserve your actual requirements, explain its chosen direction when you delegate it through Magic Word, and check professional writing from the intended reader’s perspective.
+- **Keep execution reports shorter.** The report still distinguishes instructions read from methods applied. An explicit Local Learning opt-out is checked before opening the journal.
+
+Skill Safety remains available. **Skills:** Fact Checking (added); Execution Control, Intent Understanding, Magic Word, Prose Writing, and others (updated). [Full change list](CHANGELOG.md). The latest downloadable release is still 0.101.0.
+
 ## 0.101.0 — Check an agent skill before it runs
 
 **New: Skill Safety.** Use Pre-install Check to review the exact files of a third-party skill before installing or updating it. If you've already installed a suspicious skill, use Skill Rescue from a clean session. It separates what was installed from what actually ran and what impact can be confirmed.

@@ -1,6 +1,6 @@
 # Proposal Construction — conditional methodology
 
-> Applies only when the owning `SKILL.md` conditional index selects it. Moved from the v0.29.0 root. References mentioned as `references/X.md` inside quoted historical text are relative to the *owning skill directory*, not this file. General L1 authority and current use-first instructions prevail over superseded historical clauses.
+> Applies only when the owning `SKILL.md` conditional index selects it. Moved from the v0.29.0 root. References mentioned as `references/X.md` inside quoted historical text are relative to the *owning skill directory*, not this file. Follow the current root for activation, authority, conditional review depth and stopping. These references expand the selected operation; historical validation or repeated-review wording does not require additional passes or a promotion campaign.
 
 ## 5. Construct the proposal against the Proposal Quality Contract
 

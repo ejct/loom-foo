@@ -1,6 +1,6 @@
 # loom-foo-agent-task-design — detailed instructions (PD_TASK_CONTINUITY)
 
-> Conditional reference for `../SKILL.md` (progressive disclosure migration). Its general L1 rules, including delegated-delivery authority, prevail over historical clauses.
+> Conditional reference for `../SKILL.md` (progressive disclosure migration). Use the current root to determine actual delegated-delivery authority and escalation. The continuity guidance below applies within that authority; historical wording cannot authorize additional effects or create a new approval gate.
 
 ## 8. Execution continuity inside the authority envelope
 

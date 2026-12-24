@@ -4,7 +4,7 @@
 
 ## Example boundaries
 
-- “Оціни цю іконку на 16, 32 і 64 px, без редагування” -> Design Review: inspect actual sizes and report optical/geometry findings; icon specialist only when editing is requested.
+- “Перевір оптичні контури іконки на 16, 32 і 64 px, без редагування” -> Symbol Design: focused optical/geometry findings at actual sizes. A holistic critique of the finished icon in its product context -> Design Review, with Symbol Design consulted only for a material focused gap.
 - “Compare two landing-page designs for clear sign-up intent” -> Design Review: criterion-anchored comparison, uncertainty about actual conversion.
 - “Make this slide deck typographically better” -> Typography or producing owner, with its own QA; Design Review is not obligatory.
 - “Check whether this rendered screen matches a supplied design system” -> Design Review's scoped visual/interaction AUDIT; no assumption of system governance rights.

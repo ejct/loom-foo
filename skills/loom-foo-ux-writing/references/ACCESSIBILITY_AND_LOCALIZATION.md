@@ -31,14 +31,13 @@ Prefer descriptive link names, visible form labels, accurate alt text for inform
 
 When delivering a localized string set, keep stable provided keys and placeholders byte-for-byte; supply `source`, `locale`, `target`, `UI context`, `variable definitions` and `uncertainty` as needed. Actual rendering and assistive-technology tests belong to the implementation/runtime owner.
 
-Sources: https://www.w3.org/TR/WCAG22/ ; https://www.w3.org/International/questions/qa-i18n/qa-i18n.uk.php ; https://learn.microsoft.com/en-us/globalization/methodology/software-internationalization
 
 ## Additional content-related WCAG 2.2 criteria to consider
 
 - **3.3.4 Error Prevention (Legal, Financial, Data), AA:** exercise a representative consequential submission; inspect its review, correction, confirmation or recovery route against the applicable criterion.
 - **3.3.7 Redundant Entry, A:** repeat an input process across steps and identify requests for previously supplied information; check whether the criterion's exceptions apply.
 - **4.1.3 Status Messages, AA:** trigger representative status updates with assistive technology while retaining focus; verify what is announced and when.
-- **1.4.1 Use of Color, A / 2.5.3 Label in Name, A:** inspect meaning without color and compare actual visible labels to accessibility-tree names.
+- **1.4.1 Use of Color, A:** meaning must not rely on color alone; verify in the actual layout. For accessible names, apply the 2.5.3 check above.
 
 Do not treat every explanatory design suggestion as a WCAG requirement. Distinguish normative success criteria, informative W3C Understanding documents and a product's own more stringent policy.
 
@@ -50,4 +49,4 @@ Plural/grammatical variation must be handled by the **actual runtime message for
 
 Prefer pseudolocalization to find clipping, encoding and missing-resource defects; this is a **test to run on a real UI**, not a claim that copy alone passed. Date and time require correct locale and timezone; warn against hidden UTC/local-clock assumptions.
 
-Sources: https://www.w3.org/TR/WCAG22/ ; https://learn.microsoft.com/en-us/globalization/internationalization/contextual-metadata ; https://learn.microsoft.com/en-us/globalization/internationalization/pluralization ; https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization ; https://www.w3.org/TR/international-specs/
+Sources: https://www.w3.org/TR/WCAG22/ ; https://www.w3.org/International/questions/qa-i18n/qa-i18n.uk.php ; https://learn.microsoft.com/en-us/globalization/methodology/software-internationalization ; https://learn.microsoft.com/en-us/globalization/internationalization/contextual-metadata ; https://learn.microsoft.com/en-us/globalization/internationalization/pluralization ; https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization ; https://www.w3.org/TR/international-specs/

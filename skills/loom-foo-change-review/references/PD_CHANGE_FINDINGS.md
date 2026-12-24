@@ -62,27 +62,6 @@ Return the Change Review as the primary artifact. For consequential work include
 - next owner for open findings when useful.
 
 Do not append a verification PASS unless a separate verification owner performed that work.
-## 17. Candidate validation requirements
-
-Before retention/promotion test at least:
-- small-diff fast path;
-- unknown defect outside acceptance criteria;
-- real regression;
-- unintended side effect;
-- maintainability/complexity issue;
-- scope/authority violation;
-- false positive resolved as non-risk;
-- architecture-review negative routing;
-- evidence-assessment negative routing;
-- change-verification negative routing;
-- specialist-review escalation;
-- remediation handoff;
-- same-context self-review vs separate reviewer labeling;
-- trivial change ceremony control;
-- C0 ordinary model review;
-- fresh holdout.
-
-Behavioral execution may remain deferred by portfolio policy. Static/package checks are not retention evidence.
 ## Final checks
 
 Before returning verify that:

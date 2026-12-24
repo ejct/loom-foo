@@ -1,6 +1,6 @@
 # Editorial decision contract v0.1
 
-Status: proposed behavioral reference for `loom-foo-editorial-review` v0.1.0. Human-friendly prose is default; the JSON shape below is used **only** when a structured result is requested/beneficial. It is not a claim about the internals of GPT «Правопис».
+Status: local editorial decision contract; apply with the current skill root. Human-friendly prose is default; the JSON shape below is used **only** when a structured result is requested/beneficial.
 
 ## Input and action boundaries
 
@@ -21,7 +21,7 @@ Status: proposed behavioral reference for `loom-foo-editorial-review` v0.1.0. Hu
 | `applicability` | Authorization to alter the selected span | `allowed`, `blocked` |
 | `outcome` | Overall requested operation | `ISSUES_FOUND`, `NO_CHANGE`, `MISSING_INPUT`, `NEEDS_CLARIFICATION` |
 
-`factual_concern` is a **separate channel** for credible factual concerns, not a language correction; factual verification needs its own evidence and permission. `NO_CHANGE` is not a category. `uncertain` as an issue class is not enough: say whether the uncertainty concerns a norm, interpretation, source identity or permission. Optional advice may coexist with `NO_CHANGE` meaning *no required changes*, but clarify this in human output to avoid ambiguity.
+`factual_concern` is a **separate channel** for credible factual concerns, not a language correction; factual verification needs its own evidence and permission. `NO_CHANGE` is not a category. `uncertain` as an issue class is not enough: say whether the uncertainty concerns a norm, interpretation, source identity or permission. `NO_CHANGE` means no required in-scope corrections; optional advice may coexist and must remain explicitly optional, including in structured output (`judgement: optional`). It does not mean no findings of any kind. `ISSUES_FOUND` indicates actionable or unresolved in-scope issues beyond optional advice. Preserve these existing enum values; explain the operation outcome rather than inventing a new status.
 
 ### Proposed structured illustration (never use to invent citations)
 

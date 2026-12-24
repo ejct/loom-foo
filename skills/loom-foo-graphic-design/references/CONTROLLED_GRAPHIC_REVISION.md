@@ -10,7 +10,7 @@ Identify the latest accepted actual layout, full authoritative copy and supplied
 - `CHANGE`: the local item, location/scale/contrast or explicitly requested compositional adjustment.
 - `REFLOW`: permitted repositioning, line breaks, subject crop, safe zones, format-dependent rhythm when channel dimensions or translated text differ. Reflow does **not** authorize dropping required copy or changing the logo.
 
-For a local change, unmentioned parts remain approved. For different aspect ratios, relative hierarchy and content remain fixed, not pixel coordinates. If constraints conflict (e.g. identical line breaks at 9:16 and A3 while preserving legibility), state the conflict and choose a defensible supported solution within user authority.
+For a local change, unmentioned parts remain approved. For different aspect ratios, relative hierarchy and content remain fixed, not pixel coordinates. If constraints conflict (e.g. identical line breaks at 9:16 and A3 while preserving legibility), state the conflict and choose a defensible supported solution within user authority. If both properties are fixed and neither may be relaxed, preserve the approved baseline, identify the incompatible properties and the one decision needed; do not silently violate either constraint or label an unsupported adaptation complete.
 
 ## 2. Source and rendering strategy
 
