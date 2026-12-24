@@ -1,6 +1,6 @@
 # loom-foo · v0.101.0
 
-**Встановлюєте з ZIP?** В опублікованому пакеті v0.101.0 є Skill Safety, але немає Fact Checking та інших оновлень із поточного репозиторію. [Переглянути відмінності](WHATS_NEW.uk.md).
+**[Завантажити Loom-foo v0.101.0](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip)** · 56 навичок. У пакеті є Skill Safety, Fact Checking та [решта оновлень 101](WHATS_NEW.uk.md).
 
 **Kung fu for your agents.**
 
@@ -122,7 +122,9 @@ Local Learning використовує дозволене приватне сх
 
 ## Встановлення
 
-Інструкції для ChatGPT, Claude, Claude Code і Codex нижче використовують опублікований ZIP. Команди для Antigravity і Gemini CLI натомість отримують файли з репозиторію.
+Для ChatGPT, Claude, Claude Code або Codex завантажте [повний ZIP v0.101.0](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip). Команди для Antigravity і Gemini CLI беруть файли з репозиторію.
+
+**Уже встановили Loom-foo?** Нижче описано чисте встановлення. У Claude Code й Codex команда `unzip -n` пропускає наявні файли: не використовуйте її для оновлення встановленої копії. Заміну пакета тієї самої версії в ChatGPT і Claude не перевірено.
 
 [ChatGPT](#chatgpt) · [Claude](#claude) · [Claude Code](#claude-code) · [Codex](#codex) · [Google Antigravity](#google-antigravity) · [Gemini CLI](#gemini-cli)
 
@@ -132,7 +134,7 @@ Local Learning використовує дозволене приватне сх
 
 
 1. Відкрийте [ChatGPT у браузері](https://chatgpt.com/) і перейдіть у **Plugins** (Плагіни). Перевірте, чи є кнопка **Add ZIP file** (Додати ZIP-файл).
-2. [Завантажте loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip). Залиште файл запакованим. Через **Code → Download ZIP** на GitHub ви отримаєте архів вихідного коду.
+2. Виберіть `loom-foo-0.101.0-complete.zip`. Залиште файл запакованим. Через **Code → Download ZIP** на GitHub ви отримаєте архів вихідного коду.
 3. Натисніть **Add ZIP file**, виберіть завантажений файл і дотримуйтесь підказок.
 4. Відкрийте новий чат, введіть `@` і виберіть **loom-foo** зі списку. Якщо плагін можна вибрати, він доступний у цьому чаті.
 
@@ -141,14 +143,14 @@ Local Learning використовує дозволене приватне сх
 Імпортована копія не оновлюється автоматично. Ми перевірили архів і контрольну суму. Імпорт у новому акаунті ще не перевіряли.
 ### Claude
 
-У [Customize](https://claude.ai/customize) відкрийте **Plugins**. Якщо доступний імпорт власного плагіна, завантажте туди [loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip) без розпакування. Перевірте, чи з’явився **loom-foo** серед установлених плагінів. Якщо імпорт недоступний, користувачі Claude Code можуть встановити навички локально. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
+У [Customize](https://claude.ai/customize) відкрийте **Plugins**. Якщо доступний імпорт власного плагіна, завантажте туди `loom-foo-0.101.0-complete.zip` без розпакування. Перевірте, чи з’явився **loom-foo** серед установлених плагінів. Якщо імпорт недоступний, користувачі Claude Code можуть встановити навички локально. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
 
 ### Claude Code
 
-Збережіть [loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip) у папці `Downloads`. У macOS або Linux виконайте команду з кореня проєкту без попередньої версії Loom-foo. Наявні файли буде пропущено.
+Збережіть `loom-foo-0.101.0-complete.zip` у папці `Downloads`. У macOS або Linux виконайте команду з кореня проєкту без попередньої версії Loom-foo. Наявні файли буде пропущено.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.101.0.zip" 'skills/*' -d .claude
+unzip -n "$HOME/Downloads/loom-foo-0.101.0-complete.zip" 'skills/*' -d .claude
 ```
 
 Запустіть Claude Code у проєкті й введіть `/loom-foo-execution-control`. Перевірте, чи команда є в підказках. Це локальні [навички проєкту](https://code.claude.com/docs/en/skills).
@@ -156,10 +158,10 @@ unzip -n "$HOME/Downloads/loom-foo-0.101.0.zip" 'skills/*' -d .claude
 ### Codex
 
 
-Збережіть [loom-foo-0.101.0.zip](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0.zip) в папці `Downloads`. У macOS або Linux виконайте цю команду з кореня проєкту. Вона пропускає наявні файли, тому для перевірки використайте проєкт без попередньої версії Loom-foo.
+Збережіть `loom-foo-0.101.0-complete.zip` в папці `Downloads`. У macOS або Linux виконайте цю команду з кореня проєкту. Вона пропускає наявні файли, тому для перевірки використайте проєкт без попередньої версії Loom-foo.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.101.0.zip" 'skills/*' -d .agents
+unzip -n "$HOME/Downloads/loom-foo-0.101.0-complete.zip" 'skills/*' -d .agents
 ```
 
 Запустіть Codex у проєкті та знайдіть `loom-foo-execution-control` у списку навичок. Цей спосіб додає навички без реєстрації плагіна.
