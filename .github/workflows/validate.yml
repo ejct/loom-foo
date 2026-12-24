@@ -31,7 +31,7 @@ jobs:
           set -euo pipefail
           publish_needed=true
           if gh release view v0.101.0 >/dev/null 2>&1; then
-            # The published payload is immutable; repository README updates
+            # The published payload is immutable; repository documentation updates
             # are not a new release. Reject all other indexed payload drift.
             git fetch --no-tags --depth=1 origin refs/tags/v0.101.0
             published_commit="$(git rev-parse 'FETCH_HEAD^{commit}')"
@@ -39,7 +39,8 @@ jobs:
             python - "$published_commit" <<'PY'
           import json, subprocess, sys
           index = json.load(open("release/0.101.0.json"))
-          paths = sorted(set(index["files"]) - {"README.md", "README.uk.md"})
+          live_docs = {"README.md", "README.uk.md", "WHATS_NEW.md", "WHATS_NEW.uk.md"}
+          paths = sorted(set(index["files"]) - live_docs)
           subprocess.run(["git", "diff", "--exit-code", sys.argv[1], "HEAD", "--", *paths], check=True)
           PY
             git worktree add --detach "$RUNNER_TEMP/published-source" "$published_commit"
