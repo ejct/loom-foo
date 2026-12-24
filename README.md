@@ -1,6 +1,6 @@
 # loom-foo · v0.101.0
 
-The current source includes changes that are not in the published v0.101.0 ZIP.
+**Installing from a ZIP?** The published v0.101.0 download includes Skill Safety, but not Fact Checking or the other updates in the current repository. [See what each contains](WHATS_NEW.md).
 
 **Kung fu for your agents.**
 
@@ -121,6 +121,8 @@ Your agent's capabilities, access, and permissions remain governed by your AI en
 You can also explore the source directly in this repository.
 
 ## Installation
+
+The ChatGPT, Claude, Claude Code and Codex instructions below use the published ZIP. The Antigravity and Gemini CLI commands fetch the repository instead.
 
 [ChatGPT](#chatgpt) · [Claude](#claude) · [Claude Code](#claude-code) · [Codex](#codex) · [Google Antigravity](#google-antigravity) · [Gemini CLI](#gemini-cli)
 

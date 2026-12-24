@@ -1,6 +1,6 @@
 # loom-foo · v0.101.0
 
-Поточні джерела містять зміни, яких немає у випущеному ZIP v0.101.0.
+**Встановлюєте з ZIP?** В опублікованому пакеті v0.101.0 є Skill Safety, але немає Fact Checking та інших оновлень із поточного репозиторію. [Переглянути відмінності](WHATS_NEW.uk.md).
 
 **Kung fu for your agents.**
 
@@ -121,6 +121,8 @@ Local Learning використовує дозволене приватне сх
 Також можна ознайомитися з вихідними матеріалами безпосередньо в цьому репозиторії.
 
 ## Встановлення
+
+Інструкції для ChatGPT, Claude, Claude Code і Codex нижче використовують опублікований ZIP. Команди для Antigravity і Gemini CLI натомість отримують файли з репозиторію.
 
 [ChatGPT](#chatgpt) · [Claude](#claude) · [Claude Code](#claude-code) · [Codex](#codex) · [Google Antigravity](#google-antigravity) · [Gemini CLI](#gemini-cli)
 
