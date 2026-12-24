@@ -89,10 +89,10 @@ Native invocation and automatic skill discovery vary across AI clients.
 
 ## Skill Safety
 
-Check an agent skill without running it.
+The agent reviews a third-party skill without running its files.
 
-- **Pre-install Check.** When you ask Loom-foo to install or update a third-party skill, it reviews the contents before installation. The review applies only to the files checked. If essential files can't be reviewed or the installer can't use those exact files, put the installation on hold.
-- **Skill Rescue.** Already installed a suspicious skill? Find out what was installed, whether there's evidence the agent loaded it or acted on its instructions, and what to do next. Installation alone doesn't mean the skill ran.
+- **Pre-install Check.** When asked to install or update a third-party skill, the agent is directed to review the exact files first. If it cannot review essential files or the installer cannot use the reviewed copy, the agent should stop before installing.
+- **Skill Rescue.** If a suspicious skill is already installed, the agent can check what was installed, look for evidence that it was loaded or run, and suggest what to do next. Installation alone is not evidence of execution.
 
 [Open the Skill Safety guide](skills/loom-foo-skill-safety/SKILL.md) in a clean session that won't load the suspect skill. You don't need to install the full Loom-foo bundle.
 

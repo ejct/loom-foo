@@ -4,7 +4,7 @@ English · [Українська](WHATS_NEW.uk.md) · [Changelog](CHANGELOG.md) 
 
 ## In the v0.101.0 download: the agent checks suspicious skills
 
-**Skill Safety** tells the agent how to inspect the exact files of an outside skill before installing or updating it, without running those files. If a suspicious skill is already installed, the agent can review it from a clean session. It distinguishes what was installed from what actually ran and what impact the evidence supports.
+**Skill Safety** tells the agent how to inspect the exact files of an outside skill before installing or updating it, without running those files. If a suspicious skill is already installed, the agent can review it from a session that cannot load the suspect skill. It distinguishes what was installed from what actually ran and what impact the evidence supports.
 
 The package also updates **Execution Control** and **Source Retrieval**: the agent is directed to check skills before installation and flag repository findings that could affect a skill. This is guidance for the agent, not an automatic block in your app. Automatic selection hasn't been verified in a live client.
 
