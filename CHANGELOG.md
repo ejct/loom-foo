@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.102.0 — unreleased source preview
+## Source changes after the 0.101.0 ZIP (not packaged)
 
 - Add Fact Checking for bounded verification of factual claims, distinct from source retrieval and evidence assessment.
 - Improve exact-source recovery, intent fidelity and reference reuse; consolidate shared receipt instructions and check Local Learning opt-out before opening the journal.

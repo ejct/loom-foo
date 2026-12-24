@@ -4,8 +4,8 @@ Generated from the inventory and `SKILL.md` roots in this checkout by `scripts/i
 This is a navigation view of source text, not a semantic dependency graph, execution trace, or evaluation of effectiveness.
 References, prose aliases, and indirect relations require further source inspection. Local name mentions can be conditional, negative, historical, or illustrative.
 
-Inventory version: `0.102.0` · 56 roots.
-Inventory SHA-256: `1158c942e007595e1c826f3cc835c66256721b65c48b9ad1abfac4e844e765b3`. Root-set SHA-256: `3cac9f989878f00eff5e0db5e901ab03bdc0faae96ae8e0db728cb1e4158118e` (sorted path, tab, raw SHA-256, LF).
+Inventory version: `0.101.0` · 56 roots.
+Inventory SHA-256: `8e2eca0501ff50ec533edfe2e68938d0e94e0cb3e75cd88d1e2e725bd3608c64`. Root-set SHA-256: `3cac9f989878f00eff5e0db5e901ab03bdc0faae96ae8e0db728cb1e4158118e` (sorted path, tab, raw SHA-256, LF).
 
 See [Method structure](METHOD_STRUCTURE.md) for examples of how to inspect contracts and distinguish relationship types.
 
