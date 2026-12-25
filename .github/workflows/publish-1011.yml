@@ -54,11 +54,13 @@ jobs:
           gh release view "$tag" --json isDraft,assets --jq '.isDraft and ([.assets[].name] | sort == ["SHA256SUMS.txt", "loom-foo-0.101.1.zip"])' | grep -Fx true
           gh release download "$tag" --pattern "$zip" --pattern SHA256SUMS.txt --dir "$RUNNER_TEMP/draft"
           for f in "$zip" SHA256SUMS.txt; do cmp "dist/$f" "$RUNNER_TEMP/draft/$f"; done
+          gh release view "$tag" --json body > "$RUNNER_TEMP/draft-notes.json"
+          python scripts/verify_release_notes.py release/0.101.1-notes.md "$RUNNER_TEMP/draft-notes.json"
           gh release edit "$tag" --draft=false --latest
           git fetch --no-tags --depth=1 origin "refs/tags/$tag"
           test "$(git rev-parse 'FETCH_HEAD^{commit}')" = "$GITHUB_SHA"
-          gh api "repos/$GH_REPO/releases/tags/$tag" --jq '.body' > "$RUNNER_TEMP/release-notes"
-          diff -w release/0.101.1-notes.md "$RUNNER_TEMP/release-notes"
+          gh api "repos/$GH_REPO/releases/tags/$tag" > "$RUNNER_TEMP/release.json"
+          python scripts/verify_release_notes.py release/0.101.1-notes.md "$RUNNER_TEMP/release.json"
           mkdir "$RUNNER_TEMP/download"
           for f in "$zip" SHA256SUMS.txt; do
             curl -fsSL --retry 3 "https://github.com/$GH_REPO/releases/download/$tag/$f" -o "$RUNNER_TEMP/download/$f"
