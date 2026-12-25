@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.101.1
+
+- Adds Skill Maintenance: portfolio optimization, adaptation of an existing skill, and dependency-aware rollback.
+- Packages the earlier complete 0.101.0 improvements, including Fact Checking and the Local Learning opt-out instructions.
+- Clarifies how to check the downloaded file, recognize the new skill, and keep an existing installation intact while testing a fresh copy.
+- Keeps the standalone Skill Safety download and the historical 0.101.0 release unchanged.
+
 ## Additional updates in the complete 0.101.0 package
 
 - Add Fact Checking for bounded verification of factual claims, distinct from source retrieval and evidence assessment.

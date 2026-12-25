@@ -25,6 +25,7 @@ jobs:
           set -euo pipefail
           python scripts/stage_source_preview.py "$RUNNER_TEMP/preview"
           python scripts/check_candidate.py "$RUNNER_TEMP/preview"
+          python scripts/check_1011_contract.py "$RUNNER_TEMP/preview"
       - name: Verify pinned published release independently of preview
         run: |
           set -euo pipefail

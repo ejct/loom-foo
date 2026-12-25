@@ -4,8 +4,8 @@ Generated from the inventory and `SKILL.md` roots in this checkout by `scripts/i
 This is a navigation view of source text, not a semantic dependency graph, execution trace, or evaluation of effectiveness.
 References, prose aliases, and indirect relations require further source inspection. Local name mentions can be conditional, negative, historical, or illustrative.
 
-Inventory version: `0.101.0` · 56 roots.
-Inventory SHA-256: `8e2eca0501ff50ec533edfe2e68938d0e94e0cb3e75cd88d1e2e725bd3608c64`. Root-set SHA-256: `3cac9f989878f00eff5e0db5e901ab03bdc0faae96ae8e0db728cb1e4158118e` (sorted path, tab, raw SHA-256, LF).
+Inventory version: `0.101.1` · 57 roots.
+Inventory SHA-256: `efe30f51560af02719f91210c0750404d5b9a15cee7ab0c4124aa84e1d380383`. Root-set SHA-256: `d16b8a80a432d74541d6b3bb6e9f7b447cf95c1c7cef62a4593a959d7c86a675` (sorted path, tab, raw SHA-256, LF).
 
 See [Method structure](METHOD_STRUCTURE.md) for examples of how to inspect contracts and distinguish relationship types.
 
@@ -17,7 +17,7 @@ Identical paragraph bodies within the same marker kind/version are grouped by SH
 | --- | ---: | --- | --- |
 | P1 · Answer Receipt v0.4.1 | 54 | [advocacy](skills/loom-foo-advocacy/SKILL.md#L14) | `4c343c7dba04d46e0f02850c3a2348903c08f2f2dc778b595ac12a9202a98251` |
 | P2 · Answer Receipt v0.4.1 | 1 | [fact-checking](skills/loom-foo-fact-checking/SKILL.md#L14) | `efadc2b9c19ca66df1eee1dfcba91203a752e8c23f92975989af92b9f8f45ddb` |
-| P3 · Execution Lifecycle v0.2 | 53 | [advocacy](skills/loom-foo-advocacy/SKILL.md#L11) | `fce30d5b6569a07914b89246adc0d11e08f8acfdf51d691493801cbc89445b2f` |
+| P3 · Execution Lifecycle v0.2 | 54 | [advocacy](skills/loom-foo-advocacy/SKILL.md#L11) | `fce30d5b6569a07914b89246adc0d11e08f8acfdf51d691493801cbc89445b2f` |
 
 ## Local root mentions
 
@@ -70,6 +70,7 @@ Each mention link opens its first occurrence in the **source** skill. Follow the
 | [quantitative-reasoning](skills/loom-foo-quantitative-reasoning/SKILL.md) `0.5.1` | P3, P1 | — | — |
 | [research-design](skills/loom-foo-research-design/SKILL.md) `0.14.1` | P3, P1 | [exploratory-research](skills/loom-foo-research-design/SKILL.md#L27), [quantitative-reasoning](skills/loom-foo-research-design/SKILL.md#L34) | — |
 | [sanity-check](skills/loom-foo-sanity-check/SKILL.md) `0.10.3` | P3, P1 | [change-verification](skills/loom-foo-sanity-check/SKILL.md#L60), [evidence-assessment](skills/loom-foo-sanity-check/SKILL.md#L60), [proposal-development](skills/loom-foo-sanity-check/SKILL.md#L60) | — |
+| [skill-maintenance](skills/loom-foo-skill-maintenance/SKILL.md) `0.1.0` | P3 | [skill-safety](skills/loom-foo-skill-maintenance/SKILL.md#L22) | — |
 | [skill-safety](skills/loom-foo-skill-safety/SKILL.md) `0.1.0` | — | — | — |
 | [source-retrieval](skills/loom-foo-source-retrieval/SKILL.md) `0.14.1` | P3, P1 | [cross-context-transfer](skills/loom-foo-source-retrieval/SKILL.md#L29), [email-intake](skills/loom-foo-source-retrieval/SKILL.md#L37), [evidence-assessment](skills/loom-foo-source-retrieval/SKILL.md#L36), [knowledge-extraction](skills/loom-foo-source-retrieval/SKILL.md#L36), [knowledge-retrieval](skills/loom-foo-source-retrieval/SKILL.md#L29), [skill-safety](skills/loom-foo-source-retrieval/SKILL.md#L31), [translation](skills/loom-foo-source-retrieval/SKILL.md#L71), [translation-analysis](skills/loom-foo-source-retrieval/SKILL.md#L71) | [audio-transcription](skills/loom-foo-source-retrieval/SKILL.md#L36), [github-operations](skills/loom-foo-source-retrieval/SKILL.md#L36) |
 | [specification-design](skills/loom-foo-specification-design/SKILL.md) `0.10.1` | P3, P1 | [analytical-reasoning](skills/loom-foo-specification-design/SKILL.md#L52), [terminology](skills/loom-foo-specification-design/SKILL.md#L50), [translation](skills/loom-foo-specification-design/SKILL.md#L48), [translation-analysis](skills/loom-foo-specification-design/SKILL.md#L48) | — |

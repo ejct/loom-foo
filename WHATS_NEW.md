@@ -2,9 +2,9 @@
 
 English · [Українська](WHATS_NEW.uk.md) · [Changelog](CHANGELOG.md) · [Installation](README.md#installation)
 
-## v0.101.0
+## v0.101.1
 
-[Download the complete package](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip) · 56 skills. The original ZIP remains available, but does not contain all the changes below.
+[Download the complete package](https://github.com/ejct/loom-foo/releases/download/v0.101.1/loom-foo-0.101.1.zip) · 57 skills.
 
 ### Skill Safety: the agent checks suspicious skills
 
@@ -15,6 +15,12 @@ The package also updates **Execution Control** and **Source Retrieval**: the age
 [Download only Skill Safety](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-skill-safety-0.1.0.zip) · [Read the Skill Safety guide](skills/loom-foo-skill-safety/SKILL.md)
 
 The standalone ZIP contains a skill folder, not an importable plugin. Unpack it only for a client that supports installing individual skill folders, or follow the guide without installing. No second copy is needed if Loom-foo already includes the skill.
+
+### Skill Maintenance
+
+- **Optimize a collection of skills:** the agent maps what each skill does, spots proven overlap and gaps, and suggests a change that keeps required capabilities.
+- **Adapt an existing skill:** the agent fits it to a new task or environment without discarding what already works.
+- **Roll back a change:** the agent checks version history and dependencies, previews what would be undone, and preserves unrelated later edits.
 
 ### Other changes
 

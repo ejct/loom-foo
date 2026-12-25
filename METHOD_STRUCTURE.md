@@ -1,5 +1,7 @@
 # How Loom-foo is organized
 
+> The contributor commands on this page run from a Git checkout. The download ZIP does not contain the repository’s maintenance tools.
+
 [Українська](METHOD_STRUCTURE.uk.md) · [Source map](METHOD_MAP.md) · [Inventory](SKILL_INVENTORY.json)
 
 Loom-foo is a methodological system for AI agents that combines professional methods, reasoning, contextual initiative, and execution control. Its purpose is to help an agent understand a task, identify the methods it needs, compose them, and carry the work through to a justified result.
