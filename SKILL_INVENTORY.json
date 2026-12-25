@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "bundle": "loom-foo",
-  "bundle_version": "0.101.0",
+  "bundle_version": "0.101.1",
   "skills": [
     {
       "id": "loom-foo-advocacy",
@@ -182,6 +182,10 @@
     {
       "id": "loom-foo-sanity-check",
       "version": "0.10.3"
+    },
+    {
+      "id": "loom-foo-skill-maintenance",
+      "version": "0.1.0"
     },
     {
       "id": "loom-foo-skill-safety",

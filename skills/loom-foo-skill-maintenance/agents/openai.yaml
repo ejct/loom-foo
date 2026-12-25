@@ -1,0 +1,5 @@
+interface:
+  display_name: "Skill Maintenance"
+  short_description: "Optimize, adapt or roll back agent skills"
+  brand_color: "#F2B705"
+  default_prompt: "Use this skill to review a planned change to my agent skills and preserve a reliable way back."

@@ -1,12 +1,12 @@
-# loom-foo · v0.101.0
+# loom-foo · v0.101.1
 
-**[Download Loom-foo v0.101.0](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip)** · 56 skills. Includes Skill Safety, Fact Checking and the [rest of the 101 update](WHATS_NEW.md).
+**[Download Loom-foo v0.101.1](https://github.com/ejct/loom-foo/releases/download/v0.101.1/loom-foo-0.101.1.zip)** · 57 skills. Includes Skill Safety, Fact Checking and Skill Maintenance. [What’s new](WHATS_NEW.md).
 
 **Kung fu for your agents.**
 
 English · [Українська](README.uk.md)
 
-Loom-foo connects 56 skills for AI agents. Describe a task and your agent can choose and combine methods from research, analysis, design, writing, planning, and engineering.
+Loom-foo connects 57 skills for AI agents. Describe a task and your agent can choose and combine methods from research, analysis, design, writing, planning, and engineering.
 
 > I spend two hours a week preparing a report. Is it worth spending 20 hours to automate it?
 
@@ -122,9 +122,13 @@ You can also explore the source directly in this repository.
 
 ## Installation
 
-For ChatGPT, Claude, Claude Code or Codex, download [the complete v0.101.0 ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip). The Antigravity and Gemini CLI commands fetch the repository.
+For ChatGPT, Claude, Claude Code or Codex, download [the complete v0.101.1 ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.1/loom-foo-0.101.1.zip).
 
-**Already installed?** These ZIP steps describe a fresh installation. In Claude Code and Codex, `unzip -n` skips existing files; do not use it to update an installed copy. A same-version replacement in ChatGPT and Claude has not been verified.
+**Already using Loom-foo?** Do not extract this archive over the previous copy. Keep the old copy intact and try the new package in a separate project or clean profile. ChatGPT copies imported from ZIP do not update automatically. Migration of an installed copy has not been verified for each client.
+
+[SHA256SUMS.txt](https://github.com/ejct/loom-foo/releases/download/v0.101.1/SHA256SUMS.txt) lists the digest for `loom-foo-0.101.1.zip`. On macOS run `shasum -a 256 loom-foo-0.101.1.zip`; on Linux run `sha256sum loom-foo-0.101.1.zip`. Compare the result with the row for that filename. If they differ, do not install the file.
+
+[Look for Skill Maintenance after installing](skills/loom-foo-skill-maintenance/SKILL.md) if your client shows individual skills. The plugin name or version alone does not verify the contents; finding the skill does not establish automatic selection or performance.
 
 [ChatGPT](#chatgpt) · [Claude](#claude) · [Claude Code](#claude-code) · [Codex](#codex) · [Google Antigravity](#google-antigravity) · [Gemini CLI](#gemini-cli)
 
@@ -134,7 +138,7 @@ Choose one method per client. We checked the archive and skill extraction. Clien
 
 
 1. Open [ChatGPT on the web](https://chatgpt.com/) and go to **Plugins**. Look for **Add ZIP file**.
-2. Choose `loom-foo-0.101.0-complete.zip`. Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
+2. Choose `loom-foo-0.101.1.zip`. Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
 3. Select **Add ZIP file**, choose the downloaded file and follow the prompts.
 4. Open a new chat, type `@` and select **loom-foo** from the suggestions. If you can select the plugin, it’s available in this chat.
 
@@ -143,49 +147,48 @@ Choose one method per client. We checked the archive and skill extraction. Clien
 The imported copy won’t update automatically. We verified the archive and its checksum. Import on a fresh account remains unverified.
 ### Claude
 
-Open **Plugins** in [Customize](https://claude.ai/customize). If custom plugin upload is available, upload `loom-foo-0.101.0-complete.zip` without extracting it. Check for **loom-foo** among installed plugins. If upload is unavailable, Claude Code users can install skills locally. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
+Open **Plugins** in [Customize](https://claude.ai/customize). If custom plugin upload is available, upload `loom-foo-0.101.1.zip` without extracting it. Check for **loom-foo** among installed plugins. If upload is unavailable, Claude Code users can install skills locally. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
 
 ### Claude Code
 
-Save `loom-foo-0.101.0-complete.zip` in `Downloads`. On macOS or Linux, run this from the root of a project without an older Loom-foo installation. Existing files are skipped.
+Save `loom-foo-0.101.1.zip` in `Downloads`. On macOS or Linux, run this from the root of a project without an older Loom-foo installation. Existing files are skipped.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.101.0-complete.zip" 'skills/*' -d .claude
+unzip -n "$HOME/Downloads/loom-foo-0.101.1.zip" 'skills/*' -d .claude
 ```
 
-Start Claude Code in the project and type `/loom-foo-execution-control`. Check the suggestions for that command. This installs [project skills](https://code.claude.com/docs/en/skills).
+Start Claude Code in the project and type `/loom-foo-skill-maintenance`. Check the suggestions for that command. This installs [project skills](https://code.claude.com/docs/en/skills).
 
 ### Codex
 
 
-Save `loom-foo-0.101.0-complete.zip` in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
+Save `loom-foo-0.101.1.zip` in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.101.0-complete.zip" 'skills/*' -d .agents
+unzip -n "$HOME/Downloads/loom-foo-0.101.1.zip" 'skills/*' -d .agents
 ```
 
-Start Codex in the project and look for `loom-foo-execution-control` in the skills list. This adds skills without registering a plugin.
+Start Codex in the project and look for `loom-foo-skill-maintenance` in the skills list. This adds skills without registering a plugin.
 ### Google Antigravity
 
-With the [Antigravity CLI](https://antigravity.google/docs/plugins/) installed, run these commands in a terminal.
+Extract the verified ZIP into a new dedicated directory. With the [Antigravity CLI](https://antigravity.google/docs/plugins/), use the directory that directly contains `.antigravity-plugin/` and `skills/`:
 
 ```sh
-agy plugin install https://github.com/ejct/loom-foo
+agy plugin install "/path/to/extracted-loom-foo"
 agy plugin list
 ```
 
-Look for `loom-foo` in the plugin list. Without the CLI, use the [Codex](#codex) extraction command for local [workspace skills](https://antigravity.google/docs/skills).
-
 ### Gemini CLI
 
-With [Gemini CLI](https://geminicli.com/docs/extensions/) installed, run these commands in a terminal. Review the installation prompt before confirming.
+Extract the verified ZIP into a new dedicated directory. With the [Gemini CLI](https://geminicli.com/docs/extensions/), use the directory that directly contains `gemini-extension.json` and `skills/`:
 
 ```sh
-gemini extensions install https://github.com/ejct/loom-foo
+gemini extensions install "/path/to/extracted-loom-foo"
 gemini extensions list
 ```
 
-Check that `loom-foo` is listed and enabled. Both GitHub install commands use the current repository contents, which may differ from the release ZIP.
+Review the trust prompt for that directory only. Do not trust Downloads, a parent directory, or a shared directory for this purpose. The recorded trust can survive a failed install. Do not remove a working copy to try this: the local command is for a fresh installation, not migration. A Git URL can select a different source snapshot from the ZIP.
+
 
 ## Under the hood
 

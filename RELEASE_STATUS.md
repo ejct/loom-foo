@@ -1,8 +1,8 @@
 # Release status
 
-**Loom-foo 0.101.0. The [complete ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.0/loom-foo-0.101.0-complete.zip) contains all 56 skills. The original ZIP remains available with 55 skills.**
+**Loom-foo 0.101.1. The release asset is `loom-foo-0.101.1.zip`. The GitHub-generated source archives are not plugin ZIPs.**
 
-56 skills in the complete package, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
+57 skills in the complete package, five manifest formats, and project artwork. See [GitHub Releases](https://github.com/ejct/loom-foo/releases) for published versioned archives. Marketplace availability is not claimed.
 
 ## Compatibility
 

@@ -1,5 +1,7 @@
 # Contributing to loom-foo
 
+> The contributor commands on this page run from a Git checkout. The download ZIP does not contain the repository’s maintenance tools.
+
 Thanks for helping improve the Agent Skills collection. You can suggest a change through a [GitHub Issue](https://github.com/ejct/loom-foo/issues) or open a pull request (PR). A separate issue is not required for a small, self-contained fix.
 
 ## Before you change anything
