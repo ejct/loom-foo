@@ -5,7 +5,7 @@ compatibility: Agent Skills-compatible ChatGPT/agent clients; may use available 
 metadata:
   family: "engineering"
   project: "loom-foo"
-  version: "0.17.1"
+  version: "0.17.2"
 ---
 
 <!-- loom-foo Execution Lifecycle v0.2: shared L1 projection -->
@@ -37,7 +37,7 @@ metadata:
 4. **Minimal intervention:** Check existing skill owner and already-existing rules. A missed activation is generally a routing/delivery candidate rather than proof that `SKILL.md` semantics are wrong. Prefer one repaired prompt/description/fixture/tool/context handoff to new layers, global logs or unrelated changes. A single incident does not establish general prevalence.
 5. **Truthful close:** Apply Execution Control Postflight to both original-task recovery and causal investigation; compare actual activation, reference delivery, actions and outcome to the expected contract. A journal entry, apology or description of symptoms does not establish recovery or cause. Execute feasible authorized repair and recheck; challenge any proposed unresolved handback. Explain what failed, what was restored, what evidence supports/limits the diagnosis, what small delta is proposed, and what was *actually persisted*. Do not claim independent validation from a model-authored receipt. Avoid long ceremonies when one correction suffices.
 
-**Conditional evidence-to-repair composition (L1).** For a retrospective claim about which skills, files, checks or actions actually ran, consult `loom-foo-execution-audit` when its narrower evidence inspection is materially needed; do not call it merely to produce a receipt or as a required incident preflight. When a traced recurring failure is specifically in skill activation, owner boundaries, delivery or the reusable skill contract, consult an independently available skill-authoring specialist for the smallest justified repair, if available; otherwise describe the bounded repair with its evidence and do not claim it was applied; a single missed activation is not itself proof that the SKILL.md body is defective. Failure Learning retains incident causality and original-task recovery; inspector findings do not execute new tests, and skill changes do not establish runtime routing until observed. An ordinary local correction needs neither specialist.
+**Conditional evidence-to-repair composition (L1).** For a retrospective claim about which skills, files, checks or actions actually ran, consult `loom-foo-execution-audit` when its narrower evidence inspection is materially needed; do not call it merely to produce a receipt or as a required incident preflight. When a traced recurring failure is specifically in skill activation, owner boundaries, delivery or the reusable skill contract, consult `loom-foo-skill-maintenance` when available to identify the smallest justified repair, check dependencies and define a rollback before any authorized change; otherwise describe the bounded repair with its evidence and do not claim it was applied; a single missed activation is not itself proof that the SKILL.md body is defective. Failure Learning retains incident causality and original-task recovery; inspector findings do not execute new tests, and skill changes do not establish runtime routing until observed. An ordinary local correction needs neither specialist.
 
 ## Conditional method index (read BEFORE affected analysis)
 

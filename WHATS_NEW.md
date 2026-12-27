@@ -2,6 +2,13 @@
 
 English · [Українська](WHATS_NEW.uk.md) · [Changelog](CHANGELOG.md) · [Installation](README.md#installation)
 
+## v0.101.2
+
+[Download the complete package](https://github.com/ejct/loom-foo/releases/download/v0.101.2/loom-foo-0.101.2.zip) · 57 skills.
+
+- Failure Learning routes confirmed recurring skill failures to Skill Maintenance for dependency checks and rollback planning. A single missed activation does not justify a rewrite.
+- Skill Safety checks third-party instructions before reuse in trusted workflows. Reading or comparing a skill alone does not trigger an installation review.
+
 ## v0.101.1
 
 [Download the complete package](https://github.com/ejct/loom-foo/releases/download/v0.101.1/loom-foo-0.101.1.zip) · 57 skills.
