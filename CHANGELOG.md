@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.101.2
+
+- Failure Learning routes confirmed recurring skill failures to Skill Maintenance for dependency checks and rollback planning. A single missed activation does not justify a rewrite.
+- Skill Safety checks third-party instructions before reuse in trusted workflows. Reading or comparing a skill alone does not trigger an installation review.
+
 ## 0.101.1
 
 - Adds Skill Maintenance: portfolio optimization, adaptation of an existing skill, and dependency-aware rollback.

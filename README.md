@@ -1,6 +1,6 @@
-# loom-foo · v0.101.1
+# loom-foo · v0.101.2
 
-**[Download Loom-foo v0.101.1](https://github.com/ejct/loom-foo/releases/download/v0.101.1/loom-foo-0.101.1.zip)** · 57 skills. Includes Skill Safety, Fact Checking and Skill Maintenance. [What’s new](WHATS_NEW.md).
+**[Download Loom-foo v0.101.2](https://github.com/ejct/loom-foo/releases/download/v0.101.2/loom-foo-0.101.2.zip)** · 57 skills. Includes Skill Safety, Fact Checking and Skill Maintenance. [What’s new](WHATS_NEW.md).
 
 **Kung fu for your agents.**
 
@@ -122,11 +122,11 @@ You can also explore the source directly in this repository.
 
 ## Installation
 
-For ChatGPT, Claude, Claude Code or Codex, download [the complete v0.101.1 ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.1/loom-foo-0.101.1.zip).
+For ChatGPT, Claude, Claude Code or Codex, download [the complete v0.101.2 ZIP](https://github.com/ejct/loom-foo/releases/download/v0.101.2/loom-foo-0.101.2.zip).
 
 **Already using Loom-foo?** Do not extract this archive over the previous copy. Keep the old copy intact and try the new package in a separate project or clean profile. ChatGPT copies imported from ZIP do not update automatically. Migration of an installed copy has not been verified for each client.
 
-[SHA256SUMS.txt](https://github.com/ejct/loom-foo/releases/download/v0.101.1/SHA256SUMS.txt) lists the digest for `loom-foo-0.101.1.zip`. On macOS run `shasum -a 256 loom-foo-0.101.1.zip`; on Linux run `sha256sum loom-foo-0.101.1.zip`. Compare the result with the row for that filename. If they differ, do not install the file.
+[SHA256SUMS.txt](https://github.com/ejct/loom-foo/releases/download/v0.101.2/SHA256SUMS.txt) lists the digest for `loom-foo-0.101.2.zip`. On macOS run `shasum -a 256 loom-foo-0.101.2.zip`; on Linux run `sha256sum loom-foo-0.101.2.zip`. Compare the result with the row for that filename. If they differ, do not install the file.
 
 [Look for Skill Maintenance after installing](skills/loom-foo-skill-maintenance/SKILL.md) if your client shows individual skills. The plugin name or version alone does not verify the contents; finding the skill does not establish automatic selection or performance.
 
@@ -138,7 +138,7 @@ Choose one method per client. We checked the archive and skill extraction. Clien
 
 
 1. Open [ChatGPT on the web](https://chatgpt.com/) and go to **Plugins**. Look for **Add ZIP file**.
-2. Choose `loom-foo-0.101.1.zip`. Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
+2. Choose `loom-foo-0.101.2.zip`. Keep it zipped. GitHub’s **Code → Download ZIP** gives you the source tree instead.
 3. Select **Add ZIP file**, choose the downloaded file and follow the prompts.
 4. Open a new chat, type `@` and select **loom-foo** from the suggestions. If you can select the plugin, it’s available in this chat.
 
@@ -147,14 +147,14 @@ Choose one method per client. We checked the archive and skill extraction. Clien
 The imported copy won’t update automatically. We verified the archive and its checksum. Import on a fresh account remains unverified.
 ### Claude
 
-Open **Plugins** in [Customize](https://claude.ai/customize). If custom plugin upload is available, upload `loom-foo-0.101.1.zip` without extracting it. Check for **loom-foo** among installed plugins. If upload is unavailable, Claude Code users can install skills locally. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
+Open **Plugins** in [Customize](https://claude.ai/customize). If custom plugin upload is available, upload `loom-foo-0.101.2.zip` without extracting it. Check for **loom-foo** among installed plugins. If upload is unavailable, Claude Code users can install skills locally. [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
 
 ### Claude Code
 
-Save `loom-foo-0.101.1.zip` in `Downloads`. On macOS or Linux, run this from the root of a project without an older Loom-foo installation. Existing files are skipped.
+Save `loom-foo-0.101.2.zip` in `Downloads`. On macOS or Linux, run this from the root of a project without an older Loom-foo installation. Existing files are skipped.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.101.1.zip" 'skills/*' -d .claude
+unzip -n "$HOME/Downloads/loom-foo-0.101.2.zip" 'skills/*' -d .claude
 ```
 
 Start Claude Code in the project and type `/loom-foo-skill-maintenance`. Check the suggestions for that command. This installs [project skills](https://code.claude.com/docs/en/skills).
@@ -162,10 +162,10 @@ Start Claude Code in the project and type `/loom-foo-skill-maintenance`. Check t
 ### Codex
 
 
-Save `loom-foo-0.101.1.zip` in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
+Save `loom-foo-0.101.2.zip` in your `Downloads` folder. On macOS or Linux, run this command from your project root. It skips existing files, so use a project without an older Loom-foo installation.
 
 ```sh
-unzip -n "$HOME/Downloads/loom-foo-0.101.1.zip" 'skills/*' -d .agents
+unzip -n "$HOME/Downloads/loom-foo-0.101.2.zip" 'skills/*' -d .agents
 ```
 
 Start Codex in the project and look for `loom-foo-skill-maintenance` in the skills list. This adds skills without registering a plugin.

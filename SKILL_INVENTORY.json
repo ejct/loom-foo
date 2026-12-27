@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "bundle": "loom-foo",
-  "bundle_version": "0.101.1",
+  "bundle_version": "0.101.2",
   "skills": [
     {
       "id": "loom-foo-advocacy",
@@ -97,7 +97,7 @@
     },
     {
       "id": "loom-foo-failure-learning",
-      "version": "0.17.1"
+      "version": "0.17.2"
     },
     {
       "id": "loom-foo-graphic-design",
@@ -189,7 +189,7 @@
     },
     {
       "id": "loom-foo-skill-safety",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "id": "loom-foo-source-retrieval",
